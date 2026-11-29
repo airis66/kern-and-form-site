@@ -29,8 +29,8 @@
 :root{--ink:#0E2A1D;--coral:#E2492B;--white:#fff;--garden:#123a26;
 --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--text:"Inter Tight","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--white);scroll-snap-type:y mandatory}
-.snap{scroll-snap-align:start;scroll-snap-stop:always;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+html{background:var(--white)}
+.snap{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
 .end{height:100vh;height:100svh;justify-content:stretch}.end .band{flex:1;height:auto;min-height:0}.end .foot{flex:none}
 .hero h1,.hero canvas,.mark canvas,.band .c{will-change:transform}
 body{background:var(--white);color:var(--ink);font-family:var(--text);font-weight:300;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -118,7 +118,7 @@ canvas{display:block}
   .mark .cap,.shead{flex-direction:column;align-items:flex-start;gap:10px}
   .foot .cols{gap:32px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-snap-type:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body class="js-off">
@@ -234,19 +234,6 @@ canvas{display:block}
   if(location.search||location.hash){try{history.replaceState(null,'',location.pathname)}catch(e){}}
   /* menu links: smooth native scroll, address bar stays clean */
   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').slice(1),el=id==='top'?document.body:document.getElementById(id);if(!el)return;e.preventDefault();el.scrollIntoView({behavior:reduce?'auto':'smooth'})})});
-  /* section by gesture (mouse + trackpad): one gesture = one full-screen section, browser-native smooth glide.
-     Phones and keyboards use the CSS snap (scroll-snap-type: y mandatory). */
-  (function(){var secs=[].slice.call(document.querySelectorAll('.snap')),busy=false,waitGap=false,last=0;
-    function tops(){return secs.map(function(el){return Math.round(el.getBoundingClientRect().top+scrollY)})}
-    function go(dir){var t=tops(),sy=scrollY,to=null,i;
-      if(dir>0){for(i=0;i<t.length;i++)if(t[i]>sy+8){to=t[i];break}}else{for(i=t.length-1;i>=0;i--)if(t[i]<sy-8){to=t[i];break}}
-      if(to==null)return;busy=true;waitGap=true;scrollTo({top:to,behavior:reduce?'auto':'smooth'});var t0=performance.now();
-      (function chk(){if(Math.abs(scrollY-to)<2||performance.now()-t0>1500){busy=false;return}requestAnimationFrame(chk)})()}
-    addEventListener('wheel',function(e){if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;e.preventDefault();
-      var n=performance.now(),gap=n-last;last=n;if(busy)return;
-      if(waitGap&&gap<200)return;            /* still the same gesture (trackpad drift or a fast wheel spin) */
-      waitGap=false;if(Math.abs(e.deltaY)<2)return;go(e.deltaY>0?1:-1)},{passive:false});
-  })();
   /* scroll-linked motion */
   var h1=q('.hero h1'),heroC=q('#hero'),markC=q('#mark'),bandC=q('.band .c');
   function motion(){var h=innerHeight,sy=scrollY,k=Math.min(1,sy/h);
