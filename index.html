@@ -6,13 +6,13 @@ html,body{height:100%}
 body{background:#F4F1EA;color:#1A2130;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:max(28px,env(safe-area-inset-top)) 24px max(30px,env(safe-area-inset-bottom))}
 main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%}
 h1 img{width:min(640px,80vw);display:block;animation:in 1.2s cubic-bezier(.2,.7,.2,1) both}
-.mail{margin-top:clamp(36px,6vh,56px);font-size:17px;letter-spacing:.01em;user-select:all;-webkit-user-select:all;animation:in 1.2s .25s cubic-bezier(.2,.7,.2,1) both}
+.mail{user-select:all;-webkit-user-select:all}
 footer{display:flex;flex-direction:column;align-items:center;gap:18px;animation:in 1.2s .45s both}
 footer p{font-size:14px;color:#6f6a5e;letter-spacing:.02em;text-align:center}
 footer img{width:22px;display:block;opacity:.9}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></head><body>
-<main><h1><img src="logo.svg" alt="Kern &amp; Form"></h1><p class="mail">studio@kernandform.com</p></main>
-<footer><p>Identity for businesses that intend to last.</p><img src="mark.svg" alt=""></footer>
+<main><h1><img src="logo.svg" alt="Kern &amp; Form"></h1></main>
+<footer><p class="mail">studio@kernandform.com</p><img src="mark.svg" alt=""></footer>
 </body></html>
