@@ -256,7 +256,8 @@ canvas{display:block}
   var ptr={x:.5,y:.5,tx:null,ty:null};
   addEventListener('pointermove',function(e){ptr.tx=e.clientX/innerWidth;ptr.ty=1-e.clientY/innerHeight});
   function fit(c,cap,dc){var r=c.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,dc),w=r.width*dpr,h=r.height*dpr,k=Math.min(1,cap/Math.max(w,h,1));c.width=Math.max(2,Math.round(w*k));c.height=Math.max(2,Math.round(h*k))}
-  function size(){fit(hero,1100,1.25);fit(mark,1500,1.5);fit(band,1100,1.25);off.width=900;off.height=Math.max(300,Math.round(900*innerHeight/innerWidth))}
+  function size(){fit(hero,900,1);fit(mark,1100,1.25);fit(band,800,1);off.width=640;off.height=Math.max(240,Math.round(640*innerHeight/innerWidth))}
+  var lastScroll=0,fr=0;addEventListener('scroll',function(){lastScroll=performance.now()},{passive:true});
   size();var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(size,150)});
   var fitted={};
   function into(c,t,z,ox,mask){O.draw({t:t,px:ptr.x,py:ptr.y,z:z,ox:ox});var x=c.getContext('2d'),w=c.width,h=c.height;x.globalCompositeOperation='source-over';x.clearRect(0,0,w,h);
@@ -266,11 +267,12 @@ canvas{display:block}
       var f=fitted[key];x.font='italic 400 '+f.fs+'px "Bodoni Moda"';x.fillText('&',f.x,f.y);x.globalCompositeOperation='source-over'}}
   var t0=performance.now();
   function frame(now){var t=(now-t0)/1000+20;var fx=ptr.tx==null?.5+.2*Math.sin(t*.3):ptr.tx,fy=ptr.ty==null?.5+.15*Math.cos(t*.22):ptr.ty;ptr.x+=(fx-ptr.x)*.04;ptr.y+=(fy-ptr.y)*.04;
+    if(now-lastScroll<180)return;fr++;   /* garden rests while the page is scrolling: keeps scroll smooth */
     if(vis.hero)H.draw({t:t,px:ptr.x,py:ptr.y});
-    if(vis.mark)into(mark,t+40,1.9,3.1,true);
-    if(vis.band)into(band,t+90,1,0,false);
+    if(vis.mark&&fr%2===0)into(mark,t+40,1.9,3.1,true);
+    if(vis.band&&fr%2===1)into(band,t+90,1,0,false);
   }
-  if(reduce){vis={hero:1,mark:1,band:1};document.fonts.ready.then(function(){frame(t0+5000)});return}
+  if(reduce){vis={hero:1,mark:1,band:1};document.fonts.ready.then(function(){frame(t0+5000);frame(t0+5000)});return}
   var raf=0;function loop(){raf=requestAnimationFrame(function s(n){frame(n);raf=requestAnimationFrame(s)})}
   document.fonts.ready.then(loop);
   document.addEventListener('visibilitychange',function(){if(document.hidden)cancelAnimationFrame(raf);else loop()});
