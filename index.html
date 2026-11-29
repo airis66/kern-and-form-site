@@ -29,7 +29,9 @@
 :root{--ink:#0E2A1D;--coral:#E2492B;--white:#fff;--garden:#123a26;
 --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--text:"Inter Tight","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;background:var(--white)}
+html{background:var(--white);scroll-snap-type:y proximity}
+.snap{scroll-snap-align:start}
+.hero h1,.hero canvas,.mark canvas,.band .c{will-change:transform}
 body{background:var(--white);color:var(--ink);font-family:var(--text);font-weight:300;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration:none}
 canvas{display:block}
@@ -96,7 +98,7 @@ canvas{display:block}
 .band{position:relative;height:min(100svh,980px);min-height:600px;overflow:hidden;color:#fff;background:var(--garden)}
 .band canvas{position:absolute;inset:0;width:100%;height:100%}
 .band .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;z-index:2}
-.band .mail{font-family:var(--display);font-style:italic;font-size:clamp(40px,7.4vw,128px);line-height:1;letter-spacing:-.02em;user-select:all;-webkit-user-select:all;text-shadow:0 12px 70px rgba(0,0,0,.25);overflow-wrap:normal;word-break:normal}
+.band .mail{font-family:var(--display);font-style:italic;font-size:clamp(40px,7.4vw,128px);line-height:1;letter-spacing:-.02em;white-space:nowrap;user-select:all;-webkit-user-select:all;text-shadow:0 12px 70px rgba(0,0,0,.25);overflow-wrap:normal;word-break:normal}
 .band .lab{opacity:.9}
 .foot{padding-block:64px calc(env(safe-area-inset-bottom,0px) + 44px)}
 .foot .in{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
@@ -114,9 +116,8 @@ canvas{display:block}
   .practice,.work{grid-template-columns:1fr;gap:44px}
   .mark .cap,.shead{flex-direction:column;align-items:flex-start;gap:10px}
   .foot .cols{gap:32px}
-  .band .mail{font-size:clamp(30px,8.6vw,60px)}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-snap-type:none}}
 </style>
 </head>
 <body class="js-off">
@@ -128,7 +129,7 @@ canvas{display:block}
   <span class="clock" id="clock" aria-hidden="true"></span>
 </div></nav>
 
-<header class="hero" id="top">
+<header class="hero snap" id="top">
   <canvas id="hero" aria-hidden="true"></canvas>
   <div class="mid"><h1 class="rise">Kern <i>&amp;</i> Form</h1></div>
   <div class="bot g"><div class="in rise2"><span class="lab">Identities that grow with you</span><span class="lab">Brand identity studio · Est. 2026</span></div></div>
@@ -136,18 +137,18 @@ canvas{display:block}
 </header>
 
 <main>
-<section class="sec statement g" id="studio"><div class="in">
+<section class="sec statement g snap" id="studio"><div class="in">
   <div class="label lab"><span>The studio</span><span>Kern &amp; Form</span></div>
   <p class="d reveal">Identities with roots. Planted carefully, <em>grown slowly,</em> made to flower for decades.</p>
   <div class="sub reveal"><p>A small studio for founders and houses that plan to be around for a long time. One idea per brand, drawn until it could only be yours: the name, the mark, and the world around them.</p></div>
 </div></section>
 
-<section class="mark g" aria-label="The house mark"><div class="in">
+<section class="mark g snap" aria-label="The house mark"><div class="in">
   <div class="wrap"><canvas id="mark" role="img" aria-label="The Kern and Form ampersand, filled with a moving painted garden"></canvas></div>
   <div class="cap"><p class="d">One ampersand, <i>in bloom.</i></p><span class="lab">The house mark</span></div>
 </div></section>
 
-<section class="sec g" id="practice"><div class="in">
+<section class="sec g snap" id="practice"><div class="in">
   <div class="shead"><h2 class="d">Practice</h2><span class="lab">What we make</span></div>
   <div class="practice">
     <div class="c reveal"><h3>Identity</h3><p>The name, the mark and the rules that hold them together. One idea that could only belong to you.</p></div>
@@ -156,8 +157,8 @@ canvas{display:block}
   </div>
 </div></section>
 
-<section class="band" id="contact"><canvas id="band" aria-hidden="true"></canvas>
-  <div class="c g"><p class="lab">New commissions</p><p class="mail">studio@<wbr>kernandform.com</p><p class="lab">Instagram @kernandform</p></div>
+<section class="band snap" id="contact"><canvas id="band" aria-hidden="true"></canvas>
+  <div class="c g"><p class="lab">New commissions</p><p class="mail" id="mail">studio@kernandform.com</p><p class="lab">Instagram @kernandform</p></div>
 </section>
 </main>
 
@@ -226,6 +227,31 @@ canvas{display:block}
   document.querySelectorAll('.reveal').forEach(function(e){rio.observe(e)});
   /* clock */
   function tick(){try{q('#clock').textContent='Vilnius '+new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Vilnius'}).format(new Date())}catch(e){}}tick();setInterval(tick,20000);
+  /* clean address bar: drop #anchors and tracking like ?fbclid */
+  if(location.search||location.hash){try{history.replaceState(null,'',location.pathname)}catch(e){}}
+  /* glide: one ease for every jump, so scrolling feels weighted */
+  var gliding=false;
+  function glide(y,ms){if(reduce){scrollTo(0,y);return}gliding=true;var d=document.documentElement,y0=scrollY,dy=y-y0,t1=performance.now();ms=ms||1100;d.style.scrollSnapType='none';
+    (function st(n){var k=Math.min(1,(n-t1)/ms),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;scrollTo(0,y0+dy*e);if(k<1)requestAnimationFrame(st);else{gliding=false;d.style.scrollSnapType=''}})(t1)}
+  function topOf(el){return el.getBoundingClientRect().top+scrollY}
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').slice(1),el=document.getElementById(id);if(!el)return;e.preventDefault();glide(id==='top'?0:topOf(el))})});
+  /* from the opening screen, one flick down glides into the studio; one flick up from there glides back */
+  var studio=q('#studio');
+  addEventListener('wheel',function(e){if(gliding){e.preventDefault();return}var h=innerHeight,sy=scrollY,st=topOf(studio);
+    if(e.deltaY>4&&sy<h*.6){e.preventDefault();glide(st)}else if(e.deltaY<-4&&sy>st-h*.6&&sy<=st+8){e.preventDefault();glide(0)}},{passive:false});
+  var ty0=null;addEventListener('touchstart',function(e){ty0=e.touches[0].clientY},{passive:true});
+  addEventListener('touchend',function(e){if(ty0==null)return;var dy=ty0-e.changedTouches[0].clientY;ty0=null;var st=topOf(studio);if(dy>40&&scrollY<innerHeight*.5)glide(st,900)},{passive:true});
+  /* scroll-linked motion */
+  var h1=q('.hero h1'),heroC=q('#hero'),markC=q('#mark'),bandC=q('.band .c');
+  function motion(){var h=innerHeight,sy=scrollY,k=Math.min(1,sy/h);
+    h1.style.transform='translateY('+(sy*.42)+'px) scale('+(1-k*.08)+')';h1.style.opacity=String(1-k*1.1);
+    heroC.style.transform='scale('+(1+k*.12)+')';
+    var r=markC.getBoundingClientRect(),m=Math.max(0,Math.min(1,1-(r.top+r.height*.5-h*.5)/h));markC.style.transform='scale('+(.82+.18*m)+') rotate('+((1-m)*-4)+'deg)';
+    var b=q('#contact').getBoundingClientRect(),bk=Math.max(0,Math.min(1,1-b.top/h));bandC.style.transform='translateY('+((1-bk)*60)+'px)';bandC.style.opacity=String(.2+.8*bk)}
+  if(!reduce){addEventListener('scroll',function(){requestAnimationFrame(motion)},{passive:true});motion()}
+  /* contact email: always one line, as large as fits */
+  var mail=q('#mail');function fitMail(){mail.style.fontSize='128px';var w=mail.parentElement.clientWidth*.9,s=128*Math.min(1,w/mail.scrollWidth);mail.style.fontSize=Math.max(14,Math.floor(s))+'px'}
+  document.fonts.ready.then(fitMail);fitMail();addEventListener('resize',fitMail);
   /* nav colour: white over the garden, ink over white sections */
   var navEl=q('#nav'),bandEl=q('#contact');function navTone(){var r=bandEl.getBoundingClientRect();var overBand=r.top<60&&r.bottom>60;navEl.classList.toggle('dark',scrollY>innerHeight*.86&&!overBand)}
   addEventListener('scroll',navTone,{passive:true});navTone();
