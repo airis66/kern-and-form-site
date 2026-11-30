@@ -1,6 +1,6 @@
 # Ti amo: work in progress
 
-Plan agreed on 2026-11-30: **five final mockups for Ti amo only**. No other clients for now.
+Final: three logo options, logo only (no cards), ready to send: ti-amo-1.jpg, ti-amo-2.jpg, ti-amo-3.jpg.
 
 - A · Veidrodis (mirror o): approved. Recolour away from dark red, because the handle reads as a blood drop. Next colour: espresso #2A1E1A on powder #EFE4DE.
 - B · Lankas: the M of AMO drawn as a cupid's bow ("Amūro lankas", Cupid = Amor = amo).

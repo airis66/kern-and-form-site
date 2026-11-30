@@ -68,7 +68,7 @@ def lip_M():
     top=[fL(i/N) for i in range(N+1)]; inner=[fI(i/N) for i in range(N+1)]
     d.append(P(top+inner[::-1]))
     # right limb: hairline out of the notch, over the right hump, down onto the thick stem
-    fR=lambda t:bez(C,(Rx-330,-60),(Rx-40,-40),(Rx,T0),t)
+    fR=lambda t:bez(C,(Rx-400,-60),(Rx-130,-50),(Rx-100,T0),t)
     d.append(ribbon(fR,lambda t:(0,11),160))
     return d, 1653
 
@@ -77,7 +77,7 @@ def logo_B(cx, base, size, ink, track=0.14):
     def put(ch):
         nonlocal x
         d,a=glyph_d('r',ch,size,x); parts.append(d); x+=a+track*size
-    put('T'); put('I'); x+=size*0.16; put('A')
+    put('T'); put('I'); x+=size*0.07; put('A')
     md,mw=lip_M()
     parts.append(f'<g transform="translate({x:.2f} {-1500*sc:.2f}) scale({sc:.5f})">'+''.join(f'<path d="{q}"/>' for q in md)+'</g>')
     x+=mw*sc+track*size; put('O'); W=x-track*size
