@@ -61,7 +61,6 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
 .nav ul{display:flex;gap:34px;list-style:none;font-size:14px}
 .nav li a{opacity:.86;transition:opacity .3s}.nav li a:hover{opacity:1}
 .chip{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.42);border-radius:999px;padding:9px 16px;white-space:nowrap;transition:all .5s}
-.clock{font-family:var(--mono);font-size:11px;letter-spacing:.14em;min-width:110px;text-align:right}
 .nav.dark{color:var(--ink)}
 .nav.dark .chip{border-color:rgba(14,42,29,.28);background:rgba(255,255,255,.7)}
 
@@ -91,6 +90,7 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
 .mark .cap .lab{color:rgba(14,42,29,.62)}
 .practice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .practice .c{border-top:1px solid rgba(14,42,29,.2);padding-top:30px}
+.practice .lab{display:block;color:rgba(14,42,29,.55);margin-bottom:14px}
 .practice h3{font-family:var(--display);font-weight:400;font-size:clamp(34px,3.4vw,54px);line-height:1;margin-bottom:18px}
 .practice h3 i{font-style:italic;color:var(--coral)}
 .practice p{color:rgba(14,42,29,.76);max-width:32ch}
@@ -103,24 +103,24 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
 .band{position:relative;height:min(100svh,980px);min-height:600px;overflow:hidden;color:#fff;background:var(--garden)}
 .band canvas{position:absolute;inset:0;width:100%;height:100%}
 .band .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;z-index:2}
-.band .mail{font-family:var(--display);font-style:italic;font-size:clamp(40px,7.4vw,128px);line-height:1;letter-spacing:-.02em;white-space:nowrap;user-select:all;-webkit-user-select:all;text-shadow:0 12px 70px rgba(0,0,0,.25);overflow-wrap:normal;word-break:normal}
+.band .mail{font-family:var(--display);font-style:italic;font-size:32px;line-height:1.1;letter-spacing:-.02em;white-space:nowrap;user-select:all;-webkit-user-select:all;text-shadow:0 12px 70px rgba(0,0,0,.25);overflow-wrap:normal;word-break:normal}
 .band .lab{opacity:.9}
 .foot{padding-block:64px calc(env(safe-area-inset-bottom,0px) + 44px)}
 .foot .in{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
 .foot .logo{font-size:clamp(58px,9.6vw,164px);line-height:.88}
 .foot .logo i{font-style:italic;color:var(--coral)}
-.foot .cols{display:flex;gap:52px}
+.foot .cols{display:flex;flex-wrap:wrap;gap:28px 52px}
 .foot .cols div{display:grid;gap:7px;font-size:14px;align-content:start}
 .foot .cols .lab{color:rgba(14,42,29,.55);margin-bottom:4px}
 .foot .cols a{border-bottom:1px solid transparent;transition:border-color .3s;justify-self:start}.foot .cols a:hover{border-color:currentColor}
 
 @media (max-width:820px){
-  .nav ul{gap:18px;font-size:13px}.clock{display:none}
+  .nav ul{gap:18px;font-size:13px}
   .hero .bot .in{flex-direction:column;align-items:flex-start;gap:6px}.cue{display:none}
   .statement .sub{grid-template-columns:1fr}.statement .sub p{grid-column:1}
   .practice,.work{grid-template-columns:1fr;gap:44px}
   .mark .cap,.shead{flex-direction:column;align-items:flex-start;gap:10px}
-  .foot .cols{gap:32px}
+  .foot .cols{gap:24px 32px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -129,8 +129,7 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
 
 <nav class="nav g" id="nav" aria-label="Main"><div class="in">
   <a href="#top" class="chip" aria-label="Kern and Form, back to top">Kern &amp; Form</a>
-  <ul><li><a href="#studio">Studio</a></li><li><a href="#practice">Practice</a></li><li><a href="#contact">Contact</a></li></ul>
-  <span class="clock" id="clock" aria-hidden="true"></span>
+  <ul><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <header class="hero snap" id="top">
@@ -142,35 +141,36 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
 
 <main>
 <section class="sec statement g snap" id="studio"><div class="in">
-  <div class="label lab"><span>The studio</span><span>Kern &amp; Form</span></div>
-  <p class="d reveal">Identities with roots. Planted carefully, <em>grown slowly,</em> made to flower for decades.</p>
-  <div class="sub reveal"><p>A small studio for founders and houses that plan to be around for a long time. One idea per brand, drawn until it could only be yours: the name, the mark, and the world around them.</p></div>
+  <div class="label lab"><span>The studio</span></div>
+  <p class="d reveal">Identities with roots, <em>made to flower</em> for decades.</p>
+  <div class="sub reveal"><p>A small studio for brands that plan to last. One idea, drawn until it could only be yours.</p></div>
 </div></section>
 
 <section class="mark g snap" aria-label="The ampersand"><div class="in">
   <div class="wrap"><canvas id="mark" role="img" aria-label="The Kern and Form ampersand, filled with a moving painted garden"></canvas></div>
-  <div class="cap"><p class="d">One ampersand, <i>in bloom.</i></p><span class="lab">Kern &amp; Form</span></div>
+  <div class="cap"><p class="d">One ampersand, <i>in bloom.</i></p></div>
 </div></section>
 
 <section class="sec g snap" id="practice"><div class="in">
-  <div class="shead"><h2 class="d">Practice</h2><span class="lab">What we make</span></div>
+  <div class="shead"><h2 class="d">Practice</h2></div>
   <div class="practice">
-    <div class="c reveal"><h3>Identity</h3><p>The name, the mark and the rules that hold them together. One idea that could only belong to you.</p></div>
-    <div class="c reveal"><h3><i>Image</i></h3><p>Campaign visuals and motion: painted, photographed, grown. Pictures people remember.</p></div>
-    <div class="c reveal"><h3>Continuity</h3><p>Guidelines and care after launch, so the brand keeps growing in the right direction for years.</p></div>
+    <div class="c reveal"><span class="lab">Logos</span><h3>Identity</h3><p>The name, the mark and the rules that hold them together.</p></div>
+    <div class="c reveal"><span class="lab">Branding</span><h3><i>Image</i></h3><p>Type, colour, covers and pictures. Everything your name touches.</p></div>
+    <div class="c reveal"><span class="lab">Websites</span><h3>Continuity</h3><p>A home online that keeps the brand growing for years.</p></div>
   </div>
 </div></section>
 
 </main>
 <div class="end snap"><section class="band" id="contact"><canvas id="band" aria-hidden="true"></canvas>
-  <div class="c g"><p class="lab">New commissions</p><p class="mail" id="mail">studio@kernandform.com</p><p class="lab">Instagram @kernandform</p></div>
+  <div class="c g"><p class="lab">New commissions</p><p class="mail" id="mail">studio@kernandform.com</p></div>
 </section>
 
 
 <footer class="foot g"><div class="in">
   <p class="d logo">Kern <i>&amp;</i><br>Form</p>
   <div class="cols">
-    <div><span class="lab">Studio</span><span>studio@kernandform.com</span><a href="https://www.instagram.com/kernandform" rel="noopener" target="_blank">Instagram</a><a href="https://www.facebook.com/kernandform" rel="noopener" target="_blank">Facebook</a></div>
+    <div><span class="lab">Contact</span><a href="mailto:studio@kernandform.com">studio@kernandform.com</a></div>
+    <div><span class="lab">Follow</span><a href="https://www.instagram.com/kernandform" rel="noopener" target="_blank">Instagram</a><a href="https://www.facebook.com/kernandform" rel="noopener" target="_blank">Facebook</a></div>
     <div><span class="lab">Legal</span><a href="privacy.html">Privacy</a><span>© 2026 Kern &amp; Form</span></div>
   </div>
 </div></footer>
@@ -267,14 +267,12 @@ html:not(.fl) .rise,html:not(.fl) .rise2{animation-play-state:paused}
   /* reveal on scroll */
   var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');rio.unobserve(e.target)}})},{threshold:.15});
   document.querySelectorAll('.reveal').forEach(function(e){rio.observe(e)});
-  /* clock */
-  function tick(){try{q('#clock').textContent='Vilnius '+new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Vilnius'}).format(new Date())}catch(e){}}tick();setInterval(tick,20000);
   /* clean address bar: drop #anchors and tracking like ?fbclid */
   if(location.search||location.hash){try{history.replaceState(null,'',location.pathname)}catch(e){}}
   /* menu links: smooth native scroll, address bar stays clean */
   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').slice(1),el=id==='top'?document.body:document.getElementById(id);if(!el)return;e.preventDefault();el.scrollIntoView({behavior:reduce?'auto':'smooth'})})});
   /* contact email: always one line, as large as fits */
-  var mail=q('#mail');function fitMail(){mail.style.fontSize='128px';var w=mail.parentElement.clientWidth*.9,s=128*Math.min(1,w/mail.scrollWidth);mail.style.fontSize=Math.max(14,Math.floor(s))+'px'}
+  var mail=q('#mail');function fitMail(){mail.style.fontSize='32px';var w=mail.parentElement.clientWidth*.9,s=32*Math.min(1,w/mail.scrollWidth);mail.style.fontSize=Math.max(14,Math.floor(s))+'px'}
   document.fonts.ready.then(fitMail);fitMail();addEventListener('resize',fitMail);
   /* layout is read once (and again only when sizes change), never inside scroll */
   var h1=q('.hero h1'),bandC=q('.band .c'),navEl=q('#nav'),bandEl=q('#contact');
