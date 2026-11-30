@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<title>MZ Beauty Identity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Jost:wght@400;500&family=Shrikhand&family=Unbounded:wght@900&display=block" rel="stylesheet">
+<style>
+  :root { --gutter: 14px; }
+  html, body { margin: 0; background: #e6e1da; }
+  .board { width: min(100vw, 100vh); aspect-ratio: 1; margin: 0 auto; box-sizing: border-box;
+    padding: var(--gutter); display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); }
+  .board svg { width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<div class="board">
+
+<!-- ============ PANEL 1 · MIGLĖ couture wordmark ============ -->
+<svg viewBox="0 0 1100 1100" id="p1">
+  <defs>
+    <radialGradient id="cocoa" cx="50%" cy="46%" r="75%">
+      <stop offset="0" stop-color="#2b1e18"/><stop offset=".6" stop-color="#1b130f"/><stop offset="1" stop-color="#120c09"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="36%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#fff6d2"/><stop offset=".28" stop-color="#f1cf7c"/>
+      <stop offset=".65" stop-color="#c3913a"/><stop offset="1" stop-color="#7c5418"/>
+    </radialGradient>
+    <filter id="goldglow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="6" in="SourceGraphic" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 .8 0 0 0  0 0 .4 0 0  0 0 0 .35 0" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1100" height="1100" fill="url(#cocoa)"/>
+  <g id="p1word">
+    <text id="migle" x="0" y="0" font-family="Bodoni Moda" font-size="168" font-weight="400"
+      style="font-variation-settings:'opsz' 96" letter-spacing="46" fill="#f3ead9">MIGLE</text>
+    <g id="dot" filter="url(#goldglow)">
+      <circle r="11.5" fill="url(#gold)"/>
+      <ellipse cx="-3.6" cy="-4" rx="3.6" ry="2.4" fill="#fffbe9" opacity=".85"/>
+    </g>
+  </g>
+  <text x="550" y="672" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic"
+    font-size="42" letter-spacing="1.5" fill="#e9dfcc" opacity=".82">antakių ir blakstienų studija</text>
+</svg>
+
+<!-- ============ PANEL 2 · MZ ligature monogram ============ -->
+<svg viewBox="0 0 1100 1100" id="p2">
+  <defs>
+    <radialGradient id="stone" cx="48%" cy="44%" r="78%">
+      <stop offset="0" stop-color="#c9c1b6"/><stop offset=".7" stop-color="#b6ada2"/><stop offset="1" stop-color="#a39a8f"/>
+    </radialGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d2a27"/><stop offset=".42" stop-color="#121110"/>
+      <stop offset=".55" stop-color="#26231f"/><stop offset="1" stop-color="#0d0c0b"/>
+    </linearGradient>
+    <filter id="satinShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#3b342c" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1100" height="1100" fill="url(#stone)"/>
+  <!-- monogram: hairline M stem · thick M diagonal · shared thick diagonal (M's 2nd leg = Z's diagonal) · hairline Z bars -->
+  <g transform="translate(550 488) scale(.98) translate(-227 -200)" fill="url(#satin)" filter="url(#satinShadow)">
+    <!-- M left hairline stem + serifs -->
+    <rect x="25" y="0" width="9" height="400"/>
+    <rect x="-14" y="0" width="52" height="5.5"/>
+    <rect x="-22" y="394.5" width="94" height="5.5"/>
+    <!-- V heart: M first diagonal + shared M/Z diagonal -->
+    <path d="M30 0 L100 0 L231.5 272 L362 0 L426 0 L230 404 Z"/>
+    <!-- Z top bar with downward beak -->
+    <rect x="252" y="0" width="174" height="7"/>
+    <path d="M252 0 L262 0 L253 74 L252 74 Z"/>
+    <!-- Z bottom bar with upward beak -->
+    <rect x="208" y="393" width="268" height="7"/>
+    <path d="M476 400 L466 400 L475 322 L476 322 Z"/>
+  </g>
+  <text x="550" y="805" text-anchor="middle" font-family="Jost" font-weight="400" font-size="27"
+    letter-spacing="15" fill="#1a1816">MZ BEAUTY</text>
+</svg>
+
+<!-- ============ PANEL 3 · microbladed brow ============ -->
+<svg viewBox="0 0 1100 1100" id="p3">
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .45  0 0 0 0 .42  0 0 0 0 .36  0 0 0 .07 0" result="t"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="9" result="m"/>
+      <feColorMatrix in="m" type="matrix" values="0 0 0 0 .5  0 0 0 0 .46  0 0 0 0 .4  0 0 0 .05 0" result="mt"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="mt"/><feMergeNode in="t"/></feMerge>
+    </filter>
+    <linearGradient id="fadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c5c5c" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#5c5c5c" stop-opacity=".9"/>
+      <stop offset=".75" stop-color="#5c5c5c" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#5c5c5c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="1100" fill="#f4f1ea" filter="url(#paper)"/>
+  <g id="brow"></g>
+  <g id="map"></g>
+  <text x="550" y="800" text-anchor="middle" font-family="Jost" font-weight="500" font-size="30"
+    letter-spacing="11" fill="#3a2a20">MIGLĖ ŽUKAUSKAITĖ</text>
+  <text x="550" y="848" text-anchor="middle" font-family="Jost" font-weight="400" font-size="18"
+    letter-spacing="7.5" fill="#6b5a4e">BROW &amp; LASH STUDIO · KAUNAS</text>
+</svg>
+
+<!-- ============ PANEL 4 · candy resin + liquid chrome ============ -->
+<svg viewBox="0 0 1100 1100" id="p4">
+  <defs>
+    <radialGradient id="blush" cx="50%" cy="42%" r="80%">
+      <stop offset="0" stop-color="#fbeeee"/><stop offset=".7" stop-color="#f5e1e2"/><stop offset="1" stop-color="#eed3d6"/>
+    </radialGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9fd0"/><stop offset=".45" stop-color="#ff5fae"/><stop offset="1" stop-color="#e2307f"/>
+    </linearGradient>
+    <filter id="resin" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
+      <feSpecularLighting in="blur" surfaceScale="9" specularConstant="1.25" specularExponent="34" lighting-color="#ffffff" result="spec">
+        <fePointLight x="360" y="120" z="260"/>
+      </feSpecularLighting>
+      <feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn"/>
+      <feDiffuseLighting in="blur" surfaceScale="7" diffuseConstant="1" lighting-color="#ffffff" result="diff">
+        <feDistantLight azimuth="250" elevation="55"/>
+      </feDiffuseLighting>
+      <feComposite in="SourceGraphic" in2="diff" operator="arithmetic" k1=".85" k2=".25" result="shaded"/>
+      <feComposite in="shaded" in2="SourceAlpha" operator="in" result="shadedIn"/>
+      <feComposite in="shadedIn" in2="specIn" operator="arithmetic" k2="1" k3=".95"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" y1="656" x2="0" y2="754">
+      <stop offset="0" stop-color="#fbd9e6"/>
+      <stop offset=".16" stop-color="#ffffff"/>
+      <stop offset=".34" stop-color="#f4c9d9"/>
+      <stop offset=".49" stop-color="#b9a7b5"/>
+      <stop offset=".5" stop-color="#2b2530"/>
+      <stop offset=".58" stop-color="#3d3642"/>
+      <stop offset=".74" stop-color="#8c8290"/>
+      <stop offset=".9" stop-color="#e8dfe8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="chromeBevel" x="-5%" y="-20%" width="110%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feSpecularLighting in="b" surfaceScale="2.5" specularConstant=".7" specularExponent="22" lighting-color="#fff" result="s">
+        <feDistantLight azimuth="235" elevation="38"/>
+      </feSpecularLighting>
+      <feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+      <feComposite in="SourceGraphic" in2="si" operator="arithmetic" k2="1" k3=".45" result="lit"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.3" result="d"/>
+      <feFlood flood-color="#6a5e6b"/><feComposite in2="d" operator="in" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="lit"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1100" height="1100" fill="url(#blush)"/>
+  <!-- soft cast shadows -->
+  <g filter="url(#softShadow)" opacity=".45">
+    <text x="556" y="548" text-anchor="middle" font-family="Shrikhand" font-size="350" fill="#b8507d">mz</text>
+    <text x="554" y="762" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="132" letter-spacing="3" fill="#7d5466">BEAUTY</text>
+  </g>
+  <!-- mz: white outline then glossy resin -->
+  <text x="550" y="528" text-anchor="middle" font-family="Shrikhand" font-size="350" fill="#fff"
+    stroke="#fff" stroke-width="14" stroke-linejoin="round">mz</text>
+  <text x="550" y="528" text-anchor="middle" font-family="Shrikhand" font-size="350" fill="url(#pink)" filter="url(#resin)">mz</text>
+  <!-- BEAUTY: liquid chrome -->
+  <text x="550" y="752" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="132"
+    letter-spacing="3" fill="url(#chrome)" filter="url(#chromeBevel)">BEAUTY</text>
+</svg>
+
+</div>
+<script>
+/* deterministic RNG */
+function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const NS = 'http://www.w3.org/2000/svg';
+
+/* ---- Panel 3: brow drawn from individual hair strokes ---- */
+(function(){
+  const R = rng(20261130), g = document.getElementById('brow');
+  const X = t => 238 + 630*t;
+  const A = 0.66;
+  const Y = t => t < A ? 500 - 96*Math.sin(Math.PI/2 * t/A) : 404 + 66*Math.pow((t-A)/(1-A), 1.5);
+  const TH = t => {
+    let th = t < A ? 74 - 26*Math.pow(t/A, 1.4) : 48*Math.pow(1-(t-A)/(1-A), 1.1) + 2.5;
+    if (t < .07) th *= .72 + .28*(t/.07);         // soft rounded head
+    return th;
+  };
+  const tangent = t => { const e=.002; return Math.atan2(Y(t+e)-Y(t-e), X(t+e)-X(t-e)); };
+  const cols = ['#2f1c12','#3b2417','#46291a','#553422','#2a1810'];
+  const frag = document.createDocumentFragment();
+  let n = 0;
+  while (n < 1250) {
+    const t = R();
+    if (R()*74 > TH(t)) continue;                   // density follows brow thickness
+    const v = R() - .5;                             // position across the brow (-.5 bottom … .5 top)
+    const th = TH(t), tan = tangent(t);
+    const nx = Math.sin(tan), ny = -Math.cos(tan);  // upward normal
+    const x0 = X(t) + nx*v*th*.9, y0 = Y(t) + ny*v*th*.9;
+    let ang;
+    if (t < .16) ang = -Math.PI/2 + .28 + t*1.6 + (R()-.5)*.22;           // head: hairs stand up
+    else if (t < A) ang = tan - (.62 - (v+.5)*.48) + (R()-.5)*.16;          // body: herringbone toward arch
+    else ang = tan + .06 + (R()-.5)*.14;                                     // tail: sweep down along curve
+    const len = (t < .16 ? 24 : 32) * (.7 + R()*.6) * (t > A ? Math.max(.45, 1-(t-A)*1.4) : 1);
+    const x1 = x0 + Math.cos(ang)*len, y1 = y0 + Math.sin(ang)*len;
+    const bend = (R()*.5 + .3) * len * .12;
+    const cx = (x0+x1)/2 - Math.sin(ang)*bend*-1, cy = (y0+y1)/2 + Math.cos(ang)*bend*-1;
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', `M${x0.toFixed(1)} ${y0.toFixed(1)} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`);
+    p.setAttribute('stroke', cols[Math.floor(R()*cols.length)]);
+    p.setAttribute('stroke-width', (0.8 + R()*1.1).toFixed(2));
+    const headFade = t < .2 ? .35 + t*3.2 : 1;      // ombré: softer at the head
+    p.setAttribute('stroke-opacity', ((.38 + R()*.5) * headFade).toFixed(2));
+    p.setAttribute('fill', 'none'); p.setAttribute('stroke-linecap', 'round');
+    frag.appendChild(p); n++;
+  }
+  g.appendChild(frag);
+
+  /* brow-mapping: three graphite lines converging below, with dots at start / arch / tail */
+  const m = document.getElementById('map');
+  const conv = [300, 1060];
+  const pts = [[X(.02), Y(.02)], [X(A), Y(A) - TH(A)*.5], [X(.995), Y(.995)]];
+  pts.forEach(([px, py]) => {
+    const dx = px - conv[0], dy = py - conv[1], L = Math.hypot(dx, dy), ux = dx/L, uy = dy/L;
+    const a = [px - ux*150, py - uy*150], b = [px + ux*190, py + uy*190];
+    const line = document.createElementNS(NS, 'line');
+    const id = 'lg' + Math.round(px);
+    const lg = document.createElementNS(NS, 'linearGradient');
+    lg.id = id; lg.setAttribute('gradientUnits','userSpaceOnUse');
+    lg.setAttribute('x1', b[0]); lg.setAttribute('y1', b[1]); lg.setAttribute('x2', a[0]); lg.setAttribute('y2', a[1]);
+    [[0,0],[.22,.85],[.7,.85],[1,0]].forEach(([o,op]) => { const s = document.createElementNS(NS,'stop');
+      s.setAttribute('offset', o); s.setAttribute('stop-color', '#5e5e5e'); s.setAttribute('stop-opacity', op); lg.appendChild(s); });
+    document.querySelector('#p3 defs').appendChild(lg);
+    line.setAttribute('x1', a[0]); line.setAttribute('y1', a[1]); line.setAttribute('x2', b[0]); line.setAttribute('y2', b[1]);
+    line.setAttribute('stroke', `url(#${id})`); line.setAttribute('stroke-width', '1.1');
+    m.appendChild(line);
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', px); c.setAttribute('cy', py); c.setAttribute('r', 4.2); c.setAttribute('fill', '#4d4d4d');
+    m.appendChild(c);
+  });
+})();
+
+/* ---- Panel 1: centre the wordmark and set the gold dot over the E ---- */
+document.fonts.ready.then(() => {
+  const t = document.getElementById('migle'), ls = 46;
+  const bb = t.getBBox();
+  const width = bb.width - ls;                       // drop trailing tracking
+  const tx = 550 - width/2 - bb.x, ty = 572;
+  document.getElementById('p1word').setAttribute('transform', `translate(${tx} ${ty})`);
+  const e = t.getExtentOfChar(4);
+  const cx = e.x + (e.width - ls)/2 + 2;
+  const capTop = bb.y + (bb.height*0.13);            // visual cap top
+  const dot = document.getElementById('dot');
+  const ex = t.getExtentOfChar(0);
+  dot.setAttribute('transform', `translate(${cx - 5} ${-168*0.66 - 40})`);
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>
