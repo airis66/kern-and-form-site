@@ -13,12 +13,12 @@ WHITE    = '#FFFFFF'
 ROSEGOLD = ['#8A4F42', '#E2B2A0', '#FFF1EA', '#B97B6A', '#F3D3C6', '#93584A', '#EBC0B0', '#A56A5B']
 
 PALETTES = {  # bg, bg2 (scenes), ink (on bg), colour (logo on white), metal/foil stops, card2 + its edge shades, extrusion, cast shadow
- 'A': dict(name='Rožinė', bg='#F4E0DB', bg2='#EFD3CC', ink='#3A221C', col='#C97F90', foil=ROSEGOLD,
+ 'A': dict(pat='#E6C4BC', name='Rožinė', bg='#F4E0DB', bg2='#EFD3CC', ink='#3A221C', col='#C97F90', foil=ROSEGOLD,
            card2='#F1D6CF', edge=('#e3c4bc','#d9b8af','#ceaca3','#c4a197'), ext=('#9a6150','#7a4a3e'), shadow='#5a2a22', tint='90,40,35'),
- 'B': dict(name='Nude ir mokka', bg='#EFE3D6', bg2='#E6D5C4', ink='#4A3328', col='#A9744F',
+ 'B': dict(pat='#DCC7B2', name='Nude ir mokka', bg='#EFE3D6', bg2='#E6D5C4', ink='#4A3328', col='#A9744F',
            foil=['#7E5A2E', '#D8B57A', '#FBEFD2', '#B08A4E', '#EED6A2', '#8C6834', '#E2C48C', '#9F7A42'],
            card2='#E3CFBB', edge=('#d5bea8','#cab29b','#bfa68e','#b39a82'), ext=('#8f6c3c','#6e522c'), shadow='#4a3020', tint='80,55,35'),
- 'C': dict(name='Alyva ir vidurnaktis', bg='#E7E1EE', bg2='#DCD3E6', ink='#1B2440', col='#7D6AA3',
+ 'C': dict(pat='#D3C8E0', name='Alyva ir vidurnaktis', bg='#E7E1EE', bg2='#DCD3E6', ink='#1B2440', col='#7D6AA3',
            foil=['#6E7380', '#C9CDD5', '#FFFFFF', '#9DA2AD', '#E7E9ED', '#7A7F8B', '#D6D9DF', '#8D929D'],
            card2='#1F2945', edge=('#18213a','#141c33','#11182c','#0e1426'), ext=('#7f8592','#5d626e'), shadow='#2a2440', tint='45,35,70'),
 }
@@ -145,6 +145,15 @@ for D, (name, wk, mk) in DESIGNS.items():
     page(f'{p}-3-simbolis', f'''
 <div style="position:absolute;left:0;top:0;width:900px;height:1200px;background:{WHITE};display:flex;align-items:center;justify-content:center">{svg(mk, height=mh, fill=ROSE)}</div>
 <div class="paper" style="position:absolute;left:900px;top:0;width:900px;height:1200px;background:{PINK_BG};display:flex;align-items:center;justify-content:center">{svg(mk, height=mh, fill=CHOC)}</div>''', WHITE, cls='')
+
+    # 3b · logo on a tone-on-tone symbol pattern
+    x, y, w, h = BB[mk]; sym_h = {'A': 74, 'B': 58, 'C': 62}[D]; sc = sym_h / h; T = 168
+    sym = f'<g transform="translate({{tx}} {{ty}}) scale({sc:.5f}) translate({-x - w/2:.1f} {-y - h/2:.1f})">{MARKS[mk].replace("currentColor", P["pat"])}</g>'
+    tile = sym.format(tx=T*0.25, ty=T*0.25) + sym.format(tx=T*0.75, ty=T*0.75)
+    pat = (f'<svg width="1800" height="1200" style="position:absolute;inset:0"><defs><pattern id="pt" width="{T}" height="{T}" patternUnits="userSpaceOnUse" x="{900 % T}" y="{600 % T}">{tile}</pattern></defs>'
+           f'<rect width="1800" height="1200" fill="url(#pt)"/></svg>')
+    page(f'{p}-6-rastas', f'''<div style="position:absolute;inset:0;background:{PINK_BG}"></div>{pat}
+<div class="paper" style="position:absolute;left:330px;top:300px;width:1140px;height:600px;background:{PINK_BG};box-shadow:0 0 0 1px {P['pat']}"><div class="center">{svg(wk, width=int(wide*0.72), fill=CHOC)}</div></div>''', PINK_BG, cls='grain paper')
 
     # 4 · business cards, flat-lay in perspective on pink linen
     cw, ch = 680, 440

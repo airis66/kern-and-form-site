@@ -11,6 +11,8 @@ Kern & Form · kernandform.lt
 Kiekviename aplanke / in each folder:
 - `svg/`: vektoriniai failai (spaudai, iškabai, bet kokiam dydžiui): logotipas ir simbolis, 4 spalvos (tamsus, spalvotas, juodas, baltas)
 - `png/`: permatomas fonas, 3000 px (logotipas) / iki 2400 px (simbolis)
-- `pristatymas/`: logotipas fone, logotipas baltame, simbolis, vizitinės, siena
+- `pristatymas/`: logotipas fone, logotipas baltame, simbolis, vizitinės, siena, logotipas su raštu
+
+`fb-foto/`: 9 paprastos logotipų nuotraukos žinutei (spalvotas fonas, baltas fonas, raštas)
 
 `ti-amo-apzvalga.jpg`: visų trijų dizainų apžvalga viename vaizde.
