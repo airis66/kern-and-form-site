@@ -1,4 +1,4 @@
-"""Ti amo · soft-pink set (colourway C) for all three designs.
+"""Ti amo · final set: each design in its own palette (A soft pink, B nude & mocha, C lilac & midnight).
 Per design: logo on soft pink, pink logo on white, symbol only, two photoreal mockups (cards, wall).
 Writes real/*.html; render with shot-real.js."""
 import json, os
@@ -11,6 +11,17 @@ CHOC     = '#3A221C'   # C ink
 ROSE     = '#C97F90'   # the pink logo colour
 WHITE    = '#FFFFFF'
 ROSEGOLD = ['#8A4F42', '#E2B2A0', '#FFF1EA', '#B97B6A', '#F3D3C6', '#93584A', '#EBC0B0', '#A56A5B']
+
+PALETTES = {  # bg, bg2 (scenes), ink (on bg), colour (logo on white), metal/foil stops, card2 + its edge shades, extrusion, cast shadow
+ 'A': dict(name='Rožinė', bg='#F4E0DB', bg2='#EFD3CC', ink='#3A221C', col='#C97F90', foil=ROSEGOLD,
+           card2='#F1D6CF', edge=('#e3c4bc','#d9b8af','#ceaca3','#c4a197'), ext=('#9a6150','#7a4a3e'), shadow='#5a2a22', tint='90,40,35'),
+ 'B': dict(name='Nude ir mokka', bg='#EFE3D6', bg2='#E6D5C4', ink='#4A3328', col='#A9744F',
+           foil=['#7E5A2E', '#D8B57A', '#FBEFD2', '#B08A4E', '#EED6A2', '#8C6834', '#E2C48C', '#9F7A42'],
+           card2='#E3CFBB', edge=('#d5bea8','#cab29b','#bfa68e','#b39a82'), ext=('#8f6c3c','#6e522c'), shadow='#4a3020', tint='80,55,35'),
+ 'C': dict(name='Alyva ir vidurnaktis', bg='#E7E1EE', bg2='#DCD3E6', ink='#1B2440', col='#7D6AA3',
+           foil=['#6E7380', '#C9CDD5', '#FFFFFF', '#9DA2AD', '#E7E9ED', '#7A7F8B', '#D6D9DF', '#8D929D'],
+           card2='#1F2945', edge=('#18213a','#141c33','#11182c','#0e1426'), ext=('#7f8592','#5d626e'), shadow='#2a2440', tint='45,35,70'),
+}
 
 DESIGNS = {
  'A': ('Veidrodis', 'wA', 'mA'),
@@ -120,11 +131,14 @@ LIGHT = '''<div style="position:absolute;inset:0;z-index:41;pointer-events:none;
 # ================================================================== per design
 for D, (name, wk, mk) in DESIGNS.items():
     p = f'{D}'
+    P = PALETTES[D]; globals()['ROSEGOLD'] = P['foil']
+    PINK_BG, PINK_BG2, CHOC, ROSE, CARD2 = P['bg'], P['bg2'], P['ink'], P['col'], P['card2']
+    E = P['edge']; T = P['tint']
     wide = {'A': 1150, 'B': 1250, 'C': 1150}[D]
     mh = {'A': 620, 'B': 560, 'C': 520}[D]
 
     # 1 · logo on soft pink
-    page(f'{p}-1-logo-roziniame', f'<div class="center">{svg(wk, width=wide, fill=CHOC)}</div>', PINK_BG, cls='grain paper')
+    page(f'{p}-1-logo-fone', f'<div class="center">{svg(wk, width=wide, fill=CHOC)}</div>', PINK_BG, cls='grain paper')
     # 2 · pink logo on white
     page(f'{p}-2-logo-baltame', f'<div class="center">{svg(wk, width=wide, fill=ROSE)}</div>', WHITE, cls='')
     # 3 · symbol only: white + soft pink halves
@@ -134,8 +148,10 @@ for D, (name, wk, mk) in DESIGNS.items():
 
     # 4 · business cards, flat-lay in perspective on pink linen
     cw, ch = 680, 440
-    card_front = f'<div class="card white" style="left:0;top:0"><div class="center">{svg(wk, width=int(cw*0.62), finish="foil")}</div></div>'
-    card_back  = f'<div class="card pink" style="left:300px;top:330px;transform:rotate(9deg)"><div class="center">{svg(mk, height=int(ch*0.46), fill="#F1D6CF", finish="deboss")}</div></div>'
+    card_front = f'<div class="card white" style="left:0;top:0;transform:translateZ(1.5px)"><div class="center">{svg(wk, width=int(cw*0.62), finish="foil")}</div></div>'
+    dark = D == 'C'
+    back_mark = svg(mk, height=int(ch*0.46), finish="foil") if dark else svg(mk, height=int(ch*0.46), fill=CARD2, finish="deboss")
+    card_back  = f'<div class="card pink{" dark" if dark else ""}" style="left:300px;top:330px;transform:translateZ(3px) rotate(9deg)"><div class="center">{back_mark}</div></div>'
     card_stack = ''.join(f'<div class="card white" style="left:{-40+i*1}px;top:{-380-i*2}px;transform:rotate(-7deg)"></div>' for i in range(5))
     page(f'{p}-4-vizitines', f'''
 <div style="position:absolute;inset:0;background:{PINK_BG2}"></div>
@@ -144,21 +160,22 @@ for D, (name, wk, mk) in DESIGNS.items():
 {WINDOW}{LIGHT}''', PINK_BG2, css=f'''
 .plane{{position:absolute;left:590px;top:400px;width:{cw}px;height:{ch}px;transform:perspective(2400px) rotateX(46deg) rotateZ(-18deg);transform-style:preserve-3d}}
 .card{{position:absolute;width:{cw}px;height:{ch}px;border-radius:5px;overflow:hidden;
-box-shadow:0 1px 0 #e8dfdb,0 2px 0 #ded3ce,0 3px 0 #d3c6c0,0 4px 1px #c9bab3,0 6px 6px rgba(90,40,35,.22),0 28px 40px -8px rgba(90,40,35,.32),0 60px 90px -20px rgba(90,40,35,.25)}}
-.card.white{{background:#FDFBF9}}.card.pink{{background:#F1D6CF;box-shadow:0 1px 0 #e3c4bc,0 2px 0 #d9b8af,0 3px 0 #ceaca3,0 4px 1px #c4a197,0 6px 6px rgba(90,40,35,.22),0 28px 40px -8px rgba(90,40,35,.32),0 60px 90px -20px rgba(90,40,35,.25)}}
+box-shadow:0 1px 0 #e8dfdb,0 2px 0 #ded3ce,0 3px 0 #d3c6c0,0 4px 1px #c9bab3,0 6px 6px rgba({T},.22),0 28px 40px -8px rgba({T},.32),0 60px 90px -20px rgba({T},.25)}}
+.card.white{{background:#FDFBF9}}.card.pink{{background:{CARD2};box-shadow:0 1px 0 {E[0]},0 2px 0 {E[1]},0 3px 0 {E[2]},0 4px 1px {E[3]},0 6px 6px rgba({T},.22),0 28px 40px -8px rgba({T},.32),0 60px 90px -20px rgba({T},.25)}}
 .card::before{{content:"";position:absolute;inset:0;background:url("{PAPER}");mix-blend-mode:multiply;opacity:.22;z-index:2;pointer-events:none}}
 .card::after{{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.45),transparent 45%,rgba(80,40,30,.06));z-index:3;pointer-events:none}}
-.card .center{{z-index:1}}''')
+.card .center{{z-index:1}}
+.card.dark::after{{background:linear-gradient(125deg,rgba(255,255,255,.10),transparent 40%,rgba(0,0,0,.15))}}.card.dark::before{{opacity:.5;mix-blend-mode:soft-light}}''')
 
     # 5 · stand-off rose-gold letters on pink lime-wash plaster
     sw = {'A': 980, 'B': 1080, 'C': 1000}[D]
-    ext = ''.join(f'<div class="center" style="transform:translate({i*0.55:.2f}px,{i*0.75:.2f}px);z-index:{20-i}">{svg(wk, width=sw, fill="#7a4a3e" if i>2 else "#9a6150")}</div>' for i in range(7, 0, -1))
+    ext = ''.join(f'<div class="center" style="transform:translate({i*0.55:.2f}px,{i*0.75:.2f}px);z-index:{20-i}">{svg(wk, width=sw, fill=P['ext'][1] if i>2 else P['ext'][0])}</div>' for i in range(7, 0, -1))
     page(f'{p}-5-siena', f'''
 <div style="position:absolute;inset:0;background:{PINK_BG2}"></div>
 <div style="position:absolute;inset:0;background:url('{PLASTER}');background-size:1200px;mix-blend-mode:multiply;opacity:.55"></div>
-<div style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 75% at 50% -5%,rgba(255,246,240,.8),transparent 70%),radial-gradient(ellipse 120% 80% at 50% 120%,rgba(110,55,48,.35),transparent 60%)"></div>
-<div class="center" style="transform:translate(26px,44px);filter:blur(14px);opacity:.34">{svg(wk, width=sw, fill="#5a2a22")}</div>
-<div class="center" style="transform:translate(8px,14px);filter:blur(3px);opacity:.30">{svg(wk, width=sw, fill="#5a2a22")}</div>
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 75% at 50% -5%,rgba(255,246,240,.8),transparent 70%),radial-gradient(ellipse 120% 80% at 50% 120%,rgba({T},.35),transparent 60%)"></div>
+<div class="center" style="transform:translate(26px,44px);filter:blur(14px);opacity:.34">{svg(wk, width=sw, fill=P['shadow'])}</div>
+<div class="center" style="transform:translate(8px,14px);filter:blur(3px);opacity:.30">{svg(wk, width=sw, fill=P['shadow'])}</div>
 {ext}
 <div class="center" style="z-index:30">{svg(wk, width=sw, finish="metal")}</div>''', PINK_BG2)
 
