@@ -5,9 +5,9 @@ _As of 2026-12-02. Branch: `claude/friendly-cerf-j3kpn4` (continues `claude/blis
 ## State
 - 🔒 Names locked: posters **Wallbird**; books **Huxley & Stone** or **Winslow & Hale** (owner picks after step 1).
 - 🔒 Wallbird brand spec locked: `notes/side-hustles.md` §1 "Final Wallbird spec".
-- Nothing bought or emailed yet. The live site (`main`, kernandform.com) is still Kern & Form; the Wallbird rebrand lives on this branch only.
+- Nothing bought or emailed yet. The live site (`main`, kernandform.com) shows the Wallbird rebrand since 2026-12-02 (commit effade4).
 - Owner's order (2026-12-02): **Wallbird site first.** Domains (step 1, 3) wait; the owner buys them later.
-- 🔒 Owner decision (2026-12-02): **don't push to `main` / go live until the Wallbird domains are bought.** Then do step 7d in one go.
+- Owner decision (2026-12-02, changed same day): **Wallbird is live on `main` as a preview on kernandform.com** so the owner can see and edit it. Only site files were copied to `main` (no `notes/`, no `CLAUDE.md`). Ship later site changes the same way: `git checkout <branch> -- <site files>` on `main`, never a full merge.
 
 ## Done
 - **Step 0: Wallbird branding (2026-12-02).**
@@ -48,7 +48,7 @@ Do one step at a time. After each: short report, update these notes, commit, pus
    - ~~7a. Rename to Wallbird, apply the locked spec, new icons and OG image.~~ Done 2026-12-02.
    - 7b ← NEXT. Owner reviews the rebrand (copy is placeholder: card texts, "Opening 2027", the two bullets).
    - 7c. Turn it from a studio site into a shop (Shopify or a similar store front end; decide with the owner). Then update privacy.html for orders and payments.
-   - 7d. After domains are bought: switch `CNAME` to wallbird.co.uk, set up hello@wallbird.co.uk, reserve Instagram/Facebook handles and add the Follow links back, then merge to `main` (delete `notes/` first).
+   - 7d. After domains are bought: switch `CNAME` to wallbird.co.uk, set up hello@wallbird.co.uk, reserve Instagram/Facebook handles and add the Follow links back. Until then, /de/ and /lt/ forward to wallbird.de/.lt, which don't resolve yet, and the contact email doesn't work.
 8. **Bookstore site frame (future, reserve).** First stages only, as a frame to build on later. Don't start until the owner says so.
    - New repo (owner creates or approves it). Name stays open between Huxley & Stone / Winslow & Hale, so keep the name in one variable/place until picked.
    - Heritage London law-firm design: serif type, "&" between two surnames, restrained palette.
