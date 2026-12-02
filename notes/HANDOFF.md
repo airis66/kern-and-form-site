@@ -11,6 +11,7 @@ _As of 2026-12-02. Branch: `claude/side-hustle-branding-dcrh7g`._
 ## Done
 - **Step 0 (2026-12-02): Wallbird mark study.** Proposal in `notes/side-hustles.md` §1 and https://claude.ai/artifact/KuP7MwzFpJZ18aVxbyjfFS. Recommended: Wall*bird* with a gull as the i-dot, & retired. Waiting for the owner to pick A/B/C.
 - **Step 0b (2026-12-02): rating board.** 105 options in 11 groups (wordmark, ampersand, bird shape, placement, colour, animation, hero, masked section, icons, tagline, details) at https://claude.ai/artifact/RJSGk9LoksxnYPNrb2J9T1. The owner marks each Love / Maybe / No with notes. Read the marks with ArtifactData `list` on collection `marks` (doc id = option id, fields `v`, `note`) and `get` `notes/general`, then implement the loved options.
+  - Picks read 2026-12-02 and summarised in `notes/side-hustles.md` §1. Three open questions asked to the owner.
 
 ## Step-by-step next steps
 Do one step at a time. Ask the owner before anything that costs money or sends email.

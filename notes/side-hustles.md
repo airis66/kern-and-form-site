@@ -31,6 +31,21 @@ Naming is closed. Don't generate new names unless the owner asks.
   - UK customs on shipments from DK.
   - DE: Impressum page and LUCID packaging registration.
 
+### Owner's picks from the rating board (2026-12-02)
+Board: https://claude.ai/artifact/RJSGk9LoksxnYPNrb2J9T1 (105 options; ids below).
+- **Wordmark:** loves all-roman *Wallbird* (W01) and *Wall·bird* with a middle dot (W09). **Rejected the italic "bird"** (W02), italic, caps, lowercase, two lines, coral word. Maybe: wide caps, mono.
+- **Ampersand: keep it as heritage, not in the name.** Loves: in plain copy "Prints & posters" (A02), as a big garden-filled section ornament (A03), footer line (A04), & turned into a bird (A06). No: retire fully, "Wall & Bird".
+- **Bird shape:** loves gull italic (B01), gull thinner (B02), round sitting bird (B07), flock of three (B11), and also "no bird" (B12). Maybe feather. No: symmetric, ball, swallow, pen stroke, ball bird, V.
+- **Bird placement:** loves gull flying off the d (P04). Maybe: i-dot, over the ll, inside the b, under the name. No: lockups (symbol left/above), between words, replacing the i.
+- **Colour:** loves ink on coral background (C07). Maybe: ink + coral bird, white on garden, white on ink, yellow bird. No: all ink, all coral, blue, pink, seasonal.
+- **Animation: no logo animation.** Every motion option rejected; maybe only "little hop" and "garden only".
+- **Hero:** centred name on the garden, as now (H01). Maybe: white page with poster grid, garden in a frame.
+- **Big masked section:** undecided (all maybe except poster frame = no). With A03/A06 loved, the & likely stays here.
+- **Icons:** loves coral gull on ink (I01), italic W (I04), plain garden square (I08).
+- **Taglines:** loves "Prints & posters" (T05, **without "from Copenhagen"**) and "A little colour for the nest" (T07). No: "Posters worth a nail".
+- **Details:** loves mono labels (D01), edition numbers "No. 014" (D02), gull as bullet (D07), coral italic links (D08), film grain (D10). No: stamp edges.
+- Open: wordmark W01 vs W09; bird in the wordmark or not; what fills the big section.
+
 ## 2. Bookstore (classics)
 - Penguin Classics and similar, dropshipped via **Gardners** (UK; ask about their EU/export service).
 - Economics: thin margins, low demand, heavy competition. Built because it fits the owner.
