@@ -64,3 +64,4 @@ Avoid: Blackwood/Harcourt/Fenwick, which collide with existing booksellers, publ
 ## Current status
 - **Bookstore finalists: Huxley & Stone vs Winslow & Hale.** Decide later.
 - **Poster shop: open.** Botanical/star/French direction didn't land; round 7 tries other genres (Nordic, architecture, gallery, coined, music, paper, home). Round 7 leads: Motif, Amper, Stille.
+- Amper domain check (2026-12-02, via public DNS/RDAP): amper.com/.co.uk/.de TAKEN. amper.lt looks free. Free-looking: amperprints.com/.co.uk/.de/.lt, amperposters.com/.de, amper.art, amper.gallery. Confirm at a registrar.
