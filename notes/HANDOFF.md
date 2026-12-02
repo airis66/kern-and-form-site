@@ -7,6 +7,7 @@ _As of 2026-12-02. Branch: `claude/friendly-cerf-j3kpn4` (continues `claude/blis
 - 🔒 Wallbird brand spec locked: `notes/side-hustles.md` §1 "Final Wallbird spec".
 - Nothing bought or emailed yet. The live site (`main`, kernandform.com) is still Kern & Form; the Wallbird rebrand lives on this branch only.
 - Owner's order (2026-12-02): **Wallbird site first.** Domains (step 1, 3) wait; the owner buys them later.
+- 🔒 Owner decision (2026-12-02): **don't push to `main` / go live until the Wallbird domains are bought.** Then do step 7d in one go.
 
 ## Done
 - **Step 0: Wallbird branding (2026-12-02).**
