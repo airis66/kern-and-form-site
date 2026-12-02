@@ -1,25 +1,20 @@
 # Side hustles: plan and decisions
 
-_Last updated: 2026-12-02_
+_Last updated: 2026-12-02 (Wallbird brand spec locked)_
 
 ## 🔒 Locked names
 | Shop | Name | Status |
 |---|---|---|
 | Poster shop | **Wallbird** | 🔒 LOCKED |
 | Bookstore | **Huxley & Stone** or **Winslow & Hale** | 🔒 Final two; owner picks later |
+| Wallbird brand spec | Wall·bird wordmark, gull, garden (see §1 "Final Wallbird spec") | 🔒 LOCKED 2026-12-02 |
 
 Naming is closed. Don't generate new names unless the owner asks.
+The Wallbird brand spec is locked too: implement it, don't reopen it unless the owner asks.
 
 ## 1. Wallbird (posters)
 - Rebrand of Kern & Form: keep the current site design (painted-garden WebGL, Bodoni Moda / Inter Tight / Geist Mono, ink #0E2A1D + coral #E2492B). Replace the name and copy.
-- **Mark (proposed 2026-12-02, owner to confirm):** study at https://claude.ai/artifact/KuP7MwzFpJZ18aVxbyjfFS
-  - Wordmark: roman "Wall" + italic "bird" (the italic gesture moves from the & to "bird").
-  - Retire the & from the logo; keep it only in plain copy ("Prints & posters").
-  - No &-to-bird morph. One small Bodoni-style gull (thick-to-hairline wings) replaces the dot of the italic i. Recommended option B of A (type only) / B (gull on the i) / C (gull + name lockup).
-  - Animation: on the hero the gull flies in and lands on the i, once per visit; garden keeps flowing.
-  - Big masked section: gull filled with the garden, "One bird, in bloom."
-  - Cover/OG: garden + white wordmark. Avatar: white gull on garden. Favicon: coral gull on ink.
-  - Dropped: keeping the &, rotated & as bird, italic w monogram, perched bird on the ll.
+- Mark: first proposal (italic "bird", gull as i-dot, landing animation) was **superseded** by the owner's picks below. Study: https://claude.ai/artifact/KuP7MwzFpJZ18aVxbyjfFS (source `notes/brand/mark-study.html`).
 - Supplier: **The Poster Club** (Denmark). Ask whether they have a dropship or reseller programme.
 - **Domains: no .com.** wallbird.com is held by HugeDomains (about €4k): rejected.
   - Buy: **wallbird.co.uk** (main), **wallbird.de**, **wallbird.lt**, **wallbird.uk** (protection).
@@ -49,7 +44,9 @@ Board: https://claude.ai/artifact/RJSGk9LoksxnYPNrb2J9T1 (105 options; ids below
   - Gull: main logo has no bird. A variant with a small italic gull flying off the d is for the hero and social posts.
   - Big masked section: **the gull** filled with the garden ("One bird, in bloom.").
 
-#### Final Wallbird spec (for step 7)
+#### 🔒 Final Wallbird spec (LOCKED 2026-12-02, for step 7)
+Raw marks: `notes/brand/picks.json`. Board source: `notes/brand/rating-board.html`. Gull SVG (viewBox 0 0 200 100):
+`M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z` (thinner B02: `M6 64 C42 24 80 24 99 72 C84 44 50 36 6 64Z M99 72 C116 32 150 18 196 32 C152 28 124 42 101 74Z`).
 - Logo: Wall·bird (coral dot). Hero/social variant adds the gull (B01/B02 italic, thin) leaving the d.
 - The &: not in the name. Kept in copy ("Prints & posters" as the hero label) and as a footer line. Owner also loved a rotated &-bird (A06); use it as an ornament if a spot comes up.
 - Colours: ink + coral as now; coral-background version (ink type) for packaging or a promo band.

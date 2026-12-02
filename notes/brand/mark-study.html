@@ -1,0 +1,257 @@
+<title>Wallbird Mark Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-italic-400.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-italic-400-ext.woff2) format('woff2');unicode-range:U+0100-024F}
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-normal-400-ext.woff2) format('woff2');unicode-range:U+0100-024F}
+@font-face{font-family:'Inter Tight';font-weight:300;font-display:swap;src:url(fonts/inter-tight-normal-300.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:400;font-display:swap;src:url(fonts/inter-tight-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Geist Mono';font-weight:400;font-display:swap;src:url(fonts/geist-mono-normal-400.woff2) format('woff2')}
+
+/* Layout: the site's own system (white page, ink type, one coral accent, garden canvases) laid out as a brand-study sheet: answers first, then specimens. */
+:root{
+  --bg:#ffffff; --fg:#0E2A1D; --muted:rgba(14,42,29,.66); --line:rgba(14,42,29,.14); --tile:#f3f6f3; --coral:#E2492B; --ink:#0E2A1D; --paper:#ffffff;
+  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif; --text:"Inter Tight","Helvetica Neue",Arial,sans-serif; --mono:"Geist Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1c13;--fg:#e9efe9;--muted:rgba(233,239,233,.66);--line:rgba(233,239,233,.16);--tile:#11281b;--coral:#F0603F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1c13;--fg:#e9efe9;--muted:rgba(233,239,233,.66);--line:rgba(233,239,233,.16);--tile:#11281b;--coral:#F0603F;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-weight:300;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.in{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lab{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.d{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.04}
+h2.d{font-size:clamp(34px,4.4vw,60px);text-wrap:balance;margin:6px 0 0}
+section{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+p{margin:0}
+.lede{max-width:62ch;color:var(--muted);margin-top:16px}
+button{font:inherit}
+.btn{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:9px 16px;background:transparent;color:inherit;cursor:pointer}
+.btn:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+
+/* wordmark: roman Wall, italic bird, gull as the dot of the i */
+.wm{font-family:var(--display);font-weight:400;letter-spacing:-.035em;white-space:nowrap;line-height:.9}
+.wm i{font-style:italic}
+.wm .i{position:relative;display:inline-block}
+.wm .i svg{position:absolute;width:.34em;height:.17em;left:.02em;top:.07em;overflow:visible;fill:var(--dot,var(--coral))}
+
+/* intro */
+.top{padding-block:clamp(40px,6vw,72px) 0;border:0}
+.top h1{font-size:clamp(44px,7vw,104px);margin:14px 0 0}
+.top h1 .from{color:var(--muted)}
+.answers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.answers div{background:var(--bg);padding:20px 18px 22px;min-width:0}
+.answers b{display:block;font-family:var(--display);font-weight:400;font-size:26px;line-height:1.1;margin:8px 0 8px}
+.answers p{font-size:15px;color:var(--muted)}
+
+/* hero mock */
+.hero{position:relative;margin-top:44px;aspect-ratio:16/9;max-height:78svh;width:100%;overflow:hidden;background:#123a26;border-radius:4px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .mid{position:absolute;inset:0;display:grid;place-items:center}
+.hero .wm{color:#fff;font-size:clamp(54px,14vw,200px);text-shadow:0 12px 70px rgba(0,0,0,.22);--dot:#fff}
+.hero .chip,.hero .ct{position:absolute;top:18px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.hero .chip{left:18px;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.16);backdrop-filter:blur(12px);border-radius:999px;padding:8px 14px}
+.hero .ct{right:20px;top:26px;font-family:var(--text);font-size:14px;letter-spacing:0;text-transform:none}
+.hero .bot{position:absolute;left:20px;right:20px;bottom:16px;display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.heroctl{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:14px}
+
+/* landing animation */
+.fly svg{animation:land 2.6s cubic-bezier(.3,.7,.25,1) .5s both}
+.fly svg g{transform-box:fill-box;transform-origin:50% 85%;animation:flap .26s ease-in-out .5s 7 alternate}
+@keyframes land{0%{transform:translate(4.2em,-1.6em) rotate(-10deg) scale(.55);opacity:0}8%{opacity:1}70%{transform:translate(.06em,-.18em) rotate(4deg) scale(1)}84%{transform:translate(0,.03em) rotate(0) scale(1)}100%{transform:none}}
+@keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(-.55)}}
+
+/* options */
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.opt{border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;min-width:0}
+.opt.rec{border-color:var(--coral)}
+.opt .sp{background:var(--tile);height:200px;display:grid;place-items:center;overflow:hidden;padding:0 12px}
+.opt .sp .wm{font-size:clamp(46px,6vw,76px)}
+.opt .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px}
+.opt h3{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.05;margin:0}
+.opt p{font-size:15px;color:var(--muted)}
+.tag{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.opt.rec .tag{background:var(--coral);border-color:var(--coral);color:#fff}
+.lock{display:flex;align-items:center;gap:.28em}
+.lock svg{width:.8em;height:.4em;fill:var(--coral)}
+
+/* the big mark */
+.mark .wrap{position:relative;height:min(60svh,620px);min-height:260px;margin-top:20px}
+.mark canvas{position:absolute;inset:0;width:100%;height:100%}
+.cap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:18px}
+.cap .d{font-size:clamp(28px,3.2vw,46px)}
+
+/* applications */
+.apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:36px}
+.app{min-width:0;display:flex;flex-direction:column;gap:10px}
+.app .fr{background:var(--tile);border-radius:4px;display:grid;place-items:center;overflow:hidden;position:relative}
+.app p{font-size:15px;color:var(--muted)}
+.a-og{grid-column:span 4}.a-og .fr{aspect-ratio:1200/630;background:#123a26}
+.a-og canvas{position:absolute;inset:0;width:100%;height:100%}
+.a-og .wm{position:relative;color:#fff;font-size:clamp(40px,7vw,96px);--dot:#fff}
+.a-og .lab{position:absolute;left:16px;bottom:12px;color:rgba(255,255,255,.85)}
+.a-av{grid-column:span 2}.a-av .fr{aspect-ratio:1;background:var(--tile)}
+.av{width:62%;aspect-ratio:1;border-radius:50%;background:#123a26;overflow:hidden;position:relative;display:grid;place-items:center}
+.av canvas{position:absolute;inset:0;width:100%;height:100%}
+.av svg{position:relative;width:62%;fill:#fff}
+.a-fav{grid-column:span 2}.a-fav .fr{height:170px;gap:22px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:34px}
+.fav{border-radius:22%;background:var(--ink);display:grid;place-items:center}
+.fav svg{width:72%;fill:var(--coral)}
+.a-chip{grid-column:span 2}.a-chip .fr{height:170px}
+.chip2{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:9px 16px;color:var(--fg)}
+.a-foot{grid-column:span 2}.a-foot .fr{height:170px;justify-items:start;padding-left:22px}
+.a-foot .wm{font-size:58px;line-height:.86;color:var(--fg)}
+.a-foot .wm i{color:var(--coral);--dot:var(--coral)}
+
+/* rejected */
+.rej{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.rej div{min-width:0}
+.rej .fr{background:var(--tile);height:150px;display:grid;place-items:center;border-radius:4px;font-family:var(--display);font-size:64px;white-space:nowrap;overflow:hidden;opacity:.75}
+.rej h4{font-family:var(--display);font-weight:400;font-size:22px;margin:12px 0 4px}
+.rej p{font-size:15px;color:var(--muted)}
+
+/* copy table */
+.tw{overflow-x:auto;margin-top:28px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400}
+td:first-child{color:var(--muted);width:24%}
+td.old{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+td.new{font-family:var(--display);font-size:19px}
+footer{padding-block:40px 56px;border-top:1px solid var(--line)}
+
+@media (max-width:900px){
+  .answers{grid-template-columns:1fr 1fr}.answers div:last-child{grid-column:span 2}
+  .opts{grid-template-columns:1fr}
+  .apps{grid-template-columns:1fr 1fr}.a-og{grid-column:span 2}.a-av,.a-fav,.a-chip,.a-foot{grid-column:span 1}
+  .rej{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){
+  .answers{grid-template-columns:1fr}.answers div:last-child{grid-column:auto}
+  .apps{grid-template-columns:1fr}.a-og,.a-av,.a-fav,.a-chip,.a-foot{grid-column:auto}
+  .hero{aspect-ratio:4/5}.hero .bot span:last-child{display:none}
+}
+@media (prefers-reduced-motion:reduce){.fly svg,.fly svg g{animation:none}}
+</style>
+
+<!-- gull: two Bodoni-weight wings, thick at the shoulder, hairline at the tips -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="gull" viewBox="0 0 200 100"><g><path d="M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z"/><path d="M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z"/></g></symbol>
+</defs></svg>
+
+<header class="top"><div class="in">
+  <span class="lab">Rebrand study · Kern &amp; Form → Wallbird</span>
+  <h1 class="d"><span class="from">Kern &amp; Form</span> becomes <span class="wm">Wall<i>b<span class="i">ı<svg viewBox="0 0 200 100" aria-hidden="true"><use href="#gull"/></svg></span>rd</i></span></h1>
+  <p class="lede">Same garden, same Bodoni, same coral. The italic ampersand was the one gesture in the old name. In the new one, that gesture moves to the word <i>bird</i>, and the dot of its <i>i</i> becomes a small gull.</p>
+  <div class="answers">
+    <div><span class="lab">Ampersand</span><b>Retire it</b><p>The name has no "and". An &amp; in the logo makes people read "Wall &amp; Bird". It stays only in plain copy, like "Prints &amp; posters".</p></div>
+    <div><span class="lab">Turn it into a bird?</span><b>No morph</b><p>A morphing &amp; is a story only Kern &amp; Form fans would get. What carries over is its ball terminal: the round dot becomes the bird.</p></div>
+    <div><span class="lab">A bird in the logo?</span><b>Yes, one small one</b><p>As the dot of the <i>i</i>. The word still reads as type, and the bird shows up on second look.</p></div>
+    <div><span class="lab">Animation</span><b>One landing</b><p>On the hero, the gull flies in and lands on the <i>i</i>, once per visit. The garden keeps flowing. Nothing else moves.</p></div>
+    <div><span class="lab">Cover</span><b>Garden + wordmark</b><p>The painted garden stays as the cover everywhere: site hero, social share image, Instagram avatar.</p></div>
+  </div>
+</div></header>
+
+<section style="border:0;padding-top:0"><div class="in">
+  <div class="hero" id="heroBox">
+    <canvas id="cHero" aria-hidden="true"></canvas>
+    <span class="chip">Wallbird</span><span class="ct">Shop</span>
+    <div class="mid"><span class="wm fly" id="heroWm" role="img" aria-label="Wallbird">Wall<i>b<span class="i">ı<svg viewBox="0 0 200 100" aria-hidden="true"><use href="#gull"/></svg></span>rd</i></span></div>
+    <div class="bot"><span>Art prints for walls that last</span><span>Poster shop · Est. 2027</span></div>
+  </div>
+  <div class="heroctl"><span class="lab">The site hero, renamed. Same live garden as kernandform today.</span><button class="btn" id="replay" type="button">Replay the landing</button></div>
+</div></section>
+
+<section><div class="in">
+  <span class="lab">Three directions</span>
+  <h2 class="d">How much bird?</h2>
+  <p class="lede">All three keep the type and colours. They differ only in how loudly the bird shows.</p>
+  <div class="opts">
+    <div class="opt"><div class="sp"><span class="wm">Wall<i>bird</i></span></div>
+      <div class="body"><span class="tag">A · Quiet</span><h3>Type only</h3><p>Roman <i>Wall</i>, italic <i>bird</i>, no drawing. Closest to Kern &amp; Form. Elegant, but nothing to put in a favicon or on a sticker.</p></div></div>
+    <div class="opt rec"><div class="sp"><span class="wm">Wall<i>b<span class="i">ı<svg viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i></span></div>
+      <div class="body"><span class="tag">B · Recommended</span><h3>Gull on the <i>i</i></h3><p>Reads as a word first, as a bird second. The gull also works alone, at 16 px, as the favicon and avatar. Gives the hero its one landing animation.</p></div></div>
+    <div class="opt"><div class="sp"><span class="wm plain lock" style="font-size:clamp(36px,4.2vw,54px)"><svg viewBox="0 0 200 100"><use href="#gull"/></svg><span>Wall<i>bird</i></span></span></div>
+      <div class="body"><span class="tag">C · Loud</span><h3>Symbol + name</h3><p>A separate gull to the left of the name. Clear on a shop listing, but it looks like a logo template, and it drops the italic play that made Kern &amp; Form feel designed.</p></div></div>
+  </div>
+</div></section>
+
+<section class="mark"><div class="in">
+  <span class="lab">Replaces "One ampersand, in bloom."</span>
+  <div class="wrap"><canvas id="cMark" role="img" aria-label="The Wallbird gull, filled with the moving painted garden"></canvas></div>
+  <div class="cap"><p class="d">One bird, <i>in bloom.</i></p><span class="lab">The site's big masked section, with the gull in place of the &amp;</span></div>
+</div></section>
+
+<section><div class="in">
+  <span class="lab">Where it shows up</span>
+  <h2 class="d">Cover, avatar, favicon</h2>
+  <div class="apps">
+    <div class="app a-og"><div class="fr"><canvas id="cOg" aria-hidden="true"></canvas><span class="wm">Wall<i>b<span class="i">ı<svg viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i></span><span class="lab">wallbird.co.uk</span></div>
+      <p>Share image (og-image.jpg, 1200 × 630) and Instagram/Facebook cover: the garden with the white wordmark, same as the hero.</p></div>
+    <div class="app a-av"><div class="fr"><div class="av"><canvas id="cAv" aria-hidden="true"></canvas><svg viewBox="0 0 200 100"><use href="#gull"/></svg></div></div>
+      <p>Instagram avatar: white gull on the garden. Survives the round crop.</p></div>
+    <div class="app a-fav"><div class="fr">
+      <div class="fav" style="width:64px;height:64px"><svg viewBox="0 0 200 100"><use href="#gull"/></svg></div>
+      <div class="fav" style="width:32px;height:32px"><svg viewBox="0 0 200 100"><use href="#gull"/></svg></div>
+      <div class="fav" style="width:16px;height:16px;border-radius:3px"><svg viewBox="0 0 200 100"><use href="#gull"/></svg></div></div>
+      <p>Favicon and app icon: coral gull on ink. Still a bird at 16 px.</p></div>
+    <div class="app a-chip"><div class="fr"><span class="chip2">Wallbird</span></div><p>Nav chip: the name in mono caps, exactly as today.</p></div>
+    <div class="app a-foot"><div class="fr"><span class="wm">Wall<br><i>b<span class="i">ı<svg viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i></span></div><p>Footer logo: two lines, <i>bird</i> in coral, like the coral &amp; today.</p></div>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <span class="lab">Tried and dropped</span>
+  <h2 class="d">Why not these</h2>
+  <div class="rej">
+    <div><div class="fr" style="font-size:40px">Wall <i>&amp;</i> bird</div><h4>Keep the &amp;</h4><p>Invents a second word. People would search for "wall and bird".</p></div>
+    <div><div class="fr"><i style="display:inline-block;transform:scaleX(-1) rotate(-25deg)">&amp;</i></div><h4>&amp; turned into a bird</h4><p>Rotated or redrawn, it reads as a broken ampersand, not a bird. Too clever for a shop.</p></div>
+    <div><div class="fr"><i style="display:inline-block;transform:rotate(-18deg)">w</i></div><h4>Italic <i>w</i> monogram</h4><p>Has a ball terminal like the &amp;, but needs explaining before anyone sees a bird.</p></div>
+    <div><div class="fr"><svg viewBox="0 0 200 140" style="width:46%"><g style="fill:var(--fg)"><circle cx="128" cy="40" r="15"/><path d="M140 34 L160 38 L141 44Z"/><path d="M118 48 C150 60 150 100 112 110 C90 114 70 108 40 124 C60 100 70 70 118 48Z"/></g></svg></div><h4>Bird perched on the <i>ll</i></h4><p>Literal and clip-art. Fights the Bodoni hairlines instead of using them.</p></div>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <span class="lab">Copy changes for step 7</span>
+  <h2 class="d">What gets renamed</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Place</th><th>Now</th><th>Wallbird</th></tr></thead>
+    <tbody>
+      <tr><td>Hero</td><td class="old">Kern &amp; Form</td><td class="new">Wall<i>bird</i> (gull on the i)</td></tr>
+      <tr><td>Hero labels</td><td class="old">Identities that grow with you · Brand identity studio</td><td class="new">Art prints for walls that last · Poster shop</td></tr>
+      <tr><td>Mark section</td><td class="old">One ampersand, in bloom.</td><td class="new">One bird, <i>in bloom.</i></td></tr>
+      <tr><td>Footer logo</td><td class="old">Kern &amp; / Form</td><td class="new">Wall / <i>bird</i></td></tr>
+      <tr><td>Contact</td><td class="old">studio@kernandform.com</td><td class="new">hello@wallbird.co.uk</td></tr>
+      <tr><td>Favicon, touch icon, og-image</td><td class="old">&amp; on garden</td><td class="new">Gull on ink / garden</td></tr>
+    </tbody>
+  </table></div>
+  <p class="lede">Taglines and the email address are placeholders until we write the shop copy in step 7.</p>
+</div></section>
+
+<footer><div class="in"><span class="lab">Wallbird · mark study · 2 Dec 2026 · nothing on the live site has changed</span></div></footer>
+
+<script src="bloom.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var GULL='M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z';
+  var items=[];
+  function add(id,opt,draw){var c=document.getElementById(id);if(!c||!window.KFBloom)return;var g=KFBloom(c,opt);if(!g)return;items.push({c:c,g:g,o:draw,vis:true,mask:!!(opt&&opt.mask)})}
+  add('cHero',{grain:true},{z:1,ox:0});
+  add('cMark',{mask:true,grain:true},{z:1.9,ox:3.1,t0:40});
+  add('cOg',{grain:true},{z:1.1,ox:1.3,t0:20});
+  add('cAv',{grain:true},{z:.7,ox:2.2,t0:60});
+  function fit(it){var r=it.c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));
+    if(it.c.width!==w||it.c.height!==h){it.c.width=w;it.c.height=h;it.s=d;if(it.mask)maskGull(it)}}
+  function maskGull(it){var w=it.c.width,h=it.c.height,m=document.createElement('canvas');m.width=w;m.height=h;var x=m.getContext('2d');
+    var s=Math.min(w*.86/190,h*.9/62);x.translate((w-190*s)/2-6*s,(h-62*s)/2-14*s);x.scale(s,s);x.fillStyle='#fff';x.fill(new Path2D(GULL));it.g.setMask(m)}
+  function sizeAll(){items.forEach(fit)}
+  sizeAll();addEventListener('resize',sizeAll);
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){items.forEach(function(it){if(it.c===e.target)it.vis=e.isIntersecting})})});items.forEach(function(it){io.observe(it.c)})}
+  function draw(t){items.forEach(function(it){if(!it.vis||!it.g.ready())return;it.g.draw({t:t+(it.o.t0||0),z:it.o.z,ox:it.o.ox,s:it.s||1})})}
+  if(reduce){draw(30)}else{var t0=performance.now();(function f(n){draw((n-t0)/1000+20);requestAnimationFrame(f)})(t0)}
+  var wm=document.getElementById('heroWm');
+  document.getElementById('replay').addEventListener('click',function(){wm.classList.remove('fly');void wm.offsetWidth;wm.classList.add('fly')});
+})();
+</script>

@@ -1,0 +1,632 @@
+[
+ {
+  "id": "A01",
+  "option": "Retire it fully",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "A02",
+  "option": "Only in plain copy",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "A03",
+  "option": "Keep as a section ornament",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "A04",
+  "option": "Hidden in the footer",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "A05",
+  "option": "& in the name",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "A06",
+  "option": "& turned into a bird",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "B01",
+  "option": "Gull, italic",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "B02",
+  "option": "Gull, thinner",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "B03",
+  "option": "Gull, symmetric",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B04",
+  "option": "Gull with ball",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B05",
+  "option": "Swallow",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B06",
+  "option": "One pen stroke",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B07",
+  "option": "Round sitting bird",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "B08",
+  "option": "Ball bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B09",
+  "option": "Feather",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "B10",
+  "option": "V tick bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "B11",
+  "option": "Flock of three",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "B12",
+  "option": "No bird at all",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "C01",
+  "option": "Ink, coral bird",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "C02",
+  "option": "All ink",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "C03",
+  "option": "All coral",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "C04",
+  "option": "White on garden",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "C05",
+  "option": "White, coral bird, on garden",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "C06",
+  "option": "White on ink",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "C07",
+  "option": "Ink on coral",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "C08",
+  "option": "Yellow bird",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "C09",
+  "option": "Blue bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "C10",
+  "option": "Pink bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "C11",
+  "option": "Bird changes colour",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "D01",
+  "option": "Mono labels",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "D02",
+  "option": "Edition numbers",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "D03",
+  "option": "Hanging pin",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "D04",
+  "option": "Thin white frames",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "D05",
+  "option": "Pill buttons",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "D06",
+  "option": "Garden strip dividers",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "D07",
+  "option": "Gull as bullet",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "D08",
+  "option": "Coral italic links",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "D09",
+  "option": "Postage-stamp edges",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "D10",
+  "option": "Film grain",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "H01",
+  "option": "Centred name on garden",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "H02",
+  "option": "Name huge, bottom left",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "H03",
+  "option": "Stacked, left aligned",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "H04",
+  "option": "Posters hung on the garden",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "H05",
+  "option": "Split: garden and poster",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "H06",
+  "option": "White page, small logo",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "H07",
+  "option": "Garden only, logo in nav",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "H08",
+  "option": "Garden inside a frame",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "I01",
+  "option": "Coral gull on ink",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "I02",
+  "option": "White gull on garden",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "I03",
+  "option": "Ink gull on white",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "I04",
+  "option": "Italic W",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "I05",
+  "option": "The i with gull",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "I06",
+  "option": "Coral dot only",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "I07",
+  "option": "Wb monogram",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "I08",
+  "option": "Plain garden square",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "M01",
+  "option": "The gull",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "M02",
+  "option": "A giant italic W",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "M03",
+  "option": "The word “bird”",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "M04",
+  "option": "The i and its gull",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "M05",
+  "option": "The whole name",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "M06",
+  "option": "A poster frame",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "M07",
+  "option": "Drop the section",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "N01",
+  "option": "Lands on the i",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N02",
+  "option": "Dot sprouts wings",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N03",
+  "option": "Flies across the garden",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N04",
+  "option": "Flock crosses",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N05",
+  "option": "Letters rise",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N06",
+  "option": "Flap on hover",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N07",
+  "option": "Little hop",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "N08",
+  "option": "Slow drift",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N09",
+  "option": "Garden blooms into the bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N10",
+  "option": "Drawn by a pen",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "N11",
+  "option": "No logo animation",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "P01",
+  "option": "As the dot of the i",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "P02",
+  "option": "Above the W",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "P03",
+  "option": "Between the words",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "P04",
+  "option": "Leaving from the d",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "P05",
+  "option": "Over the ll",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "P06",
+  "option": "Symbol left of name",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "P07",
+  "option": "Symbol above, centred",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "P08",
+  "option": "Replaces the whole i",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "P09",
+  "option": "Inside the b",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "P10",
+  "option": "Under the name",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "T01",
+  "option": "Art prints for walls that last",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "T02",
+  "option": "Posters worth a nail",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "T03",
+  "option": "Something beautiful has landed",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "T04",
+  "option": "Let your walls sing",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "T05",
+  "option": "Prints & posters, from Copenhagen",
+  "mark": "love",
+  "note": "No copenhagen"
+ },
+ {
+  "id": "T06",
+  "option": "Curated wall art",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "T07",
+  "option": "A little colour for the nest",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "T08",
+  "option": "No tagline",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "W01",
+  "option": "All roman",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "W02",
+  "option": "Wall + italic bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W03",
+  "option": "Italic Wall + roman bird",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W04",
+  "option": "All italic",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W05",
+  "option": "Capitals",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W06",
+  "option": "Wide-spaced capitals",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "W07",
+  "option": "All lowercase",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W08",
+  "option": "Two lines, stacked",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W09",
+  "option": "Middle dot",
+  "mark": "love",
+  "note": ""
+ },
+ {
+  "id": "W10",
+  "option": "Capital B",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W11",
+  "option": "Coral “bird”",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W12",
+  "option": "Hairline underline",
+  "mark": "no",
+  "note": ""
+ },
+ {
+  "id": "W13",
+  "option": "Mono small caps",
+  "mark": "maybe",
+  "note": ""
+ },
+ {
+  "id": "W14",
+  "option": "Big W, small rest",
+  "mark": "no",
+  "note": ""
+ }
+]

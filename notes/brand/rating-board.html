@@ -1,0 +1,406 @@
+<title>Wallbird Picks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-italic-400.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-italic-400-ext.woff2) format('woff2');unicode-range:U+0100-024F}
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-normal-400-ext.woff2) format('woff2');unicode-range:U+0100-024F}
+@font-face{font-family:'Inter Tight';font-weight:300;font-display:swap;src:url(fonts/inter-tight-normal-300.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:400;font-display:swap;src:url(fonts/inter-tight-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Geist Mono';font-weight:400;font-display:swap;src:url(fonts/geist-mono-normal-400.woff2) format('woff2')}
+
+/* Layout: a contact sheet. Sticky tally bar, then groups of specimen cards; each card is a swatch you mark Love / Maybe / No. */
+:root{
+  --bg:#ffffff;--fg:#0E2A1D;--muted:rgba(14,42,29,.64);--line:rgba(14,42,29,.14);--tile:#f2f5f2;--coral:#E2492B;
+  --love:#1d7a45;--no:#b3261e;--maybe:#a8741a;--bar:rgba(255,255,255,.92);
+  --ink:#0E2A1D;--white:#ffffff;--yellow:#F9C240;--blue:#3B5CD9;--pink:#F273A8;
+  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--text:"Inter Tight","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1c13;--fg:#e9efe9;--muted:rgba(233,239,233,.64);--line:rgba(233,239,233,.16);--tile:#132a1d;--coral:#F0603F;--love:#4cc27f;--no:#f26a5f;--maybe:#e0a43c;--bar:rgba(10,28,19,.92);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1c13;--fg:#e9efe9;--muted:rgba(233,239,233,.64);--line:rgba(233,239,233,.16);--tile:#132a1d;--coral:#F0603F;--love:#4cc27f;--no:#f26a5f;--maybe:#e0a43c;--bar:rgba(10,28,19,.92);color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-weight:300;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bar)}
+.in{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lab{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.d{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.04}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+
+header.top{padding-block:40px 8px}
+header.top h1{font-size:clamp(40px,6vw,78px);margin:10px 0 0;text-wrap:balance}
+header.top h1 i{color:var(--coral)}
+.how{max-width:64ch;color:var(--muted);margin-top:14px}
+.status{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.status.bad{color:var(--no)}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:24px}
+.bar .in{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;padding-block:10px}
+.tally{display:flex;gap:14px;font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tally b{font-weight:400}
+.t-love{color:var(--love)}.t-maybe{color:var(--maybe)}.t-no{color:var(--no)}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.pill{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);background:transparent;border-radius:999px;padding:6px 11px;cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.jump{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 100%;padding-bottom:2px}
+.jump a{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap;padding:4px 8px;border-radius:999px;border:1px solid transparent}
+.jump a:hover{border-color:var(--line)}
+.copy{margin-left:auto}
+
+section.grp{padding-block:44px 8px;scroll-margin-top:110px}
+section.grp h2{font-size:clamp(30px,3.6vw,46px);margin:6px 0 0}
+section.grp .gq{color:var(--muted);max-width:66ch;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:22px}
+.card{border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;min-width:0;transition:border-color .2s}
+.card[data-v="love"]{border-color:var(--love);box-shadow:inset 0 0 0 1px var(--love)}
+.card[data-v="no"]{opacity:.55}
+.card[data-v="maybe"]{border-color:var(--maybe)}
+.sp{height:170px;background:var(--tile);display:grid;place-items:center;overflow:hidden;position:relative;border-radius:3px 3px 0 0;color:var(--fg)}
+.sp.gd{background:#1d4a2e var(--garden,none) center/cover;color:#fff}
+.sp.ink{background:var(--ink);color:#fff}
+.sp.white{background:#fff;color:var(--ink)}
+.sp.coral{background:var(--coral);color:#fff}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.1;margin:0}
+.cb p{font-size:14px;color:var(--muted)}
+.id{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted)}
+.votes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:auto;padding-top:4px}
+.votes button{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 0;cursor:pointer}
+.votes button[data-k="love"][aria-pressed="true"]{background:var(--love);border-color:var(--love);color:#fff}
+.votes button[data-k="maybe"][aria-pressed="true"]{background:var(--maybe);border-color:var(--maybe);color:#fff}
+.votes button[data-k="no"][aria-pressed="true"]{background:var(--no);border-color:var(--no);color:#fff}
+.note{width:100%;border:1px solid var(--line);background:transparent;border-radius:3px;padding:6px 8px;font-size:13px;resize:vertical;min-height:32px}
+.note::placeholder{color:var(--muted)}
+.play{position:absolute;right:8px;bottom:8px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;background:transparent;color:inherit;border-radius:999px;padding:4px 9px;cursor:pointer;opacity:.8}
+.general{margin-block:50px 70px;border-top:1px solid var(--line);padding-top:36px}
+.general textarea{width:100%;min-height:120px;margin-top:12px;border:1px solid var(--line);background:transparent;border-radius:4px;padding:12px;font-size:15px}
+.hidden-by-filter{display:none}
+
+/* type specimens */
+.w{font-family:var(--display);font-weight:400;letter-spacing:-.03em;white-space:nowrap;line-height:.9;font-size:46px;position:relative}
+.w i{font-style:italic}
+.w .i{position:relative;display:inline-block}
+.w .i svg{position:absolute;width:.34em;height:.17em;left:.02em;top:.07em;overflow:visible}
+.gull{fill:currentColor}
+.c-coral{color:var(--coral)}.c-yellow{color:var(--yellow)}.c-blue{color:var(--blue)}.c-pink{color:var(--pink)}
+.mono{font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.sym{width:46%;fill:currentColor}
+
+/* animations (each runs on load, on Play, and on hover) */
+.an *{animation-play-state:running}
+@keyframes land{0%{transform:translate(4.2em,-1.6em) rotate(-10deg) scale(.5);opacity:0}10%{opacity:1}70%{transform:translate(.06em,-.18em) rotate(4deg)}100%{transform:none}}
+@keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(-.55)}}
+@keyframes sprout{0%,30%{transform:scale(0)}60%{transform:scale(1.25) translateY(-.2em)}100%{transform:none}}
+@keyframes ballout{0%,30%{transform:scale(1);opacity:1}45%,100%{transform:scale(0);opacity:0}}
+@keyframes cross{0%{transform:translate(-160px,40px) scale(.6)}100%{transform:translate(170px,-50px) scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
+@keyframes flock{0%{transform:translate(-150px,30px)}100%{transform:translate(160px,-40px)}}
+@keyframes hop{0%,100%{transform:none}30%{transform:translateY(-.25em) rotate(-6deg)}60%{transform:translateY(0)}}
+@keyframes drift{0%{transform:translate(-120px,0)}50%{transform:translate(0,-18px)}100%{transform:translate(120px,0)}}
+@keyframes bloomin{from{clip-path:circle(0% at 50% 60%)}to{clip-path:circle(75% at 50% 60%)}}
+@keyframes draw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+@keyframes blink{0%,92%,100%{opacity:1}95%{opacity:.1}}
+.run .a-land svg{animation:land 2.4s cubic-bezier(.3,.7,.25,1) both}
+.run .a-land svg g{transform-box:fill-box;transform-origin:50% 85%;animation:flap .24s ease-in-out 7 alternate}
+.run .a-sprout svg{animation:sprout 1.6s cubic-bezier(.3,.7,.25,1) both;transform-origin:30% 80%}
+.a-sprout .ball{position:absolute;width:.11em;height:.11em;border-radius:50%;background:currentColor;left:.08em;top:.1em}
+.run .a-sprout .ball{animation:ballout 1.6s both}
+.run .a-cross{animation:cross 2.6s cubic-bezier(.4,0,.4,1) both}
+.run .a-cross g{transform-box:fill-box;transform-origin:50% 85%;animation:flap .22s ease-in-out 12 alternate}
+.run .a-rise span{display:inline-block;animation:rise 1.2s cubic-bezier(.16,1,.3,1) both}
+.run .a-flock>svg{animation:flock 3s linear both}
+.run .a-flock>svg:nth-child(2){animation-delay:.25s}.run .a-flock>svg:nth-child(3){animation-delay:.5s}
+.run .a-flock g{transform-box:fill-box;transform-origin:50% 85%;animation:flap .26s ease-in-out 12 alternate}
+.run .a-hop svg{animation:hop .9s ease-in-out 2}
+.run .a-drift{animation:drift 3.2s ease-in-out both}
+.run .a-bloom{animation:bloomin 1.8s cubic-bezier(.16,1,.3,1) both}
+.run .a-draw path{stroke-dasharray:300;animation:draw 1.8s ease-out both}
+.a-hover:hover g{transform-box:fill-box;transform-origin:50% 85%;animation:flap .22s ease-in-out 4 alternate}
+@media (prefers-reduced-motion:reduce){.run *{animation:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="gull" viewBox="0 0 200 100"><g><path d="M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z"/><path d="M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z"/></g></symbol>
+  <symbol id="gullthin" viewBox="0 0 200 100"><g><path d="M6 64 C42 24 80 24 99 72 C84 44 50 36 6 64Z"/><path d="M99 72 C116 32 150 18 196 32 C152 28 124 42 101 74Z"/></g></symbol>
+  <symbol id="gullsym" viewBox="0 0 200 100"><g><path d="M10 50 C46 18 80 24 100 64 C80 40 48 34 10 50Z"/><path d="M190 50 C154 18 120 24 100 64 C120 40 152 34 190 50Z"/></g></symbol>
+  <symbol id="gullball" viewBox="0 0 200 110"><g><path d="M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z"/><path d="M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z"/><circle cx="101" cy="88" r="10"/></g></symbol>
+  <symbol id="swallow" viewBox="0 0 200 120"><g><path d="M168 46 C150 40 128 40 112 46 C96 30 70 12 30 6 C62 22 82 40 92 54 C70 60 40 70 8 96 C46 84 70 78 92 66 C96 72 98 80 92 112 C108 90 112 78 114 66 C134 64 152 58 168 46Z"/><circle cx="170" cy="46" r="7"/></g></symbol>
+  <symbol id="perch" viewBox="0 0 200 140"><g><circle cx="128" cy="40" r="15"/><path d="M140 34 L160 38 L141 44Z"/><path d="M118 48 C150 60 150 100 112 110 C90 114 70 108 40 124 C60 100 70 70 118 48Z"/></g></symbol>
+  <symbol id="stroke" viewBox="0 0 200 100"><path d="M8 62 Q55 12 100 66 Q140 18 192 30" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></symbol>
+  <symbol id="ballbird" viewBox="0 0 200 120"><g><circle cx="80" cy="70" r="40"/><circle cx="132" cy="38" r="16"/><path d="M146 34 L170 40 L146 44Z"/><path d="M44 78 L6 100 L50 96Z"/></g></symbol>
+  <symbol id="feather" viewBox="0 0 200 100"><g><path d="M12 88 C60 40 120 14 190 10 C150 36 110 70 40 86 Z"/><path d="M12 88 L190 10" stroke="currentColor" stroke-width="1" fill="none"/></g></symbol>
+  <symbol id="vbird" viewBox="0 0 200 100"><g><path d="M20 30 L96 84 L180 14 L98 70 Z"/></g></symbol>
+</defs></svg>
+
+<header class="top"><div class="in">
+  <span class="lab">Wallbird · rate everything</span>
+  <h1 class="d">Love it, maybe, or <i>no.</i></h1>
+  <p class="how">Tap a button under each option. Add a note wherever you have an opinion (“bird smaller”, “only for Instagram”). Your marks save as you go, and I read them back before building. Skip anything you don't care about.</p>
+  <p class="status" id="status">Connecting to storage…</p>
+</div></header>
+
+<div class="bar"><div class="in">
+  <div class="tally"><span><b id="tMarked">0</b> / <span id="tAll">0</span> marked</span><span class="t-love">Love <b id="tLove">0</b></span><span class="t-maybe">Maybe <b id="tMaybe">0</b></span><span class="t-no">No <b id="tNo">0</b></span></div>
+  <div class="filters" role="group" aria-label="Show">
+    <button class="pill" data-f="all" aria-pressed="true" type="button">All</button>
+    <button class="pill" data-f="open" aria-pressed="false" type="button">Unmarked</button>
+    <button class="pill" data-f="love" aria-pressed="false" type="button">Love</button>
+    <button class="pill" data-f="maybe" aria-pressed="false" type="button">Maybe</button>
+    <button class="pill" data-f="no" aria-pressed="false" type="button">No</button>
+  </div>
+  <button class="pill copy" id="copy" type="button">Copy my picks</button>
+  <nav class="jump" id="jump" aria-label="Groups"></nav>
+</div></div>
+
+<main id="main" class="in"></main>
+
+<div class="in general">
+  <span class="lab">Anything else</span>
+  <h2 class="d" style="font-size:clamp(30px,3.6vw,46px);margin:6px 0 0">General notes</h2>
+  <textarea id="general" placeholder="Overall feelings, references you like, things to avoid…"></textarea>
+</div>
+
+<script src="bloom.js"></script>
+<script>
+(function(){
+/* ---------- specimen helpers ---------- */
+var G=function(id,cls,st){return '<svg class="gull '+(cls||'')+'" viewBox="0 0 200 100" '+(st?'style="'+st+'"':'')+'><use href="#'+(id||'gull')+'"/></svg>'};
+var S=function(id,vb,st,cls){return '<svg class="sym '+(cls||'')+'" viewBox="'+(vb||'0 0 200 100')+'" style="'+(st||'')+'"><use href="#'+id+'"/></svg>'};
+function dotI(dotHtml){return '<span class="i">ı'+dotHtml+'</span>'}
+var GI=function(cls){return dotI('<svg class="gull '+(cls||'')+'" viewBox="0 0 200 100"><use href="#gull"/></svg>')};
+var WB='Wall<i>b'+GI('c-coral')+'rd</i>';
+function W(inner,st,cls){return '<span class="w '+(cls||'')+'" style="'+(st||'')+'">'+inner+'</span>'}
+
+/* ---------- the options ---------- */
+var GROUPS=[
+{id:'word',t:'Wordmark: how the name is set',q:'Only the letters, before any bird. Which way of setting “Wallbird” feels right?',o:[
+ ['W01','All roman','Plain upright Bodoni. Calm, like a gallery sign.',W('Wallbird')],
+ ['W02','Wall + italic bird','Upright “Wall”, italic “bird”. The italic takes over the role of the old &.',W('Wall<i>bird</i>')],
+ ['W03','Italic Wall + roman bird','The opposite: the wall leans, the bird stands.',W('<i>Wall</i>bird')],
+ ['W04','All italic','One flowing word, most like handwriting.',W('<i>Wallbird</i>')],
+ ['W05','Capitals','Roman caps, slightly spaced. More fashion-house.',W('WALLBIRD','font-size:34px;letter-spacing:.06em')],
+ ['W06','Wide-spaced capitals','Very open tracking. Quiet luxury.',W('WALLBIRD','font-size:22px;letter-spacing:.42em')],
+ ['W07','All lowercase','Softer, friendlier, more modern shop.',W('wall<i>bird</i>')],
+ ['W08','Two lines, stacked','Wall over bird. Good for squares and the footer.',W('Wall<br><i>bird</i>','line-height:.86')],
+ ['W09','Middle dot','Wall·bird. Makes the two words readable.',W('Wall<span style="color:var(--coral)">·</span><i>bird</i>')],
+ ['W10','Capital B','WallBird. Clear two-part name, less elegant.',W('Wall<i>Bird</i>')],
+ ['W11','Coral “bird”','Colour does the work instead of only the italic.',W('Wall<i class="c-coral">bird</i>')],
+ ['W12','Hairline underline','A thin rule under “Wall”, like a shelf the bird sits on.',W('<span style="border-bottom:1px solid currentColor;padding-bottom:2px">Wall</span><i>bird</i>')],
+ ['W13','Mono small caps','The nav-chip style used as the whole logo.',W('WALLBIRD','font-family:var(--mono);font-size:18px;letter-spacing:.3em')],
+ ['W14','Big W, small rest','Oversized initial, like a book plate.',W('<span style="font-size:1.6em;vertical-align:-.12em">W</span>all<i>bird</i>')],
+]},
+{id:'amp',t:'The ampersand',q:'Kern & Form’s & has no job in “Wallbird”. What should happen to it?',o:[
+ ['A01','Retire it fully','Gone from the logo and the site.',W('Wall<i>bird</i>')],
+ ['A02','Only in plain copy','“Prints & posters”, “Frames & paper” in text, never in the logo.',W('Prints <i>&amp;</i> posters','font-size:30px')],
+ ['A03','Keep as a section ornament','A big garden-filled & stays on the page as decoration.',W('<i>&amp;</i>','font-size:120px;color:var(--coral)')],
+ ['A04','Hidden in the footer','“Made with care & birdsong” type line. Small nod for regulars.',W('care <i>&amp;</i> birdsong','font-size:26px')],
+ ['A05','& in the name','Wall & Bird. Shown to compare; makes people search “wall and bird”.',W('Wall <i>&amp;</i> Bird','font-size:38px')],
+ ['A06','& turned into a bird','The & rotated and flipped so its ball reads as a head.',W('<i style="display:inline-block;transform:scaleX(-1) rotate(-25deg)">&amp;</i>','font-size:110px')],
+]},
+{id:'bird',t:'Bird shape',q:'If there is a bird, what does it look like? All drawn to match Bodoni’s thick-thin strokes.',o:[
+ ['B01','Gull, italic','Two wings, thick at the shoulder, hairline tips. Right wing higher, like italic type.',S('gull','0 0 200 100','','c-coral')],
+ ['B02','Gull, thinner','Same, more delicate. Closer to the Bodoni hairlines.',S('gullthin','0 0 200 100','','c-coral')],
+ ['B03','Gull, symmetric','Both wings equal. Calmer, more like a classic symbol.',S('gullsym','0 0 200 100','','c-coral')],
+ ['B04','Gull with ball','The Bodoni ball terminal under the wings, as body or head.',S('gullball','0 0 200 110','','c-coral')],
+ ['B05','Swallow','Forked tail, swept wings. More detailed, more “bird”.',S('swallow','0 0 200 120','','c-coral')],
+ ['B06','One pen stroke','A single hairline line. Like a sketch.',S('stroke','0 0 200 100','color:var(--coral)')],
+ ['B07','Round sitting bird','Simple perched silhouette.',S('perch','0 0 200 140','width:36%','c-coral')],
+ ['B08','Ball bird','Built from Bodoni balls: round body, round head, wedge tail.',S('ballbird','0 0 200 120','width:38%','c-coral')],
+ ['B09','Feather','Not a bird, the trace of one.',S('feather','0 0 200 100','','c-coral')],
+ ['B10','V tick bird','Sharp chevron. Very graphic, very small.',S('vbird','0 0 200 100','width:30%','c-coral')],
+ ['B11','Flock of three','Three gulls getting smaller. Reads as distance.','<div style="display:flex;gap:14px;align-items:flex-end;width:70%">'+S('gull','0 0 200 100','width:46%','c-coral')+S('gull','0 0 200 100','width:30%;margin-bottom:24px','c-coral')+S('gull','0 0 200 100','width:18%;margin-bottom:46px','c-coral')+'</div>'],
+ ['B12','No bird at all','Type carries everything.',W('Wall<i>bird</i>','font-size:40px')],
+]},
+{id:'place',t:'Where the bird sits',q:'Assuming the gull: where on or near the name?',o:[
+ ['P01','As the dot of the i','Reads as a word first, bird second.',W(WB)],
+ ['P02','Above the W','Flying over the start of the name.',W('<span style="position:relative">W'+G('gull','c-coral','position:absolute;width:.42em;left:.3em;top:-.32em')+'</span>all<i>bird</i>')],
+ ['P03','Between the words','Small gull in the gap between Wall and bird.',W('Wall'+G('gull','c-coral','width:.38em;vertical-align:.45em;margin:0 .04em')+'<i>bird</i>')],
+ ['P04','Leaving from the d','Flying off the end of the word.',W('Wall<i>bird</i>'+G('gull','c-coral','width:.36em;vertical-align:.9em;margin-left:.02em'))],
+ ['P05','Over the ll','Hovering above the two l’s, the “wall”.',W('Wa<span style="position:relative">ll'+G('gull','c-coral','position:absolute;width:.4em;left:.05em;top:-.3em')+'</span><i>bird</i>')],
+ ['P06','Symbol left of name','Separate mark, then the name. Standard lockup.',W(G('gull','c-coral','width:.8em;vertical-align:.2em;margin-right:.2em')+'Wall<i>bird</i>','font-size:38px')],
+ ['P07','Symbol above, centred','Gull centred over the word. Badge-like.','<div style="display:grid;justify-items:center;gap:6px">'+S('gull','0 0 200 100','width:60px','c-coral')+W('Wall<i>bird</i>','font-size:40px')+'</div>'],
+ ['P08','Replaces the whole i','The gull stands in for the letter.',W('Wall<i>b</i>'+G('gull','c-coral','width:.32em;vertical-align:.12em;margin:0 .02em')+'<i>rd</i>')],
+ ['P09','Inside the b','Tiny gull in the round counter of the b.',W('Wall<i><span style="position:relative">b'+G('gull','c-coral','position:absolute;width:.2em;left:.2em;top:.5em')+'</span>ird</i>')],
+ ['P10','Under the name','Below the baseline, like a signature.','<div style="display:grid;justify-items:center;gap:2px">'+W('Wall<i>bird</i>','font-size:42px')+S('gull','0 0 200 100','width:44px','c-coral')+'</div>'],
+]},
+{id:'color',t:'Colour of the mark',q:'Same logo (gull on the i), different colour pairings.',o:[
+ ['C01','Ink, coral bird','Dark green word, coral gull. Current site colours.',W(WB),''],
+ ['C02','All ink','One colour. Bird only visible by shape.',W('Wall<i>b'+GI('')+'rd</i>'),''],
+ ['C03','All coral','Loud, warm, poster-like.',W('Wall<i>b'+GI('')+'rd</i>','color:var(--coral)'),''],
+ ['C04','White on garden','Hero and share-image version.',W('Wall<i>b'+GI('')+'rd</i>','color:#fff'),'gd'],
+ ['C05','White, coral bird, on garden','The bird stays coral on top of the painting.',W('Wall<i>b'+GI('c-coral')+'rd</i>','color:#fff'),'gd'],
+ ['C06','White on ink','Dark, formal, good for packaging.',W('Wall<i>b'+GI('c-coral')+'rd</i>','color:#fff'),'ink'],
+ ['C07','Ink on coral','Coral background, dark letters. Shop-front energy.',W('Wall<i>b'+GI('')+'rd</i>','color:var(--ink)'),'coral'],
+ ['C08','Yellow bird','The garden’s yellow instead of coral.',W('Wall<i>b'+GI('c-yellow')+'rd</i>'),''],
+ ['C09','Blue bird','The garden’s blue.',W('Wall<i>b'+GI('c-blue')+'rd</i>'),''],
+ ['C10','Pink bird','The garden’s pink.',W('Wall<i>b'+GI('c-pink')+'rd</i>'),''],
+ ['C11','Bird changes colour','A different garden colour per season or collection.','<div style="display:flex;gap:16px">'+['c-coral','c-yellow','c-blue','c-pink'].map(function(c){return S('gull','0 0 200 100','width:50px',c)}).join('')+'</div>',''],
+]},
+{id:'anim',t:'Animation',q:'Tap Play or hover. Which moments would you want on the site?',o:[
+ ['N01','Lands on the i','Flies in, flaps, settles as the dot. Once per visit.',W('Wall<i>b<span class="i a-land">ı<svg class="gull c-coral" viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i>'),'gd',1],
+ ['N02','Dot sprouts wings','The i starts with a normal round dot that opens into the gull.',W('Wall<i>b<span class="i a-sprout">ı<span class="ball"></span><svg class="gull c-coral" viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i>'),'',1],
+ ['N03','Flies across the garden','A gull crosses the hero and leaves. Name stays still.','<div class="a-cross" style="width:70px;color:#fff">'+S('gull','0 0 200 100','width:100%')+'</div>','gd',1],
+ ['N04','Flock crosses','Three gulls, staggered.','<div class="a-flock" style="position:relative;width:60px;height:60px;color:#fff">'+S('gull','0 0 200 100','position:absolute;width:60px;left:0;top:0')+S('gull','0 0 200 100','position:absolute;width:40px;left:-30px;top:30px')+S('gull','0 0 200 100','position:absolute;width:30px;left:-60px;top:6px')+'</div>','gd',1],
+ ['N05','Letters rise','bird rises in after Wall, like the site’s current fade-up.',W('Wall<i class="a-rise"><span>b</span><span style="animation-delay:.1s">i</span><span style="animation-delay:.2s">r</span><span style="animation-delay:.3s">d</span></i>'),'',1],
+ ['N06','Flap on hover','Gull flaps only when you hover the logo (nav, footer).','<div class="a-hover">'+W(WB)+'</div>','',0],
+ ['N07','Little hop','Gull on the i hops twice, now and then.',W('Wall<i>b<span class="i a-hop">ı<svg class="gull c-coral" viewBox="0 0 200 100"><use href="#gull"/></svg></span>rd</i>'),'',1],
+ ['N08','Slow drift','Gull glides slowly across while you scroll.','<div class="a-drift" style="width:60px;color:#fff">'+S('gull','0 0 200 100','width:100%')+'</div>','gd',1],
+ ['N09','Garden blooms into the bird','Mark section: the garden spreads out to fill the gull.','<div class="a-bloom" style="width:72%;height:72%;background:var(--garden) center/cover;display:grid;place-items:center"></div>','',1],
+ ['N10','Drawn by a pen','Single-stroke bird draws itself.','<svg class="sym a-draw" viewBox="0 0 200 100" style="width:52%"><path d="M8 62 Q55 12 100 66 Q140 18 192 30" fill="none" stroke="var(--coral)" stroke-width="3.2" stroke-linecap="round"/></svg>','',1],
+ ['N11','No logo animation','Only the garden moves, as now.',W(WB),'gd',0],
+]},
+{id:'hero',t:'Homepage hero',q:'First screen of the shop. Small sketches of the layout.',o:[
+ ['H01','Centred name on garden','Like Kern & Form today.','<div class="hl" style="width:100%;height:100%;display:grid;place-items:center">'+W('Wall<i>b'+GI('')+'rd</i>','font-size:40px')+'</div>','gd'],
+ ['H02','Name huge, bottom left','Editorial, magazine-cover feel.','<div style="position:absolute;left:10px;bottom:4px">'+W('Wall<i>b'+GI('')+'rd</i>','font-size:46px')+'</div>','gd'],
+ ['H03','Stacked, left aligned','Two lines, big.','<div style="position:absolute;left:12px;bottom:10px">'+W('Wall<br><i>b'+GI('')+'rd</i>','font-size:38px;line-height:.85')+'</div>','gd'],
+ ['H04','Posters hung on the garden','The garden as the wall, real posters in frames on it.','<div style="display:flex;gap:10px;align-items:center">'+['#e9e2d0','#f4f4f4','#E2492B'].map(function(c,i){return '<div style="width:'+[46,62,40][i]+'px;height:'+[64,84,56][i]+'px;background:'+c+';border:4px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.35)"></div>'}).join('')+'</div>','gd'],
+ ['H05','Split: garden and poster','Left the painting, right a featured poster and price.','<div style="display:grid;grid-template-columns:1fr 1fr;width:100%;height:100%"><div style="background:var(--garden) center/cover"></div><div style="background:#fff;display:grid;place-items:center;color:var(--ink)"><div style="width:48px;height:66px;background:#e9e2d0;box-shadow:0 4px 12px rgba(0,0,0,.2)"></div></div></div>',''],
+ ['H06','White page, small logo','No garden on top; poster grid first, garden lower down.','<div style="width:100%;height:100%;padding:12px;display:grid;grid-template-rows:auto 1fr;gap:8px">'+W(WB,'font-size:20px;justify-self:start')+'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">'+'<i style="background:#e9e2d0"></i><i style="background:#1d4a2e"></i><i style="background:#E2492B"></i><i style="background:#ccd6e8"></i>'+'</div></div>','white'],
+ ['H07','Garden only, logo in nav','Full painting, name only in the top-left chip.','<span class="mono" style="position:absolute;left:10px;top:10px;font-size:9px;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:4px 8px">Wallbird</span>','gd'],
+ ['H08','Garden inside a frame','The painting shown as a framed poster on a white wall.','<div style="width:58%;height:78%;border:8px solid #fff;outline:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.18);background:var(--garden) center/cover;display:grid;place-items:center">'+W('Wall<i>bird</i>','font-size:22px;color:#fff')+'</div>','white'],
+]},
+{id:'markx',t:'The big masked section',q:'Replaces “One ampersand, in bloom.” What gets filled with the garden?',o:[
+ ['M01','The gull','“One bird, in bloom.”','<div class="gm" data-m="gull" style="width:88%;height:80%"></div>'],
+ ['M02','A giant italic W','The initial as the hero shape.','<div class="gm" data-m="W" style="width:80%;height:90%"></div>'],
+ ['M03','The word “bird”','Italic word filled with the garden.','<div class="gm" data-m="bird" style="width:92%;height:80%"></div>'],
+ ['M04','The i and its gull','Close-up of the logo’s detail.','<div class="gm" data-m="i" style="width:60%;height:90%"></div>'],
+ ['M05','The whole name','Wallbird filled with paint.','<div class="gm" data-m="Wallbird" style="width:96%;height:70%"></div>'],
+ ['M06','A poster frame','Empty frame shape filled: “your wall, in bloom.”','<div class="gm" data-m="frame" style="width:52%;height:90%"></div>'],
+ ['M07','Drop the section','Go from intro straight to the shop.',W('—','font-size:40px;color:var(--muted)')],
+]},
+{id:'icon',t:'Favicon and avatar',q:'Browser tab, phone icon and Instagram profile picture.',o:[
+ ['I01','Coral gull on ink','Rounded square.','<div style="width:84px;height:84px;border-radius:20px;background:var(--ink);display:grid;place-items:center">'+S('gull','0 0 200 100','width:72%','c-coral')+'</div>'],
+ ['I02','White gull on garden','Circle crop for Instagram.','<div style="width:96px;height:96px;border-radius:50%;background:var(--garden) center/cover;display:grid;place-items:center;color:#fff">'+S('gull','0 0 200 100','width:66%')+'</div>'],
+ ['I03','Ink gull on white','Minimal.','<div style="width:84px;height:84px;border-radius:20px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)">'+S('gull','0 0 200 100','width:72%')+'</div>'],
+ ['I04','Italic W','Letter instead of bird.','<div style="width:84px;height:84px;border-radius:20px;background:var(--ink);display:grid;place-items:center;color:#fff">'+W('<i>W</i>','font-size:54px')+'</div>'],
+ ['I05','The i with gull','The logo detail on its own.','<div style="width:84px;height:84px;border-radius:20px;background:var(--ink);display:grid;place-items:center;color:#fff">'+W('<i>'+GI('c-coral')+'</i>','font-size:80px')+'</div>'],
+ ['I06','Coral dot only','A single Bodoni ball. Abstract.','<div style="width:84px;height:84px;border-radius:20px;background:var(--ink);display:grid;place-items:center"><span style="width:22px;height:22px;border-radius:50%;background:var(--coral)"></span></div>'],
+ ['I07','Wb monogram','Two letters, roman W and italic b.','<div style="width:84px;height:84px;border-radius:20px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)">'+W('W<i>b</i>','font-size:42px')+'</div>'],
+ ['I08','Plain garden square','No mark, just the painting.','<div style="width:84px;height:84px;border-radius:20px;background:var(--garden) center/cover"></div>'],
+]},
+{id:'tag',t:'Tagline',q:'Line under the hero name. Placeholder copy to test the tone.',o:[
+ ['T01','Art prints for walls that last','Calm, quality.',W('Art prints for walls that last','font-size:20px;white-space:normal;text-align:center;padding:0 12px;line-height:1.15')],
+ ['T02','Posters worth a nail','Witty, wall-specific.',W('Posters worth <i>a nail</i>','font-size:26px')],
+ ['T03','Something beautiful has landed','Ties to the bird landing.',W('Something beautiful <i>has landed</i>','font-size:20px;white-space:normal;text-align:center;line-height:1.15;padding:0 10px')],
+ ['T04','Let your walls sing','Bird song, playful.',W('Let your walls <i>sing</i>','font-size:26px')],
+ ['T05','Prints & posters, from Copenhagen','Factual, names the source.',W('Prints <i>&amp;</i> posters','font-size:24px')+'<span class="lab" style="position:absolute;bottom:34px">from Copenhagen</span>'],
+ ['T06','Curated wall art','Short, shop-like, generic.',W('Curated wall art','font-size:26px')],
+ ['T07','A little colour for the nest','Home as nest. Warm.',W('A little colour <i>for the nest</i>','font-size:20px;white-space:normal;text-align:center;line-height:1.15;padding:0 10px')],
+ ['T08','No tagline','Name alone.',W('—','font-size:40px;color:var(--muted)')],
+]},
+{id:'detail',t:'Small details',q:'Recurring touches for the shop pages.',o:[
+ ['D01','Mono labels','Small spaced capitals for sizes and prices, as on the site now.','<div style="display:grid;gap:6px;justify-items:center"><span class="lab">50 × 70 cm · Matte</span><span class="lab" style="color:var(--fg)">€ 39</span></div>'],
+ ['D02','Edition numbers','Each print gets “No. 014” like a numbered edition.',W('No. <i>014</i>','font-size:36px')],
+ ['D03','Hanging pin','A tiny pin or nail above each poster card.','<div style="display:grid;justify-items:center;gap:0"><span style="width:6px;height:6px;border-radius:50%;background:var(--coral)"></span><span style="width:1px;height:12px;background:var(--muted)"></span><div style="width:54px;height:72px;background:#e9e2d0;box-shadow:0 4px 12px rgba(0,0,0,.15)"></div></div>'],
+ ['D04','Thin white frames','Product photos shown inside a thin frame with a shadow.','<div style="width:64px;height:86px;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 8px 18px rgba(0,0,0,.2);background:var(--garden) center/cover"></div>'],
+ ['D05','Pill buttons','Rounded outline buttons, as the site chip.','<span class="pill" style="cursor:default">Add to basket</span>'],
+ ['D06','Garden strip dividers','Thin bands of the painting between sections.','<div style="width:90%;height:14px;background:var(--garden) center/cover;border-radius:2px"></div>'],
+ ['D07','Gull as bullet','The gull marks list items and “new” badges.','<div style="display:grid;gap:6px;font-size:14px">'+['Free UK delivery over £60','Ships in 3–5 days'].map(function(t){return '<span style="display:flex;gap:8px;align-items:center">'+S('gull','0 0 200 100','width:18px','c-coral')+t+'</span>'}).join('')+'</div>'],
+ ['D08','Coral italic links','Links set in italic Bodoni, coral.',W('<i class="c-coral">See the collection</i>','font-size:24px')],
+ ['D09','Postage-stamp edges','Perforated edges on cards and stickers.','<div style="width:70px;height:88px;background:#fff;color:var(--ink);display:grid;place-items:center;-webkit-mask:radial-gradient(circle 4px at 4px 4px,transparent 98%,#000) -4px -4px/10px 10px;mask:radial-gradient(circle 4px at 4px 4px,transparent 98%,#000) -4px -4px/10px 10px">'+S('gull','0 0 200 100','width:60%','c-coral')+'</div>','gd'],
+ ['D10','Film grain','The grain texture from the garden also on photos.','<div style="width:80%;height:70%;background:repeating-radial-gradient(circle at 30% 30%,rgba(14,42,29,.08) 0 1px,transparent 1px 3px),#e9e2d0"></div>'],
+]},
+];
+
+/* ---------- render ---------- */
+var main=document.getElementById('main'),jump=document.getElementById('jump');
+var all=[];
+GROUPS.forEach(function(g){
+  var s=document.createElement('section');s.className='grp';s.id=g.id;
+  s.innerHTML='<span class="lab">'+g.o.length+' options</span><h2 class="d">'+g.t+'</h2><p class="gq">'+g.q+'</p><div class="grid"></div>';
+  var grid=s.querySelector('.grid');
+  g.o.forEach(function(o){
+    var id=o[0],bg=o[4]||'',anim=o[5];
+    var c=document.createElement('article');c.className='card';c.dataset.id=id;
+    c.innerHTML='<div class="sp '+bg+(anim?' run':'')+'">'+o[3]+(g.id==='anim'?'<button class="play" type="button">Play</button>':'')+'</div>'+
+      '<div class="cb"><span class="id">'+id+'</span><h3>'+o[1]+'</h3><p>'+o[2]+'</p>'+
+      '<div class="votes"><button type="button" data-k="love" aria-pressed="false">Love</button><button type="button" data-k="maybe" aria-pressed="false">Maybe</button><button type="button" data-k="no" aria-pressed="false">No</button></div>'+
+      '<textarea class="note" id="note-'+id+'" rows="1" placeholder="Note (optional)"></textarea></div>';
+    grid.appendChild(c);all.push({id:id,g:g.t,t:o[1],el:c});
+  });
+  main.appendChild(s);
+  var a=document.createElement('a');a.href='#'+g.id;a.textContent=g.t.split(':')[0];
+  a.addEventListener('click',function(e){e.preventDefault();s.scrollIntoView({behavior:'smooth'})});jump.appendChild(a);
+});
+document.getElementById('tAll').textContent=all.length;
+
+/* replay animations */
+function replay(sp){sp.classList.remove('run');void sp.offsetWidth;sp.classList.add('run')}
+main.addEventListener('click',function(e){var b=e.target.closest('.play');if(b)replay(b.parentElement)});
+main.querySelectorAll('#anim .sp').forEach(function(sp){sp.addEventListener('mouseenter',function(){if(sp.classList.contains('run'))replay(sp)})});
+
+/* ---------- garden snapshots + masked shapes ---------- */
+function gardenURL(t,ox,z,w,h){try{var c=document.createElement('canvas');c.width=w;c.height=h;var g=window.KFBloom&&KFBloom(c,{keep:true});if(!g)return null;g.draw({t:t,ox:ox,z:z,s:1});return c.toDataURL('image/jpeg',.85)}catch(e){return null}}
+var gu=gardenURL(32,0.6,1.1,640,400);if(gu)document.documentElement.style.setProperty('--garden','url('+gu+')');
+var GULL='M6 64 C42 18 80 20 99 72 C82 40 48 34 6 64Z M99 72 C116 28 150 14 196 32 C152 24 124 40 103 76Z';
+function drawMasks(){
+  if(!gu)return;var img=new Image();img.onload=function(){
+    document.querySelectorAll('.gm').forEach(function(el){
+      var r=el.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.round(r.width*d),h=Math.round(r.height*d);if(!w||!h)return;
+      var c=document.createElement('canvas');c.width=w;c.height=h;c.style.cssText='width:100%;height:100%;display:block';var x=c.getContext('2d');
+      var m=el.dataset.m;x.save();
+      if(m==='gull'){var s=Math.min(w*.95/190,h*.95/62);x.translate((w-190*s)/2-6*s,(h-62*s)/2-14*s);x.scale(s,s);x.fill(new Path2D(GULL))}
+      else if(m==='frame'){x.fillRect(0,0,w,h);x.globalCompositeOperation='destination-out';x.fillRect(w*.12,h*.09,w*.76,h*.82);x.globalCompositeOperation='source-over';x.fillRect(w*.2,h*.18,w*.6,h*.64)}
+      else{var txt=m==='i'?'ı':m,it=m!=='W'||true,fs=h;x.font=(m==='Wallbird'?'':'italic ')+'400 '+fs+'px "Bodoni Moda"';var mt=x.measureText(txt),bw=mt.actualBoundingBoxLeft+mt.actualBoundingBoxRight,bh=mt.actualBoundingBoxAscent+mt.actualBoundingBoxDescent;
+        var k=Math.min(w*.94/bw,h*(m==='i'?.7:.92)/bh);fs*=k;x.font=(m==='Wallbird'?'':'italic ')+'400 '+fs+'px "Bodoni Moda"';mt=x.measureText(txt);
+        var bx=(w-(mt.actualBoundingBoxLeft+mt.actualBoundingBoxRight))/2+mt.actualBoundingBoxLeft,by=(h-(mt.actualBoundingBoxAscent+mt.actualBoundingBoxDescent))/2+mt.actualBoundingBoxAscent+(m==='i'?h*.12:0);
+        x.fillText(txt,bx,by);
+        if(m==='i'){var s2=fs*.0019;x.translate(bx+fs*.04,by-mt.actualBoundingBoxAscent-fs*.2);x.scale(s2,s2);x.fill(new Path2D(GULL))}}
+      x.restore();x.globalCompositeOperation='source-in';x.drawImage(img,0,0,w,h);el.innerHTML='';el.appendChild(c)})};img.src=gu}
+document.fonts.load('italic 400 100px "Bodoni Moda"').then(function(){document.fonts.load('400 100px "Bodoni Moda"').then(drawMasks,drawMasks)},drawMasks);
+
+/* ---------- marks: state, storage ---------- */
+var marks={},status=document.getElementById('status'),db=null,saving={};
+function local(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+var lm=local('wb-marks');if(lm)marks=lm;
+function paint(){
+  var n={love:0,maybe:0,no:0};
+  all.forEach(function(a){var m=marks[a.id]||{};a.el.dataset.v=m.v||'';
+    a.el.querySelectorAll('.votes button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.k===m.v))});
+    var ta=a.el.querySelector('.note');if(document.activeElement!==ta)ta.value=m.note||'';if(m.v)n[m.v]++});
+  tMarked.textContent=n.love+n.maybe+n.no;tLove.textContent=n.love;tMaybe.textContent=n.maybe;tNo.textContent=n.no;applyFilter()}
+function save(id){
+  var m=marks[id]||{};local('wb-marks',marks);
+  if(!db)return;var body={v:m.v||'',note:m.note||'',at:Date.now()};
+  if(saving[id]){saving[id].next=body;return}
+  (function go(b){saving[id]={};db.collection('marks').doc(id).set(b).then(function(){var nx=saving[id].next;delete saving[id];if(nx)go(nx);status.textContent='Saved. I can read your marks.';status.className='status'},function(e){delete saving[id];status.textContent='Could not save ('+(e&&e.code||'error')+'). Your marks stay in this browser; use “Copy my picks” and paste them to me.';status.className='status bad'})})(body)}
+main.addEventListener('click',function(e){var b=e.target.closest('.votes button');if(!b)return;var id=b.closest('.card').dataset.id;var m=marks[id]=marks[id]||{};m.v=m.v===b.dataset.k?'':b.dataset.k;paint();save(id)});
+var nt={};
+main.addEventListener('input',function(e){if(!e.target.classList.contains('note'))return;var id=e.target.closest('.card').dataset.id;(marks[id]=marks[id]||{}).note=e.target.value;clearTimeout(nt[id]);nt[id]=setTimeout(function(){save(id)},700)});
+var gen=document.getElementById('general'),gt;
+gen.value=local('wb-general')||'';
+gen.addEventListener('input',function(){local('wb-general',gen.value);clearTimeout(gt);gt=setTimeout(function(){if(db)db.doc('notes/general').set({text:gen.value,at:Date.now()}).catch(function(){})},800)});
+
+/* filter */
+var filt='all';
+document.querySelectorAll('.filters .pill').forEach(function(b){b.addEventListener('click',function(){filt=b.dataset.f;document.querySelectorAll('.filters .pill').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});applyFilter()})});
+function applyFilter(){all.forEach(function(a){var v=(marks[a.id]||{}).v||'';var show=filt==='all'||(filt==='open'?!v:v===filt);a.el.classList.toggle('hidden-by-filter',!show)})}
+
+/* copy summary */
+document.getElementById('copy').addEventListener('click',function(){
+  var lines=['Wallbird picks'];['love','maybe','no'].forEach(function(k){var l=all.filter(function(a){return (marks[a.id]||{}).v===k});if(l.length){lines.push('',k.toUpperCase()+':');l.forEach(function(a){var n=(marks[a.id]||{}).note;lines.push(a.id+' '+a.t+(n?' — '+n:''))})}});
+  var notes=all.filter(function(a){var m=marks[a.id]||{};return !m.v&&m.note});if(notes.length){lines.push('','NOTES:');notes.forEach(function(a){lines.push(a.id+' '+a.t+' — '+marks[a.id].note)})}
+  if(gen.value)lines.push('','GENERAL: '+gen.value);
+  var txt=lines.join('\n'),btn=this;
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){btn.textContent='Copied'},function(){gen.value=gen.value||'';var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');btn.textContent='Copied'}catch(e){btn.textContent='Select failed'}ta.remove()});
+  setTimeout(function(){btn.textContent='Copy my picks'},1800)});
+
+paint();
+
+/* connect db */
+var timer=setTimeout(function(){if(!db){status.textContent='Storage did not answer. Marks are kept in this browser only; use “Copy my picks” and paste them to me.';status.className='status bad'}},10000);
+if(window.claude&&claude.use){claude.use('db').then(function(d){
+  if(!d){clearTimeout(timer);status.textContent='Saving is off in this view (sign in on claude.ai). Marks stay in this browser; “Copy my picks” works.';status.className='status bad';return}
+  db=d;
+  d.collection('marks').onSnapshot(function(snap){clearTimeout(timer);
+    var had=Object.keys(marks).length;
+    snap.docs.forEach(function(doc){var v=doc.data()||{};if(!saving[doc.id])marks[doc.id]={v:v.v||'',note:v.note||''}});
+    if(!snap.docs.length&&had){Object.keys(marks).forEach(save)}
+    local('wb-marks',marks);paint();status.textContent='Connected. Marks save as you click, and I can read them.';status.className='status'},
+    function(e){clearTimeout(timer);status.textContent='Storage error ('+(e&&e.code||'error')+'). Marks stay in this browser; use “Copy my picks”.';status.className='status bad'});
+  d.doc('notes/general').get().then(function(s){if(s.exists&&!gen.value)gen.value=(s.data()||{}).text||''}).catch(function(){});
+})}else{clearTimeout(timer);status.textContent='Preview mode: marks stay in this browser.'}
+})();
+</script>
