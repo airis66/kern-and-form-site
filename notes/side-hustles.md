@@ -44,7 +44,22 @@ Board: https://claude.ai/artifact/RJSGk9LoksxnYPNrb2J9T1 (105 options; ids below
 - **Icons:** loves coral gull on ink (I01), italic W (I04), plain garden square (I08).
 - **Taglines:** loves "Prints & posters" (T05, **without "from Copenhagen"**) and "A little colour for the nest" (T07). No: "Posters worth a nail".
 - **Details:** loves mono labels (D01), edition numbers "No. 014" (D02), gull as bullet (D07), coral italic links (D08), film grain (D10). No: stamp edges.
-- Open: wordmark W01 vs W09; bird in the wordmark or not; what fills the big section.
+- Decided 2026-12-02 (owner answers):
+  - Wordmark: **Wall·bird**, upright Bodoni, small coral middle dot.
+  - Gull: main logo has no bird. A variant with a small italic gull flying off the d is for the hero and social posts.
+  - Big masked section: **the gull** filled with the garden ("One bird, in bloom.").
+
+#### Final Wallbird spec (for step 7)
+- Logo: Wall·bird (coral dot). Hero/social variant adds the gull (B01/B02 italic, thin) leaving the d.
+- The &: not in the name. Kept in copy ("Prints & posters" as the hero label) and as a footer line. Owner also loved a rotated &-bird (A06); use it as an ornament if a spot comes up.
+- Colours: ink + coral as now; coral-background version (ink type) for packaging or a promo band.
+- Motion: no logo animation. The garden keeps flowing. Maybe later: a small hop.
+- Hero: centred logo on the garden, as now.
+- Big section: garden-filled gull, "One bird, in bloom."
+- Icons: favicon/app icon = coral gull on ink. Social avatar = italic W or plain garden square (owner loved both; pick per platform).
+- Taglines: "Prints & posters" and "A little colour for the nest". No "from Copenhagen".
+- Details: mono labels for sizes/prices, edition numbers (No. 014), gull as list bullet, coral italic links, film grain on photos. Maybe: hanging pin, thin white frames, pill buttons, garden strip dividers.
+- Also liked (no spot yet): round sitting bird (B07), flock of three (B11).
 
 ## 2. Bookstore (classics)
 - Penguin Classics and similar, dropshipped via **Gardners** (UK; ask about their EU/export service).
