@@ -60,3 +60,7 @@ Avoid: Blackwood/Harcourt/Fenwick, which collide with existing booksellers, publ
 - Round 3 favourites: books → Caxton & Locke, Maddox & Grey, Stanhope & Stone; posters → Fleuron, Aster, Étoile, Estampe.
 - Round 5: Fitzroy & Grey REJECTED (looks/sounds awkward, hard to type). Every name must pass 4 tests: looks good, sounds good, easy to remember, easy to type. Second word must have one obvious spelling (Stone, Hale, Vane, Crane; Grey/Locke are risky: Gray/Lock). Posters: Folia passes; Floréal (accent), Lueur and Feuille (spelling) fail.
 - Round 6 (all pass the 4 tests): books → **Winslow & Hale**, Talbot & Crane, Caxton & Hale; posters → **Tilia**, Etta, Calla.
+
+## Current status
+- **Bookstore finalists: Huxley & Stone vs Winslow & Hale.** Decide later.
+- **Poster shop: open.** Botanical/star/French direction didn't land; round 7 tries other genres (Nordic, architecture, gallery, coined, music, paper, home). Round 7 leads: Motif, Amper, Stille.
