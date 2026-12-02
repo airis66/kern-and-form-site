@@ -53,3 +53,8 @@ Avoid: Blackwood/Harcourt/Fenwick, which collide with existing booksellers, publ
 5. Start the MB rename and reactivation paperwork.
 6. Dec and Jan: design both brands (fork the Kern & Form site for posters; build a new heritage site for books).
 7. After 6 Feb 2027: launch.
+
+## Taste notes (2026-12-02)
+- Books: only "Huxley & Stone" landed so far. Liked: **& Stone**, **Locke**, **Grey**. Pattern: crisp 2-syllable surname + short, solid 1-syllable word.
+- Posters: liked **Étoile**. Pattern: one soft, elegant word (French/Latin feel).
+- Round 3 favourites: books → Caxton & Locke, Maddox & Grey, Stanhope & Stone; posters → Fleuron, Aster, Étoile, Estampe.
