@@ -40,7 +40,7 @@ Do one step at a time. After each: short report, update these notes, commit, pus
 2. **Trademarks.** Search "Wallbird" and the chosen bookstore name in the UK IPO, EUIPO and TMview, classes 16 and 35. Report any conflicts.
 3. **Buy domains** (the owner does this). Wallbird: .co.uk, .de, .lt, .uk. Bookstore: per step 1.
 4. **Supplier emails.** Draft them for the owner to send:
-   - The Poster Club: dropship or reseller terms, UK shipping and customs, margins.
+   - The Poster Club: dropship or reseller terms, UK shipping and customs, margins, **which countries they ship to** (Wallbird delivers wherever TPC does; site bullet says "Delivered to your door" until confirmed).
    - Gardners: trade account, EU/export dropship, VAT.
 5. **Company.** Checklist for renaming and reactivating the MB (Registrų centras, VMI VAT, OSS registration).
 6. **Compliance.** Summary of UK VAT for an overseas seller, plus German Impressum and LUCID. Recommend confirming with an accountant.
