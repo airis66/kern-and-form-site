@@ -1,0 +1,55 @@
+# Side hustles: plan and decisions
+
+_Last updated: 2026-12-02_
+
+## The three ideas
+
+### 1. Bookstore (priority: soul project)
+- Sells classics (Penguin Classics and similar). Dropship via **Gardners** (contact their EU/export team).
+- Honest economics: small margins, low demand, heavy competition. Doing it because it fits who I am.
+- Brand: old-money London, a premium law firm's look. Two surnames joined by "&". Quiet, heritage, serif type.
+- Markets: .com, .co.uk and .de use **one name**. Lithuania: **skip for now** (the books are in English and the market is small). If LT happens later, it gets its own name.
+- Working name: "Huxley & Stone" (not final; see shortlist).
+
+### 2. Poster shop (rebrand of Kern & Form)
+- Keep the current kernandform design, type (Bodoni Moda / Inter Tight / Geist Mono) and the ampersand mark. **Change the name.**
+- Products: dropship **The Poster Club** posters (ask whether they run a reseller or dropship programme).
+- Markets: .com, .co.uk, .de, .lt (the LT name can match: posters don't need translating).
+- The name must keep the "X & Y" + ampersand system. Not "&Walsh"-style; it has to be our own.
+
+### 3. Later: the 66 trading app
+- Turn it into an App Store subscription for traders, rename it, and add prop-firm/broker APIs for automatic stats (if possible).
+
+## Company
+- Revive the old **MB** (Lithuanian small partnership) and rename it. Both shops trade under it.
+
+## Timing
+- Dec 2026 and Jan 2027: prep only (names, domains, supplier talks).
+- The Horse year ends at Lunar New Year (**6 Feb 2027**). Launch the sites after the Goat year starts.
+
+## Name shortlists (not yet checked)
+
+**Bookstore** (law-firm style surnames):
+1. **Hollis & Marlowe** ← top pick (Marlowe is a quiet literary nod)
+2. Ashby & Vane (Sibyl Vane, from *Dorian Gray*)
+3. Pemberton & Lisle
+4. Aldridge & Thorne
+5. Huxley & Stone (the original; "Huxley" leans heavily on Aldous Huxley)
+
+Avoid: Blackwood/Harcourt/Fenwick, which collide with existing booksellers, publishers or retailers.
+
+**Poster shop** (typographic or print words, matching Kern & Form):
+1. **Proof & Plate** ← top pick (a printer's proof plus a litho plate; same world as "kern")
+2. Proof & Frame
+3. Ink & Edition
+4. Leading & Line
+5. Sheet & Stone (from lithography)
+
+## Next steps (in order)
+1. Pick 1 or 2 finalists for each shop.
+2. Check that the names are free: domains (.com/.co.uk/.de/.lt), UK IPO + EUIPO trademarks, Companies House, Instagram handles.
+3. Buy the domains for the final names.
+4. Email Gardners (trade account, EU shipping and VAT after Brexit) and The Poster Club (reseller terms).
+5. Start the MB rename and reactivation paperwork.
+6. Dec and Jan: design both brands (fork the Kern & Form site for posters; build a new heritage site for books).
+7. After 6 Feb 2027: launch.
