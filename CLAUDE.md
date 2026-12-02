@@ -1,6 +1,6 @@
 # Project memory
 
-This repo is the Kern & Form site (GitHub Pages, `.nojekyll`). It will be rebranded to **Wallbird**, a poster-dropshipping shop that keeps the current design.
+This repo is the Kern & Form site (GitHub Pages, `.nojekyll`). It is being rebranded to **Wallbird**, a poster-dropshipping shop that keeps the current design (done on branch `claude/friendly-cerf-j3kpn4`; `main` is still Kern & Form).
 
 - Plan, decisions and locked names: `notes/side-hustles.md`. Read it before any branding work.
 - Next steps: `notes/HANDOFF.md`.

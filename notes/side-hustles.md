@@ -1,6 +1,6 @@
 # Side hustles: plan and decisions
 
-_Last updated: 2026-12-02 (Wallbird brand spec locked)_
+_Last updated: 2026-12-02 (Wallbird spec locked; site rebranded on branch `claude/friendly-cerf-j3kpn4`)_
 
 ## 🔒 Locked names
 | Shop | Name | Status |
@@ -13,7 +13,7 @@ Naming is closed. Don't generate new names unless the owner asks.
 The Wallbird brand spec is locked too: implement it, don't reopen it unless the owner asks.
 
 ## 1. Wallbird (posters)
-- Rebrand of Kern & Form: keep the current site design (painted-garden WebGL, Bodoni Moda / Inter Tight / Geist Mono, ink #0E2A1D + coral #E2492B). Replace the name and copy.
+- Rebrand of Kern & Form (done on branch 2026-12-02, not yet on `main`): keep the current site design (painted-garden WebGL, Bodoni Moda / Inter Tight / Geist Mono, ink #0E2A1D + coral #E2492B). Replace the name and copy.
 - Mark: first proposal (italic "bird", gull as i-dot, landing animation) was **superseded** by the owner's picks below. Study: https://claude.ai/artifact/KuP7MwzFpJZ18aVxbyjfFS (source `notes/brand/mark-study.html`).
 - Supplier: **The Poster Club** (Denmark). Ask whether they have a dropship or reseller programme.
 - **Domains: no .com.** wallbird.com is held by HugeDomains (about €4k): rejected.
@@ -59,6 +59,7 @@ Raw marks: `notes/brand/picks.json`. Board source: `notes/brand/rating-board.htm
 - Also liked (no spot yet): round sitting bird (B07), flock of three (B11).
 
 ## 2. Bookstore (classics)
+- Site: a reserve frame (holding page, then catalogue) is a future task; see HANDOFF step 8.
 - Penguin Classics and similar, dropshipped via **Gardners** (UK; ask about their EU/export service).
 - Economics: thin margins, low demand, heavy competition. Built because it fits the owner.
 - Brand: old-money London, a premium law firm's look. Two surnames joined by "&", serif type, heritage.
