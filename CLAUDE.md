@@ -1,7 +1,12 @@
 # Project memory
 
-This repo is the Kern & Form site (GitHub Pages, `.nojekyll`). It is being repurposed: Kern & Form gets renamed into a poster-dropshipping shop that keeps the current design and ampersand mark.
+This repo is the Kern & Form site (GitHub Pages, `.nojekyll`). It will be rebranded to **Wallbird**, a poster-dropshipping shop that keeps the current design.
 
-The side-hustle plan, decisions and name shortlists are in `notes/side-hustles.md`. Read it before any branding or naming work.
+- Plan, decisions and locked names: `notes/side-hustles.md`. Read it before any branding work.
+- Next steps: `notes/HANDOFF.md`.
+- Locked names:
+  - Posters: **Wallbird** (no .com; .co.uk/.de/.lt/.uk)
+  - Books: **Huxley & Stone** or **Winslow & Hale**
+  - Don't propose new names unless asked.
 
-Note: with `.nojekyll`, every file on `main` is publicly served, `notes/` included. Keep the planning notes off `main`, or delete them before merging.
+Warning: with `.nojekyll`, every file on `main` is publicly served, `notes/` included. Keep the planning notes off `main`, or delete them before merging.
