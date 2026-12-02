@@ -59,3 +59,4 @@ Avoid: Blackwood/Harcourt/Fenwick, which collide with existing booksellers, publ
 - Posters: liked **Étoile**. Pattern: one soft, elegant word (French/Latin feel).
 - Round 3 favourites: books → Caxton & Locke, Maddox & Grey, Stanhope & Stone; posters → Fleuron, Aster, Étoile, Estampe.
 - Round 5: Fitzroy & Grey REJECTED (looks/sounds awkward, hard to type). Every name must pass 4 tests: looks good, sounds good, easy to remember, easy to type. Second word must have one obvious spelling (Stone, Hale, Vane, Crane; Grey/Locke are risky: Gray/Lock). Posters: Folia passes; Floréal (accent), Lueur and Feuille (spelling) fail.
+- Round 6 (all pass the 4 tests): books → **Winslow & Hale**, Talbot & Crane, Caxton & Hale; posters → **Tilia**, Etta, Calla.
