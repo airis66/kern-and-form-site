@@ -428,3 +428,8 @@ _None survived: every one we tried is taken on .ai._
 - **Obsid** is short and strong, but the Obsidian app is in software, close to our field. It needs a trademark look before choosing.
 - **Amberdesk** is the only two-word name. It's warm and Lithuanian (amber), but Amber- is crowded in the Baltics, and the owner asked for single words from round 6 on.
 - **All five are pending:** TMview (classes 35, 41, 42), a Lithuanian company register lookup, social handles, and the price at the registrar.
+
+## Owner's questions after the final five (2026-12-03)
+
+- **ametist.com:** taken and in use. Registered in 2000 via RU-CENTER; the live site belongs to a St Petersburg seller of furniture foam and upholstery fabric. Different field, not for sale. .com isn't needed: ametist.ai and ametist.lt are both free.
+- **emerald.ai:** taken, but **listed for sale**. Registered in 2018 at GoDaddy, it is parked on Afternic (GoDaddy's domain marketplace) and redirects to https://forsale.godaddy.com/forsale/emerald.ai. The price is hidden from automated requests; the owner can see it at that link. emerald.lt and emerald.com are taken too (emerald.com since 1997). Don't buy without the owner deciding.
