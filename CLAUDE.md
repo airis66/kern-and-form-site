@@ -7,7 +7,7 @@ _Last updated 2026-12-03._
 - Each session works on its own branch. Start from the **newest `claude/*` branch that has `notes/HANDOFF.md`**, and carry the notes forward on your branch:
   1. Fetch the branches: `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`
   2. For each one, compare `git log -1 --format=%ci <branch> -- notes`.
-- Base branch as of 2026-12-03: `claude/affectionate-cannon-mrk9t0`.
+- Base branch as of 2026-12-03: `claude/trusting-mendel-32txnc` (naming round 1; before that `claude/affectionate-cannon-mrk9t0`).
 - Older notes on `claude/friendly-cerf-j3kpn4`, `claude/blissful-goodall-1v2fgs` and `claude/side-hustle-branding-dcrh7g` are out of date (they still plan the poster shop).
 
 ## Owner's priorities (2026-12-03)
