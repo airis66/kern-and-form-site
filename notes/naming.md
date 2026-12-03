@@ -5,16 +5,16 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
 - **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
-- **Kept for the final (27):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald, Emeral, Kristl, Obsid, Olivin, Sidon, Herona, Ametist, Lengv (as lengv.ai), Mistrel.
+- **Kept for round 9 (27), now narrowed to the final five below:** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald, Emeral, Kristl, Obsid, Olivin, Sidon, Herona, Ametist, Lengv (as lengv.ai), Mistrel.
 - **Round 3 done (2026-12-03):** 842 names checked, 144 rated, **all 144 "no"**.
 - **Round 4 done (2026-12-03):** 463 checked, 120 rated. Love: Dayform. Maybe: Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
 - **Round 5 done (2026-12-03):** 952 checked, 142 rated. Maybe: Silfur, Osvald. The rest no.
 - **Round 6 done (2026-12-03):** 865 checked, 132 rated. Maybe: Emeral, Kristl, Obsid, Olivin. The rest no.
 - **Round 7 done (2026-12-03):** 879 checked, 160 rated. Maybe: Sidon, Herona, Ametist, Lengv (lengv.ai), Mistrel. The rest no.
 - **Round 8 done (2026-12-03):** 511 checked, 159 of 160 rated (Patikim left unrated). Maybe: Osvalt, Cristl, Opalas, Tolygi (tolygi.ai), Opsid. The rest no.
-- **Round 9 published (2026-12-03), the final:** 38 names: the 27 kept, the 5 round-8 maybes, the owner's own Emerai, and 5 more built like it. All re-checked the same day: free on .ai and .lt, plus a company and brand screen (Lithuania included). Each card has a "Make this the one" button.
-- **Waiting for the owner's pick** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (pick in `notes/final9`, marks in `ratings9`, notes in `notes/general9`).
-- **Then:** record the pick here and in CLAUDE.md "Name". Before buying: TMview search (classes 35, 41, 42) and the registrar price. Don't buy without the owner.
+- **Round 9 done (2026-12-03), the final board:** 38 rated. Maybe: Emerai, Emeral, Ametist, Obsid, Amberdesk. No loves; the other 33 no. No "Make this the one" pick yet.
+- **FINAL FIVE:** **Emerai, Emeral, Ametist, Obsid, Amberdesk.** All free on .ai and .lt (re-checked 2026-12-03); all taken on .com. See "## The final five" below.
+- **Next: the final pick, in a new session.** Prompt: `notes/FINAL-PICK-PROMPT.md`. Then record it here and in CLAUDE.md "Name". Don't buy without the owner.
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -403,3 +403,28 @@ _None survived: every one we tried is taken on .ai._
 | **Silverform** | Maybe in round 4 | free | free | taken | Silver + form. | Nothing found with this name. |
 | **Sundesk** | Maybe in round 4 | free | free | taken | Sun + desk. | Nothing found with this name. |
 | **Sunform** | Maybe in round 4 | free | free | taken | Sun + form. | Nothing found with this name. |
+
+## Round 9 ratings (owner, 2026-12-03)
+
+- **Maybe (5):** Emerai, Emeral, Ametist, Obsid, Amberdesk. **No (33):** everything else, including Claude's other picks (Berilai, Herona, Silfur, Kristl), all 15 other two-word names, and every round-8 maybe.
+- No notes and no "Make this the one" pick. The owner asked for the final list, the notes saved, and a handoff prompt for picking the final name in a new session.
+
+## The final five (2026-12-03)
+
+**They're all gemstones:** emerald (twice), amethyst, obsidian and amber, Lithuania's national stone. That's the thread across nine rounds: a gem, short, familiar, nudged a little.
+
+| Name | Built from | .ai | .lt | .com | Since | Screen (2026-12-03) |
+|---|---|---|---|---|---|---|
+| **Emerai** | emerald + ai; -ai also reads as a Lithuanian plural | free | free | taken | owner's idea, round 9 | Clean. No Emerai or "Emer AI" found. Nearest: Emirai SRL (small Romanian firm). emer.ai is registered (someone else). |
+| **Emeral** | emerald, cut short | free | free | taken | maybe in rounds 6 and 9 | Clean. No company named Emeral; many Emerald ones, none in our field. |
+| **Ametist** | amethyst, Nordic spelling; ametist.ai reads *ametistai*, 'amethysts' | free | free | taken | maybe in rounds 7 and 9 | Near: UAB Ametistus (Lithuania) and Ametist Int OÜ (Estonia), neither in our field. |
+| **Obsid** | obsidian, cut short | free | free | taken | maybe in rounds 6 and 9 | ⚠ Close to Obsidian, the well-known note-taking app (software). |
+| **Amberdesk** | amber + desk | free | free | taken | maybe in rounds 4 and 9 | No Amberdesk found. Amber- names are common in Baltic business (e.g. Amber Grid, Amberlo legal software in Lithuania). |
+
+**Claude's read, for the pick session:**
+- **Emerai** has the cleanest screen and says "AI" out loud: it fits an AI-automation business, it's the owner's own idea, and it reads naturally to a Lithuanian ear. Risk: people may spell it "Emeray" or "Emirai". Check that it's still easy to say on the phone.
+- **Emeral** is the plainest and easiest to spell, a word anyone recognises. It doesn't hint at AI.
+- **Ametist** has a bonus: ametist.ai reads as the Lithuanian word. There's a near-namesake in Lithuania, but in another field.
+- **Obsid** is short and strong, but the Obsidian app is in software, close to our field. It needs a trademark look before choosing.
+- **Amberdesk** is the only two-word name. It's warm and Lithuanian (amber), but Amber- is crowded in the Baltics, and the owner asked for single words from round 6 on.
+- **All five are pending:** TMview (classes 35, 41, 42), a Lithuanian company register lookup, social handles, and the price at the registrar.

@@ -1,20 +1,24 @@
 # Handoff: AI automation side hustle
 
-_As of 2026-12-03. Base branch: `claude/affectionate-cannon-mrk9t0` (see CLAUDE.md for how to find the newest notes)._
+_As of 2026-12-03 (end of naming). Base branch: `claude/trusting-mendel-32txnc` (see CLAUDE.md for how to find the newest notes)._
 
 ## State
 - **Main focus is Trading and Signeda.** They are outside this repo; leave them untouched.
 - **Side hustle:** set up AI automation (Claude for Small Business + Claude Code) for local businesses. Plan: `notes/ai-automation.md`.
 - **The site design stays;** the name and branding change. The live site (`main`, kernandform.com) still shows the Wallbird poster preview.
-- **The name is being chosen** in a separate session (`notes/NAMING-PROMPT.md` → `notes/naming.md`).
+- **Naming: nine rounds done; final five chosen:** Emerai, Emeral, Ametist, Obsid, Amberdesk. All free on .ai and .lt. The final pick happens in a new session: `notes/FINAL-PICK-PROMPT.md`. Details: `notes/naming.md`, "The final five".
 - **Teardown hasn't started:** `notes/teardown.md`.
 
 ## Steps
 Do one at a time. After each: short report, update the notes, commit, push, and wait for the go-ahead. Ask before anything that costs money, sends email, deletes or cancels.
 
-### 0. Name ← NOW (separate session)
-- Generate and check names (.ai and .lt domains, Lithuanian brands, trademarks).
-- The owner rates them and picks. Saved in `notes/naming.md`.
+### 0. Name ← NOW: final pick (new session, `notes/FINAL-PICK-PROMPT.md`)
+- Done: nine rating rounds (nearly 5,000 names checked) → final five: **Emerai, Emeral, Ametist, Obsid, Amberdesk**.
+- To do:
+  1. Re-check domains and prices (don't buy).
+  2. Deeper checks: TMview/EUIPO, Lithuanian register, social handles, meanings.
+  3. A side-by-side artifact of the five in the real site design, with a scorecard.
+  4. The owner picks. Record it in `notes/naming.md` ("Final pick"), CLAUDE.md "Name", and here.
 
 ### 1. Teardown of old projects (Claude + owner, same day as step 0 or 2)
 - Follow `notes/teardown.md`:
@@ -80,4 +84,4 @@ Wording: "completed Anthropic's AI Fluency for Small Businesses course". Never "
 ## Watch out
 - With `.nojekyll`, everything on `main` is public. Keep `notes/` and `CLAUDE.md` off `main`.
 - Domain checks by DNS alone can be wrong; always confirm at the registrar.
-- Prompts: `notes/NAMING-PROMPT.md` (now) and `notes/NEXT-PROMPT.md` (build session).
+- Prompts: `notes/FINAL-PICK-PROMPT.md` (now: pick the name), then `notes/NEXT-PROMPT.md` (build session). `notes/NAMING-PROMPT.md` is done (the naming rounds).

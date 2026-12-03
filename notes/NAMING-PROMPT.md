@@ -1,5 +1,7 @@
 # Prompt: naming session (run now)
 
+_Status: **done** (2026-12-03). Nine rounds ran on `claude/trusting-mendel-32txnc`; the final five are in `notes/naming.md`. For the final pick, use `notes/FINAL-PICK-PROMPT.md`._
+
 Paste this into a new Claude Code session on `airis66/kern-and-form-site`:
 
 ---

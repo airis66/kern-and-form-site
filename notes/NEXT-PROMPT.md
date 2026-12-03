@@ -8,13 +8,13 @@ Start building my AI automation side hustle.
 
 Setup:
 1. Run `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`.
-2. Start from the newest claude/* branch that has notes/HANDOFF.md. It should include notes/naming.md from my naming session; if none does, use `claude/affectionate-cannon-mrk9t0`.
+2. Start from the newest claude/* branch that has notes/HANDOFF.md. It should include notes/naming.md with my final pick; if none does, use `claude/trusting-mendel-32txnc`.
 3. Read CLAUDE.md, then notes/HANDOFF.md, notes/teardown.md, notes/ai-automation.md and notes/naming.md.
 
 Context: my main focus is Trading and Signeda; don't touch them. Posters (Wallbird) are stopped and the bookstore is on hold. I love the current site design, so it stays: only the name, branding and copy change.
 
 In this order:
-1. Name: confirm my pick from notes/naming.md. If I haven't picked yet, show me the shortlist and ask.
+1. Name: confirm my pick from notes/naming.md ("Final pick"). If I haven't picked yet, run notes/FINAL-PICK-PROMPT.md first. The final five are Emerai, Emeral, Ametist, Obsid and Amberdesk.
 2. Teardown (notes/teardown.md) with the Hostinger tools:
    - List my domains and subscriptions.
    - kernandform.co.uk, .de and .lt: remove the DNS records that point at GitHub Pages, and the ImprovMX MX records on .de.

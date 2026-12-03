@@ -7,7 +7,7 @@ _Last updated 2026-12-03._
 - Each session works on its own branch. Start from the **newest `claude/*` branch that has `notes/HANDOFF.md`**, and carry the notes forward on your branch:
   1. Fetch the branches: `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`
   2. For each one, compare `git log -1 --format=%ci <branch> -- notes`.
-- Base branch as of 2026-12-03: `claude/trusting-mendel-32txnc` (naming round 1; before that `claude/affectionate-cannon-mrk9t0`).
+- Base branch as of 2026-12-03: `claude/trusting-mendel-32txnc` (naming rounds 1–9; before that `claude/affectionate-cannon-mrk9t0`).
 - Older notes on `claude/friendly-cerf-j3kpn4`, `claude/blissful-goodall-1v2fgs` and `claude/side-hustle-branding-dcrh7g` are out of date (they still plan the poster shop).
 
 ## Owner's priorities (2026-12-03)
@@ -21,9 +21,16 @@ _Last updated 2026-12-03._
    - Bookstore: **on hold.** Saved names: **Huxley & Stone**, **Winslow & Hale**.
 
 ## Name
-- **Being chosen now** in a separate naming session (prompt: `notes/NAMING-PROMPT.md`). Results go to `notes/naming.md`.
-- Target domains: **.ai** and **.lt**.
-- Don't invent names outside that work unless the owner asks.
+- **Final five (2026-12-03), after 9 rounds:** **Emerai, Emeral, Ametist, Obsid, Amberdesk.** All gemstones. All free on .ai and .lt; .com taken (not needed).
+  - Emerai: emerald + ai, the owner's own idea. Cleanest screen.
+  - Emeral: emerald, cut short.
+  - Ametist: amethyst; ametist.ai reads *ametistai* in Lithuanian.
+  - Obsid: close to the Obsidian app, so check trademarks.
+  - Amberdesk: Amber- is crowded in the Baltics.
+- **Final pick: not made yet.** Run `notes/FINAL-PICK-PROMPT.md` in a new session. Facts and checks are in `notes/naming.md` ("The final five").
+- Target domains: **.ai** and **.lt**. Don't buy without the owner.
+- Taste learned (for any future naming): mostly single words, 4–7 letters, a familiar root (often a gem) nudged a little. No "&", no "-form" (Amberdesk is the one two-word name left).
+- Rating board (rounds 1–9): https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR
 
 ## Design: stays (the owner loves it)
 - What stays:
