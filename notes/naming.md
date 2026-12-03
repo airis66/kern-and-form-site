@@ -5,14 +5,15 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
 - **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
-- **Kept for the final (22):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald, Emeral, Kristl, Obsid, Olivin.
+- **Kept for the final (27):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald, Emeral, Kristl, Obsid, Olivin, Sidon, Herona, Ametist, Lengv (as lengv.ai), Mistrel.
 - **Round 3 done (2026-12-03):** 842 names checked, 144 rated, **all 144 "no"**.
 - **Round 4 done (2026-12-03):** 463 checked, 120 rated. Love: Dayform. Maybe: Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
 - **Round 5 done (2026-12-03):** 952 checked, 142 rated. Maybe: Silfur, Osvald. The rest no.
 - **Round 6 done (2026-12-03):** 865 checked, 132 rated. Maybe: Emeral, Kristl, Obsid, Olivin. The rest no.
-- **Round 7 published (2026-12-03):** 879 new names checked, 160 on the board, all free on both .ai and .lt. Gems cut short, crystal combos, Lithuanian words that read with .ai (the Burt.ai / Ker.ai idea), sky and wind, ancient lands, feasts, everyday things in other languages, automation helpers, short names.
-- **Waiting for the owner's round-7 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings7`; earlier rounds in `ratings6` … `ratings`).
-- **Next (owner's plan):** the final round: the 22 kept names plus the round-7 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
+- **Round 7 done (2026-12-03):** 879 checked, 160 rated. Maybe: Sidon, Herona, Ametist, Lengv (lengv.ai), Mistrel. The rest no.
+- **Round 8 published (2026-12-03), the last round of new names:** 511 names checked, 160 on the board, all free on both .ai and .lt. It has versions of every kept name and liked reference, plus new words in the same shape. A "Claude's picks" chip shows the 12 strongest.
+- **Waiting for the owner's round-8 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings8`; earlier rounds in `ratings7` … `ratings`).
+- **Next (owner's plan): round 9, the final.** The 27 kept names plus the round-8 loves and maybes. They get the full checks (Lithuania by name, TMview, a web brand screen), then the pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -299,3 +300,42 @@ _None survived: every one we tried is taken on .ai._
 - **Everyday things, other languages (21):** Ziegel, Tegl, Tijolo, Mattone, Spaten, Skovl, Hjul, Klokke, Glocke, Waage, Spegel, Kniv, Skruv, Kirja, Mejsel, Kerze, Purje, Kirves, Tunna, Siemen, Leima
 - **Automation: helpers & machines (12):** Jazar, Karakur, Kobald, Kaukis, Haltija, Talosa, Searo, Seolfor, Fuzee, Herona, Ktesib, Beorht
 - **Short names (4):** Bertel, Burtel, Burlin, Leofric
+
+## Round 7 ratings (owner, 2026-12-03)
+
+- **Maybe:** Sidon, Herona, Ametist, Lengv (lengv.ai = *lengvai*, 'easily'), Mistrel. The other 155 no.
+- **Note on Emeralda (no):** "Emerald.ai taken?" Yes: emerald.ai, emerald.lt and emerald.com are all registered.
+- **General note:** "Check samana.ai". samana.ai, samana.lt and samana.com are all registered.
+- **In chat:** "Opal.ai?" opal.ai, opal.lt and opal.com are all registered.
+- **The owner's plan:** round 8 is the final round of new names (160, plus versions of every liked name); round 9 is the final round of all liked names.
+
+## What the picks have in common (after round 7)
+
+- **19 liked single words:** 11 kept (Silfur, Osvald, Emeral, Kristl, Obsid, Olivin, Sidon, Herona, Ametist, Lengv, Mistrel), plus 8 references whose domains are taken (Zephyr, Azur, Opal, Lyra, Burt, Kerai, Samana, Emerald).
+- **Shape:** 4 to 7 letters, mostly two syllables, and 15 of the 19 have an l or r. They end on l, r, d, n, t or a.
+- **Two kinds:** a familiar root nudged (Emeral, Kristl, Olivin, Obsid, Ametist, Mistrel, Herona), or a short real word from another language or age (Silfur, Osvald, Sidon, Lyra, Lengv).
+- **Declined across rounds 3 to 7:** added endings (Crystin, Opalyn, Selenix), Kry- coinages, long gem names (Aquamarin, Tourmalin), Nordic everyday words, feasts, ancient lands with hard clusters (Bukhara, Kashgar), and automation words.
+- **Risks to check in the final:** Mistrel is one letter from Mistral AI (a large AI company, so a real trademark risk in this field). Obsid is close to Obsidian (the note-taking app). Lyra has several brands.
+
+## Round 8 (2026-12-03), the last round of new names
+
+- **511 names checked:** 237 had .ai taken (DNS), 27 more had .lt taken, 247 were free on both. The best 188 were re-checked by WHOIS; registered: Zephel, Azor, Boral, Kydon, Amrit, Vitruv, Carme, Thebe, Aoede, Adrastea.
+- **Cut to reach 160:** Mikl, Tindr, Silphur, Ebusus, Sickl, Mistrale, Mistrol, Sidonn, Heronn, Amettist, Emerall, Kristil, Osveld, Samanah, Kruopsci, Ladl, Dayforme, Atsargi. Reasons for the notable ones: Mikl (mikl.ai would read 'miklai', not the real word 'mikliai'); Tindr (reads as Tinder); Silphur (reads as sulphur); Ebusus (reads as 'abuses'); Sickl (starts with 'sick'); Mistrale (too close to Mistral AI); Mistrol (too close to Mistral AI); Kruopsci (hard to read without the Lithuanian letters); Atsargi (warning signs say 'Atsargiai!', meaning careful).
+- **Versions:** each kept name and liked reference was re-spelt, softened, cut or taken into another language (for example Osvard 'god-guardian', Smeral from Italian 'smeraldo', Ametisto, Esperanto for amethyst, and Keraia, Greek for antenna).
+- **Claude's picks (12):** Osvard, Smeral, Silfen, Keraia, Gregal, Austrel, Corund, Gullin, Philona, Laisv, Sekming, Ivald. Gullin has a gull in it, which fits the site's gull mark.
+- **Flagged on the board:** Mestral, Mestrel, Mystrel, Mistryl and Mistrelle (close to Mistral AI); Obsida and Obsidal (close to Obsidian).
+- **Board fix:** the filter chips never hid cards in rounds 5 to 7, because the card style overrode `hidden`. Fixed in round 8.
+
+### On the board
+
+- **Versions: gems & stones (34):** Silfor, Sylfur, Silfar, Silfir, Zilfur, Silfen, Silfura, Emerel, Smeral, Smerald, Esmeral, Emaral, Emerold, Emeryn, Kristle, Cristl, Kristla, Kristell, Obsida, Opsid, Obzid, Obsidal, Obsit, Olivyn, Olivien, Olavin, Olivina, Olevin, Ametis, Amatist, Ametisto, Ametiste, Opaal, Opalle
+- **Versions: names & places (28):** Osvalt, Osvold, Osvard, Osvar, Ozvald, Osvind, Asvald, Osvel, Sidun, Zidon, Saidon, Sidonis, Seidon, Herone, Herono, Erona, Herena, Heronda, Lengvi, Lyrana, Burtl, Burtis, Keraia, Kerei, Kerais, Samanna, Samanai, Samano
+- **Versions: winds & sky (12):** Mestral, Mestrel, Mystrel, Mistryl, Mistrelle, Zephyl, Zephren, Zeffir, Zephyrin, Azurra, Azurio, Azurn
+- **Versions: Bloomwork & co (8):** Bloomwerk, Blomwork, Blomst, Blomdesk, Daeform, Dagform, Leafwerk, Lumenwerk
+- **Winds, like Mistrel (19):** Gregal, Xaloc, Cierzo, Galerna, Kosava, Leveche, Migjorn, Tramunt, Vendaval, Austrel, Etesia, Zondal, Garbin, Aeolin, Eolan, Ventel, Vindel, Brizel, Grecal
+- **Ancient ports & thinkers, like Sidon (10):** Motya, Leptis, Sestos, Sostrat, Kyrene, Thasos, Siphnos, Byblon, Phaon, Sidonios
+- **Soft names, like Lyra (4):** Philona, Metona, Euporie, Kalyra
+- **Stones & metals, like Silfur (16):** Corund, Opalas, Ferrel, Argel, Zinnar, Stalor, Gullin, Malmar, Sidabr, Kristol, Opalit, Titanit, Gulsten, Silvsten, Moonsten, Skiffer
+- **Lithuanian .ai, like Lengv (11):** Laisv, Paprast, Tvirt, Aukst, Tolygi, Pastovi, Patikim, Efektyvi, Dosni, Zvali, Sekming
+- **Cut short, like Kristl (8):** Chisl, Treadl, Tinsl, Steepl, Cirrel, Loomel, Pivel, Gimbel
+- **Old names, like Osvald (10):** Osgar, Osbern, Osred, Osward, Oslac, Ordric, Edmer, Ansvald, Arnvid, Ivald
