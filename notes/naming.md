@@ -5,12 +5,13 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
 - **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
-- **Kept for the final (16):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
+- **Kept for the final (18):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald.
 - **Round 3 done (2026-12-03):** 842 names checked, 144 rated, **all 144 "no"**.
 - **Round 4 done (2026-12-03):** 463 checked, 120 rated. Love: Dayform. Maybe: Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
-- **Round 5 published (2026-12-03), the last new-name round:** 952 new names checked, 143 on the board, all free on both .ai and .lt. Short single names (other languages, myth, stars and planets, first names, names made from the liked words) plus "&" names in the Kern & Form shape.
-- **Waiting for the owner's round-5 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings5`; earlier rounds in `ratings4` … `ratings`).
-- **Next (owner's plan):** the final round: the 16 kept names plus the round-5 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
+- **Round 5 done (2026-12-03):** 952 checked, 142 rated. Maybe: Silfur, Osvald. The rest no.
+- **Round 6 published (2026-12-03):** 865 new names checked, 132 on the board, all free on both .ai and .lt. One word each (no "form", no "&"): crystals cut short or re-spelt in English, real crystal names, a few Claude-like first names, crystal and light in other languages, Nordic words like Silfur, Nordic names like Osvald.
+- **Waiting for the owner's round-6 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings6`; earlier rounds in `ratings5` … `ratings`).
+- **Next (owner's plan):** the final round: the 18 kept names plus the round-6 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -250,3 +251,25 @@ _None survived: every one we tried is taken on .ai._
 - **First names (14):** Malte, Ottoline, Leontine, Leonce, Ombeline, Bertille, Eulalie, Benedetta, Osvald, Ettore, Saverio, Irja, Ottone, Cyprien
 - **Made from your words (26):** Dayon, Dayvo, Dayen, Daylen, Dayzen, Dayva, Daylon, Daystra, Formaday, Daywerk, Werkday, Ambric, Amberon, Ambyr, Ambrin, Ambrelle, Ambrex, Silvra, Silvane, Silvon, Silvaro, Evenor, Evenna, Ambreo, Dayvia, Evenra
 - **Stones, metals & old words (5):** Glaesum, Sucina, Argentea, Waybook, Glaesaria
+
+## Round 5 ratings (owner, 2026-12-03)
+
+- **Maybe:** Silfur, Osvald. The other 140 no (every & name, every coined Day-/Amber-/Silv- name); no notes.
+- In chat: "This round was better but you stuck on 'form'"; **no & and no two words, one single word**. Explore the **crystal** theme; analyse the liked names and make 120 new ones. Then: take **Claude** as a reference for a few, and **crystals altered, shortened, simplified or English-ified**.
+- **Read of the taste:** Silfur (Icelandic for silver) and Osvald (Nordic name) are both short, two syllables, Nordic, ending on a firm consonant, and Silfur is a material word, like the earlier amber, silver, lumen and oak maybes. Soft Latin and Italian endings (-a, -ia), French girls' names, star names and coined Day- names all got "no".
+
+## Round 6 (2026-12-03)
+
+- **865 new names checked in three batches:** 534 had .ai taken (DNS), 11 more had .lt taken, 320 were free on both. WHOIS re-check dropped: Quartz, Brina, Silvur, Srebro, Elof, Otso, Vidar, Hildur, Lucen, Fluor, Iolo, Turmalin, Blaise, Dominique, Angstrom.
+- **Picked over on .ai:** nearly every real crystal (Quartz, Kyanite, Calcite, Fluorite, Obsidian, Selenite, Morion, Heliodor) and nearly every short first name (Hugo, Felix, Otto, Jules, Lucien, Basile, Blaise, Dominique) is registered. Cut-short and re-spelt crystals are mostly free.
+- **Screened out:** near-duplicates (Petalit next to Petalite, Ametrin next to Ametrine), two-word fusions (Icespar, Glasvik, Klarvik, Isfjord), and hard openings (Hl-, Gn-, Dz-).
+
+### On the board
+
+- **Crystal, simplified (40):** Quarz, Kristl, Krysta, Kryst, Krystar, Crystin, Crystel, Crystle, Krysal, Kryzal, Krysto, Crystalin, Crystalyn, Zirkon, Spinell, Rutil, Olivin, Beryll, Opell, Opalyn, Opaleen, Opalen, Celestyn, Fluorit, Florit, Calcit, Larvik, Adula, Heliod, Obsid, Tourma, Argyr, Emeral, Aquamar, Hyalin, Hyalon, Vitrel, Quarzen, Lustor, Selenix
+- **Crystal & stone (10):** Petalite, Larvikite, Fulgurite, Ulexite, Ametrine, Celestite, Silfurberg, Lapidar, Cabochon, Adularia
+- **Like Claude (9):** Anselme, Hilaire, Hugues, Emmerich, Silvere, Elouan, Ostwald, Torbern, Friedel
+- **Crystal & light, other languages (19):** Krystallos, Suisho, Bolor, Glaes, Rimfrost, Givre, Fasett, Bjartur, Bjarmi, Geisli, Leiftur, Glitra, Sindur, Neisti, Ljusna, Helk, Loiste, Kvarc, Merevaik
+- **Nordic words, like Silfur (24):** Malmur, Jokull, Kyrr, Varmi, Tindur, Reynir, Smidur, Lipur, Fimur, Dugur, Hagur, Kraftur, Ylur, Dogun, Slojd, Nordljus, Arany, Kuld, Askja, Tinde, Lindur, Aldan, Vindur, Brising
+- **Nordic names, like Osvald (22):** Ingvald, Edvald, Arnvald, Ragnvald, Osvin, Torleif, Severi, Ilmar, Ulrik, Waldemar, Lorens, Mauritz, Ingolf, Halfdan, Steinar, Bjarne, Eilif, Hallvard, Torstein, Sunniva, Vigdis, Torunn
+- **New names (8):** Silvald, Isvald, Kristvald, Solvald, Glimvald, Argvald, Silfa, Silvrin
