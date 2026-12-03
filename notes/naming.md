@@ -5,13 +5,14 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
 - **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
-- **Kept for the final (18):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald.
+- **Kept for the final (22):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform, Silfur, Osvald, Emeral, Kristl, Obsid, Olivin.
 - **Round 3 done (2026-12-03):** 842 names checked, 144 rated, **all 144 "no"**.
 - **Round 4 done (2026-12-03):** 463 checked, 120 rated. Love: Dayform. Maybe: Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
 - **Round 5 done (2026-12-03):** 952 checked, 142 rated. Maybe: Silfur, Osvald. The rest no.
-- **Round 6 published (2026-12-03):** 865 new names checked, 132 on the board, all free on both .ai and .lt. One word each (no "form", no "&"): crystals cut short or re-spelt in English, real crystal names, a few Claude-like first names, crystal and light in other languages, Nordic words like Silfur, Nordic names like Osvald.
-- **Waiting for the owner's round-6 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings6`; earlier rounds in `ratings5` … `ratings`).
-- **Next (owner's plan):** the final round: the 18 kept names plus the round-6 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
+- **Round 6 done (2026-12-03):** 865 checked, 132 rated. Maybe: Emeral, Kristl, Obsid, Olivin. The rest no.
+- **Round 7 published (2026-12-03):** 879 new names checked, 160 on the board, all free on both .ai and .lt. Gems cut short, crystal combos, Lithuanian words that read with .ai (the Burt.ai / Ker.ai idea), sky and wind, ancient lands, feasts, everyday things in other languages, automation helpers, short names.
+- **Waiting for the owner's round-7 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings7`; earlier rounds in `ratings6` … `ratings`).
+- **Next (owner's plan):** the final round: the 22 kept names plus the round-7 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -273,3 +274,28 @@ _None survived: every one we tried is taken on .ai._
 - **Nordic words, like Silfur (24):** Malmur, Jokull, Kyrr, Varmi, Tindur, Reynir, Smidur, Lipur, Fimur, Dugur, Hagur, Kraftur, Ylur, Dogun, Slojd, Nordljus, Arany, Kuld, Askja, Tinde, Lindur, Aldan, Vindur, Brising
 - **Nordic names, like Osvald (22):** Ingvald, Edvald, Arnvald, Ragnvald, Osvin, Torleif, Severi, Ilmar, Ulrik, Waldemar, Lorens, Mauritz, Ingolf, Halfdan, Steinar, Bjarne, Eilif, Hallvard, Torstein, Sunniva, Vigdis, Torunn
 - **New names (8):** Silvald, Isvald, Kristvald, Solvald, Glimvald, Argvald, Silfa, Silvrin
+
+## Round 6 ratings (owner, 2026-12-03)
+
+- **Maybe:** Emeral, Kristl, Obsid, Olivin, all from "Crystal, simplified". The other 128 no; no notes.
+- **Read of the taste:** the four maybes are well-known gems with the end trimmed (emerald, crystal, obsidian, olivine) so the gem still shows. Declined: added endings (Crystin, Opalyn, Celestyn, Selenix), Nordic spellings that add letters (Zirkon, Spinell, Beryll), obscure roots (Adula, Heliod, Argyr), Kry- coinages, and every Nordic word, Nordic name, Claude-like French name and -vald coinage.
+- In chat: 160 new; analyse picks and declines; dig deeper on crystal combos and alterations; shorter one- or two-syllable words; many types (ancient, other languages, names, cities, lands, galaxies, holidays, everyday objects like brick or shovel, altered or not, and ideas that reflect automation).
+- **References from the owner:** Zephyr ("from the HBO war series with Sienna Miller"), Azur, Opal, Lyra ("I like"), Burt.ai / Burtai, Kerai. Burt.ai and Ker.ai read as the Lithuanian words *burtai* (magic) and *kerai* (spells).
+- **Checked on request (2026-12-03):** zephyr (.com and .ai taken, .lt free), azur (.com and .ai taken, .lt free), opal (all taken), burt, burtai and ker (all taken), kerai (.ai free, .com and .lt taken), lyra (all taken).
+
+## Round 7 (2026-12-03)
+
+- **879 new names checked:** 564 had .ai taken (DNS), 43 more had .lt taken, 272 were free on both. WHOIS re-check dropped: Marbl, Zephir, Rakt, Alcyon, Leonid, Galatea, Zanzibar, Plinth, Plog, Shikigami, Sollers, Governor, Ulric, Edwin. Trimmed for taste to reach 160: Kamaj, Uost, Kaln, Draug, Sudov, Aegina, Merop, Jadyr, Zircyl, Emeryd, Obsidyr, Olivyr, Kristyr.
+- **The Lithuanian .ai idea:** the best-sounding ones are taken on .ai (greit, puiki, gudri, sumani, rami, ger, trak, aitvar, kauk, safyr, rakt). The board keeps the free ones (tiksli.ai = tiksliai 'precisely', tyli.ai = tyliai 'quietly', sapn.ai = sapnai 'dreams', inkar.ai = inkarai 'anchors' …).
+
+### On the board
+
+- **Gems, cut short (43):** Sapphir, Amethys, Ameth, Turquois, Perid, Malachit, Carnel, Labrad, Rhodon, Tourmalin, Aventurin, Aquamarin, Chalcedon, Hematit, Magnetit, Dolomit, Porphyr, Travertin, Meteorit, Celestit, Adamantin, Obsidan, Opali, Sardon, Chrysol, Iolit, Kunzit, Morganit, Lazurit, Azurin, Rhodolit, Almandin, Emerl, Jaspe, Coralin, Emeraud, Ametist, Topaze, Moissan, Ammolit, Smarag, Turkis, Kristlo
+- **Crystal combos & re-spellings (19):** Zaphyr, Zafyr, Zephiro, Silphyr, Silfyr, Silvyr, Azurel, Azuryl, Azzur, Opazur, Lyrazur, Lyran, Emeryl, Kristyl, Opalyr, Obsyd, Olyvin, Rubyl, Emeralda
+- **Lithuanian .ai words (27):** Tiksli, Tyli, Taupi, Sauni, Aiski, Taikli, Lengv, Proting, Tvarking, Sklandzi, Stebukl, Burtinink, Barstuk, Genij, Sapn, Inkar, Sparn, Gintar, Deimant, Vanag, Mazg, Ratuk, Svyturi, Perkun, Elektren, Molet, Birz
+- **Sky, stars & winds (9):** Mistrel, Cygna, Rigell, Capel, Orionid, Draconid, Khamsin, Grecale, Libeccio
+- **Ancient places & lands (13):** Sidon, Istria, Noricum, Khiva, Balkh, Sudovia, Skalv, Punia, Hyperbor, Moravia, Kashgar, Raetia, Bukhara
+- **Holidays & feasts (12):** Lammas, Imbolc, Beltan, Samain, Valborg, Midsommar, Nowruz, Vesak, Floralia, Saturnalia, Kupal, Jonsok
+- **Everyday things, other languages (21):** Ziegel, Tegl, Tijolo, Mattone, Spaten, Skovl, Hjul, Klokke, Glocke, Waage, Spegel, Kniv, Skruv, Kirja, Mejsel, Kerze, Purje, Kirves, Tunna, Siemen, Leima
+- **Automation: helpers & machines (12):** Jazar, Karakur, Kobald, Kaukis, Haltija, Talosa, Searo, Seolfor, Fuzee, Herona, Ktesib, Beorht
+- **Short names (4):** Bertel, Burtel, Burlin, Leofric
