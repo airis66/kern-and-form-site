@@ -5,11 +5,12 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
 - **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
-- **Kept for the final (owner: "lock the ones I liked"):** Bloomwork, Bloomdesk, Bloomform, Bloomful, Leafwork.
+- **Kept for the final (16):** Bloomwork, Bloomdesk, Dayform, Bloomform, Bloomful, Leafwork, Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
 - **Round 3 done (2026-12-03):** 842 names checked, 144 rated, **all 144 "no"**.
-- **Round 4 published (2026-12-03):** 463 new names checked, 120 on the board, all free on both .ai and .lt. Two plain English words joined into one, like Bloomwork; neutral, no bloom, birds or garden.
-- **Waiting for the owner's round-4 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings4`; earlier rounds in `ratings3`, `ratings2`, `ratings`).
-- **Next (owner's plan):** a final round with every name the owner has liked (the kept five plus round-4 loves and maybes). Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
+- **Round 4 done (2026-12-03):** 463 checked, 120 rated. Love: Dayform. Maybe: Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform.
+- **Round 5 published (2026-12-03), the last new-name round:** 952 new names checked, 143 on the board, all free on both .ai and .lt. Short single names (other languages, myth, stars and planets, first names, names made from the liked words) plus "&" names in the Kern & Form shape.
+- **Waiting for the owner's round-5 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings5`; earlier rounds in `ratings4` … `ratings`).
+- **Next (owner's plan):** the final round: the 16 kept names plus the round-5 loves and maybes. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -227,3 +228,25 @@ _None survived: every one we tried is taken on .ai._
 - **Materials (42):** Stonedesk, Stoneform, Oakwork, Oakhand, Ashwork, Ashdesk, Elmwork, Elmdesk, Ironform, Goldform, Goldhand, Silverdesk, Silverform, Brasswork, Brassdesk, Brassmark, Copperwork, Copperform, Linenwork, Linendesk, Linenform, Saltwork, Saltdesk, Chalkwork, Chalkdesk, Slatework, Slatedesk, Amberwork, Amberdesk, Amberform, Ivorywork, Ivoryform, Pearlwork, Pearldesk, Cedardesk, Cedarform, Olivework, Mintwork, Mintdesk, Sagedesk, Flintwork, Flintform
 - **Sea & land (18):** Tidework, Tidedesk, Brookwork, Brookdesk, Covework, Covedesk, Baywork, Baydesk, Crestwork, Crestdesk, Glenwork, Glendesk, Havendesk, Valework, Valedesk, Ridgedesk, Peakfield, Mosswork
 - **Steady hands (18):** Keelwork, Keeldesk, Keelform, Helmform, Helmline, Sailwork, Saildesk, Sailform, Archwork, Emberwork, Emberdesk, Sparkfield, Beacondesk, Anchorwork, Liftdesk, Riseform, Folkwork, Folkdesk
+
+## Round 4 ratings (owner, 2026-12-03)
+
+- **Love:** Dayform. **Maybe:** Amberdesk, Amberform, Evendesk, Evenwork, Lumenwork, Moonform, Oakwork, Silverform, Sundesk, Sunform. The rest no; no notes.
+- In chat: lock in the picks; 120-150 **new, shorter, single-word** names, preferably not real words ("a name"): misspellings, other-language, ancient, mythical, planet names, derivatives, "anything" (examples given: Stripe, Uber, Claude, Runway, Obsidian, TradingView, Bolt, Booking, Hostinger, Anthropic, Nvidia). Bring back the "&" (the Kern & Form ampersand) in the name or logo. Both .ai and .lt. This is the final new-name round; then a final list from everything liked.
+
+## Round 5 (2026-12-03)
+
+- **952 new names checked in three batches:** 704 had .ai taken (DNS), 15 more had .lt taken, 233 were free on both. The best 143 made the board after a WHOIS re-check; dropped on re-check: Vesper, Ergon, Akari, Kriya, Eir, Sunna, Copia, Brigid, Arkas, Dulcinea, Ines, Ylva, Sixtine, Formata, Kairon, Stilus, Hematite.
+- **The .ai space is picked over:** almost every short real word, myth name, star or classic machine is taken, e.g. Jacquard, Pascaline, Orrery, Kontor, Hansa, Talos, Seshat, Moneta, Kohaku, Tagwerk, Formosa, Vega, Lyra. What is free is longer, rarer, or newly made.
+- **The & group:** every "X & Y" pair tried was free on both (domain written e.g. dayandform.ai). Built on the liked words, mostly in the Kern & Form shape (Day & Form, Amber & Form, Silver & Form…).
+- **Screened out:** 'th' (Elnath, Lesath, Peitho), 'Hor-' (Horologe), hard-to-say (Kiviuq, Hyrrokkin, Weywot), brand clashes (Ventra = Chicago transit card, Aurix = Infineon chips), misspelt Lithuanian (Vakarine).
+
+### On the board
+
+- **With an & (38):** Day & Form, Sun & Form, Moon & Form, Amber & Form, Silver & Form, Oak & Form, Even & Form, Lumen & Form, Bloom & Form, Leaf & Form, Day & Oak, Amber & Oak, Oak & Amber, Sun & Silver, Moon & Amber, Silver & Oak, Day & Ember, Hale & Day, Day & Hale, Ward & Day, Stone & Day, Ash & Amber, Oak & Iron, Sun & Stone, Moon & Stone, Day & Silver, Amber & Day, Oak & Day, Stone & Form, Linen & Form, Ember & Form, Gold & Form, Elm & Form, Iron & Form, Form & Day, Sun & Oak, Moon & Silver, Amber & Stone
+- **Other languages (31):** Silfur, Hopea, Dagur, Morgon, Farita, Kanryo, Dagsverk, Dagwerk, Meriggio, Expedita, Diurnum, Mainichi, Dagslys, Eiken, Placida, Albore, Svetla, Valoisa, Argyra, Quotidia, Giornata, Oraria, Operosa, Formella, Confecta, Daggry, Dagning, Taccuino, Mezzodi, Pihla, Hajnal
+- **Myth & legend (17):** Grian, Delling, Orvandil, Aurvandil, Gefjon, Vellamo, Kaleva, Rosmerta, Matuta, Savitri, Brigantia, Alsvid, Orichalc, Skinfaxi, Hausos, Arduinna, Tellervo
+- **Stars & planets (12):** Gaspra, Ryugu, Tarazed, Alderamin, Sualocin, Denebola, Halimede, Albiorix, Dimidium, Itokawa, Alphecca, Taygete
+- **First names (14):** Malte, Ottoline, Leontine, Leonce, Ombeline, Bertille, Eulalie, Benedetta, Osvald, Ettore, Saverio, Irja, Ottone, Cyprien
+- **Made from your words (26):** Dayon, Dayvo, Dayen, Daylen, Dayzen, Dayva, Daylon, Daystra, Formaday, Daywerk, Werkday, Ambric, Amberon, Ambyr, Ambrin, Ambrelle, Ambrex, Silvra, Silvane, Silvon, Silvaro, Evenor, Evenna, Ambreo, Dayvia, Evenra
+- **Stones, metals & old words (5):** Glaesum, Sucina, Argentea, Waybook, Glaesaria
