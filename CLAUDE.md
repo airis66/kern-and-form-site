@@ -1,27 +1,50 @@
 # Project memory
 
-_Last updated 2026-12-03. Memory branch: `claude/affectionate-cannon-mrk9t0`. It replaces the notes on `claude/friendly-cerf-j3kpn4`, `claude/blissful-goodall-1v2fgs` and `claude/side-hustle-branding-dcrh7g`, which are out of date (they still plan the poster shop)._
+_Last updated 2026-12-03._
+
+## Where the notes live (read first)
+- Notes are kept on `claude/*` branches, never on `main`: `main` is the public site.
+- Each session works on its own branch. Start from the **newest `claude/*` branch that has `notes/HANDOFF.md`**, and carry the notes forward on your branch:
+  1. Fetch the branches: `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`
+  2. For each one, compare `git log -1 --format=%ci <branch> -- notes`.
+- Base branch as of 2026-12-03: `claude/affectionate-cannon-mrk9t0`.
+- Older notes on `claude/friendly-cerf-j3kpn4`, `claude/blissful-goodall-1v2fgs` and `claude/side-hustle-branding-dcrh7g` are out of date (they still plan the poster shop).
 
 ## Owner's priorities (2026-12-03)
 1. **Main focus: Trading and Signeda.** Not part of this repo. Leave them untouched unless the owner asks.
-2. **Side hustle: setting up AI automation for local businesses.** It uses Claude for Small Business in Cowork, plus Claude Code for custom work. This repo's site will become the website for it.
-   - **The name is still open.** Don't rename the site or suggest names until the owner asks.
-   - Plan and what we learned: `notes/ai-automation.md`.
-   - Next steps: `notes/HANDOFF.md`.
+2. **Side hustle: AI automation setup for local businesses** (Claude for Small Business in Cowork, plus Claude Code for custom work). This repo's site becomes its website.
+   - Plan and facts: `notes/ai-automation.md`.
+   - Step-by-step: `notes/HANDOFF.md`.
+   - Teardown of the old projects: `notes/teardown.md`.
 3. **Stopped or on hold** (details in `notes/side-hustles.md`):
-   - **Posters (Wallbird): stopped 2026-12-03.** Both shop models needed UK and DE VAT registration ("No for now"). The Wallbird plans and brand files were dropped from these notes and survive only in git history.
-   - **Bookstore: on hold ("maybe later").** Saved names: **Huxley & Stone** and **Winslow & Hale**.
+   - Posters (Wallbird): **stopped** 2026-12-03, because it needed UK and DE VAT.
+   - Bookstore: **on hold.** Saved names: **Huxley & Stone**, **Winslow & Hale**.
 
-## Repos
-- Keep only this repo (`airis66/kern-and-form-site`, kernandform.com).
-- The owner deletes the others in GitHub, because the session proxy can't delete repos:
-  - `kern-and-form-site-uk` (kernandform.co.uk)
-  - `kern-and-form-site-de` (kernandform.de)
-  - Probably `kern-and-form-site-lt` too (owner to confirm).
-- After deleting them, remove the DNS records that point kernandform.co.uk and kernandform.de at GitHub Pages. Otherwise someone else could serve a site on those domains.
+## Name
+- **Being chosen now** in a separate naming session (prompt: `notes/NAMING-PROMPT.md`). Results go to `notes/naming.md`.
+- Target domains: **.ai** and **.lt**.
+- Don't invent names outside that work unless the owner asks.
+
+## Design: stays (the owner loves it)
+- What stays:
+  - painted-garden WebGL hero
+  - Bodoni Moda (display), Inter Tight (text), Geist Mono (labels)
+  - ink `#0E2A1D` + coral `#E2492B`
+  - mono labels, edition-style numbering, film grain
+  - the small italic gull mark: it can stay if the new name fits a bird
+- What changes: only the **name, branding and copy**. All Wallbird wording goes ("Prints & posters", "A little colour for the nest", "One bird, in bloom.", hello@wallbird.co.uk).
+
+## Repos and domains
+- Keep only this repo (`airis66/kern-and-form-site`).
+- **The owner deletes** `kern-and-form-site-uk`, `-de` and `-lt` in GitHub; the session proxy can't delete repos.
+- All four kernandform domains (.com, .co.uk, .de, .lt) are at **Hostinger** and point at GitHub Pages. The teardown order is in `notes/teardown.md`.
+- **Keep kernandform.com serving the site** until the new domain works.
 
 ## Site rules
-- `main` is live on GitHub Pages (`.nojekyll`), so every file on `main` is public. Keep `notes/` and `CLAUDE.md` off `main`.
-- To publish site changes, copy only the site files to `main` (`git checkout <branch> -- index.html privacy.html ...`). Never do a full merge.
-- `main` still shows the Wallbird poster preview from 2026-12-02. It changes when the AI automation site is built (HANDOFF step 6).
-- The repo is public, so these branch notes can be read on GitHub too.
+- `main` is live on GitHub Pages (`.nojekyll`): every file on `main` is public. Keep `notes/` and `CLAUDE.md` off `main`.
+- To publish, copy only the site files to `main` (`git checkout <branch> -- index.html privacy.html ...`). Never do a full merge.
+- The repo is public, so branch notes can be read on GitHub too.
+
+## Working rules
+- One step at a time. After each step: short report, update the notes, commit, push, wait for the go-ahead.
+- Ask before anything that costs money, sends email, deletes or cancels.

@@ -1,44 +1,83 @@
 # Handoff: AI automation side hustle
 
-_As of 2026-12-03. Branch: `claude/affectionate-cannon-mrk9t0`. Next session: start from this branch._
+_As of 2026-12-03. Base branch: `claude/affectionate-cannon-mrk9t0` (see CLAUDE.md for how to find the newest notes)._
 
 ## State
 - **Main focus is Trading and Signeda.** They are outside this repo; leave them untouched.
-- **Side hustle:** set up AI automation (Claude for Small Business + Claude Code) for local businesses. The name is open.
-- **Stopped:** posters (Wallbird), because they needed UK and DE VAT registration.
-- **On hold:** bookstore (names saved in `notes/side-hustles.md`).
-- **Live site:** `main` (kernandform.com) still shows the Wallbird poster preview.
-- **Repos:** `kern-and-form-site-uk` and `-de` are still to be deleted by the owner; `-lt` is to be confirmed.
+- **Side hustle:** set up AI automation (Claude for Small Business + Claude Code) for local businesses. Plan: `notes/ai-automation.md`.
+- **The site design stays;** the name and branding change. The live site (`main`, kernandform.com) still shows the Wallbird poster preview.
+- **The name is being chosen** in a separate session (`notes/NAMING-PROMPT.md` → `notes/naming.md`).
+- **Teardown hasn't started:** `notes/teardown.md`.
 
-## Next steps
-Do one step at a time. After each step: report, update the notes, commit, push, and wait for the owner's go-ahead. Ask before anything that costs money or sends email.
+## Steps
+Do one at a time. After each: short report, update the notes, commit, push, and wait for the go-ahead. Ask before anything that costs money, sends email, deletes or cancels.
 
-1. **Repos (owner).**
-   - Delete `kern-and-form-site-uk` and `kern-and-form-site-de` (and `-lt` if wanted): GitHub → repo → Settings → General → Danger Zone → Delete this repository.
-   - Then remove the DNS records for kernandform.co.uk and kernandform.de that point at GitHub Pages.
-2. **Training (owner, ~2 h).** Take "AI Fluency: Framework & Foundations", then "AI Fluency for Small Businesses" on anthropic.skilljar.com and get the certificate.
-3. **Self-setup (owner, Claude helps).**
-   - Claude desktop app, Cowork, Claude for Small Business toggle. This also confirms it works outside the US.
-   - Connect Google Workspace and run the invoice chaser on a test invoice.
-   - Note the friction. Claude turns the notes into the install checklist.
-4. **Market and price.**
-   - Choose LT first or UK first, the target business types, and the setup fee and retainer.
-   - Get the VAT answer from an accountant.
-5. **Name.** The owner picks it. Use the naming rules in `notes/side-hustles.md`, and check the domains.
-6. **Website (this repo).**
-   - Turn the Wallbird preview into the services site. Keep the design; write new copy: what we do, the workflows, how it works, pricing or "from", contact.
-   - Update `privacy.html`.
-   - Publish to `main` the usual way (site files only).
-7. **Sales kit, in Lithuanian and English:**
-   - one-page offer
-   - pitch script and objection answers
-   - client reference sheet template
-   - follow-up email
-   - simple data-processing agreement (to be checked by a professional)
-8. **Pilots.** One or two businesses the owner knows (e.g. Ti amo, MZ Beauty), at a discount, for a testimonial.
-9. **Company.** Revive and rename the MB, and register for VAT if the accountant says so.
+### 0. Name ← NOW (separate session)
+- Generate and check names (.ai and .lt domains, Lithuanian brands, trademarks).
+- The owner rates them and picks. Saved in `notes/naming.md`.
+
+### 1. Teardown of old projects (Claude + owner, same day as step 0 or 2)
+- Follow `notes/teardown.md`:
+  - **Claude**, via Hostinger: remove the DNS records, turn off auto-renew, list the subscriptions.
+  - **Owner**: delete the three repos (after the DNS step), check the email, ImprovMX.
+- Keep kernandform.com live until step 5 is done.
+
+### 2. Anthropic course and certificate (owner, ~2 h, free)
+1. Make a free account at anthropic.skilljar.com.
+2. Take "AI Fluency: Framework & Foundations" (recommended first).
+3. Take "AI Fluency for Small Businesses". It ends with a quiz and a certificate with a verify link.
+4. Save the verify link for the website and the pitch.
+
+Wording: "completed Anthropic's AI Fluency for Small Businesses course". Never "Anthropic certified".
+
+### 3. Own Claude account and self-setup (owner, Claude guides)
+1. Buy **Claude Pro** (~$20/month) for yourself.
+2. In the desktop app, open Cowork and switch on **Claude for Small Business**. This also confirms it works in Lithuania.
+3. Connect Google Workspace.
+4. Run the invoice chaser on a test invoice and note the friction. Claude turns it into `notes/install-checklist.md`.
+
+### 4. Domain and email for the new name (owner buys)
+- Buy the chosen .ai and/or .lt domain (Hostinger).
+- Set up an email address on it (e.g. hello@...).
+
+### 5. Website rebrand (Claude, this repo)
+1. Keep the design; replace the name, logo wordmark, icons, OG image and all copy.
+2. Pages and sections:
+   - what we do (set up Claude for your business)
+   - example workflows (invoice chaser, month-end, cash flow, leads, marketing)
+   - how it works (call → one-afternoon install → monthly care)
+   - price or "from"
+   - about (the course certificate)
+   - contact
+3. Language: ask the owner (Lithuanian only, or LT + EN).
+4. Rewrite `privacy.html` for a service business (contact form or email, client data).
+5. Publish to `main` (site files only). Switch `CNAME` and the DNS to the new domain. Then finish the teardown of kernandform.com.
+
+### 6. Company, tax, legal (owner + accountant; Claude prepares)
+- Revive and rename the Lithuanian MB.
+- Ask an accountant about VAT: B2B services, the reverse charge, and whether LT VAT registration is needed.
+- Claude drafts: a simple service agreement and a data-processing agreement (have them checked).
+
+### 7. Sales kit (Claude drafts, in LT + EN)
+- one-page offer and price list
+- pitch script and objection answers
+- qualifying questions
+- install checklist (from step 3)
+- one-page client reference sheet
+- follow-up email
+- monthly report template
+
+### 8. Pilots (owner)
+- One or two businesses the owner knows (e.g. Ti amo, MZ Beauty), at a discount, in exchange for a testimonial and a case study.
+- Each client buys their own Claude plan: **Pro** if solo; **Team** ($25/seat/month, minimum 2 seats) if 2+ people use it.
+
+### 9. First paying clients and retainer
+- Find them: walking in, LinkedIn, local Facebook groups, referrals at day 30.
+- Retainer: one new workflow a month plus a quarterly review.
+- Use Claude Code for custom automations the ready-made workflows don't cover.
+- Later: consider applying to Anthropic's Claude Partner Network.
 
 ## Watch out
 - With `.nojekyll`, everything on `main` is public. Keep `notes/` and `CLAUDE.md` off `main`.
-- Never say "Anthropic certified" or imply a partnership (see `notes/ai-automation.md`).
-- Next-session prompt: `notes/NEXT-PROMPT.md`.
+- Domain checks by DNS alone can be wrong; always confirm at the registrar.
+- Prompts: `notes/NAMING-PROMPT.md` (now) and `notes/NEXT-PROMPT.md` (build session).

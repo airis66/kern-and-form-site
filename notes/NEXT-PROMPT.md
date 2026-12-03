@@ -1,13 +1,30 @@
-# Prompt for the next session
+# Prompt: build session (tomorrow)
 
-Paste this into a new Claude Code session on `airis66/kern-and-form-site`:
+Before starting, connect Hostinger at claude.ai/customize/connectors (connectors load when a session starts). Then paste this into a new Claude Code session on `airis66/kern-and-form-site`:
 
 ---
 
-Continue my AI automation side hustle. Start from branch `claude/affectionate-cannon-mrk9t0` and read CLAUDE.md, notes/ai-automation.md and notes/HANDOFF.md first. Ignore the older notes on other branches.
+Start building my AI automation side hustle.
 
-My main focus is Trading and Signeda; don't touch those. Posters (Wallbird) are stopped and the bookstore is on hold (names saved). The business name is open; don't suggest names until I ask.
+Setup:
+1. Run `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`.
+2. Start from the newest claude/* branch that has notes/HANDOFF.md. It should include notes/naming.md from my naming session; if none does, use `claude/affectionate-cannon-mrk9t0`.
+3. Read CLAUDE.md, then notes/HANDOFF.md, notes/teardown.md, notes/ai-automation.md and notes/naming.md.
 
-Work through the HANDOFF.md steps one at a time, starting with the first one not marked done. After each step, report a short result, update the notes, commit, push, and wait for my go-ahead. Ask me before anything that costs money or sends email.
+Context: my main focus is Trading and Signeda; don't touch them. Posters (Wallbird) are stopped and the bookstore is on hold. I love the current site design, so it stays: only the name, branding and copy change.
+
+In this order:
+1. Name: confirm my pick from notes/naming.md. If I haven't picked yet, show me the shortlist and ask.
+2. Teardown (notes/teardown.md) with the Hostinger tools:
+   - List my domains and subscriptions.
+   - kernandform.co.uk, .de and .lt: remove the DNS records that point at GitHub Pages, and the ImprovMX MX records on .de.
+   - All four kernandform domains: turn off auto-renew.
+   - List the Hostinger email and any other Kern & Form subscriptions for me to decide on.
+   - Keep kernandform.com serving the site until the new domain works.
+   - Show me each change before you make it. If the Hostinger tools aren't connected, give me the exact hPanel clicks instead.
+   - Then tell me which GitHub repos to delete myself, and list the old branches so I can say which ones go.
+3. Continue HANDOFF.md from step 2: my course and certificate checklist, Claude Pro and self-setup, the new domain (I buy it), website rebrand, company and tax, sales kit, pilots.
+
+Rules: one step at a time. After each step: short report, update the notes, commit, push, and wait for my go-ahead. Ask before anything that costs money, sends email, deletes or cancels. Never put notes/ or CLAUDE.md on main.
 
 ---

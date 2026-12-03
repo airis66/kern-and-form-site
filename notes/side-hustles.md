@@ -6,8 +6,9 @@ Main focus is **Trading and Signeda**. They live outside this repo; leave them u
 
 ## Active: AI automation for local businesses
 - Plan, facts and our assessment: `notes/ai-automation.md`.
-- Name: open. The owner decides later. The naming rules below apply.
-- Website: this repo's site (current design), renamed and rewritten once the name is set.
+- Name: being chosen (`notes/NAMING-PROMPT.md` → `notes/naming.md`). Target domains: .ai and .lt. The naming rules below apply.
+- Website: this repo's site. **The design stays** (the owner loves it); only the name, branding and copy change.
+- Old projects to shut down: `notes/teardown.md`.
 
 ## On hold: bookstore (classics), maybe later
 - 🔒 **Saved names** (final two; the owner picks later): **Huxley & Stone**, **Winslow & Hale**. Don't propose new ones.
