@@ -3,9 +3,10 @@
 _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). Nothing bought._
 
 ## Status
-- **Round 1 done (2026-12-03).** 155 names checked, 25 survive.
-- **Waiting for the owner's ratings** on the board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (private to the owner; marks save in the board's database, so the next session can read them).
-- Next: round 2 grows from the "love" names. Then the final pick goes here and into CLAUDE.md "Name".
+- **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
+- **Round 2 published (2026-12-03):** 264 names checked, 163 on the board, all free on .ai and .lt.
+- **Waiting for the owner's round-2 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (private to the owner; marks save in the board's database, collection `ratings2`; round 1 marks are in `ratings`).
+- Next: full checks on the round-2 loves (Lithuania by name, TMview), then the final pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -129,3 +130,36 @@ _None survived: every one we tried is taken on .ai._
 - **Short Lithuanian words are taken on .ai, on .lt, or by a Lithuanian company:** Kiras, Talka, Darna, Kartu, Gerai, Ritmas, Tiltas …
 - **What is free: two-part names, especially with "gull".** All 13 bird names that survived are free on both .ai and .lt. That fits the gull logo and the site's "Wall·bird" wordmark style.
 - Round 2 should stay in the two-part, wordmark-style space, built from whatever the owner loves.
+
+## Round 1 ratings (owner, 2026-12-03)
+
+- **Love:** Bloomdesk, Bloomwork.
+- **No:** the other 23, including all 13 gull names. No maybes.
+- Note for round 2: "More". Then in chat: "I need way more options", same board process, and **.ai and .lt only (no .com)**.
+
+## Round 2 (2026-12-03)
+
+- **264 names checked, 163 on the board**, all free on both .ai and .lt. Same board link; round-2 marks are stored apart from round 1's (`ratings2`).
+- Built around the loves: Bloom + work word, the same pair flipped (work word + bloom), bloom phrases, Bloom place-names, Bloom brandables, and garden words (flowers, trees) in the desk/work shape.
+- Checks: .ai and .lt as in round 1. Before showing, names were dropped if over 12 letters, with 'th', a doubled letter at the join, an odd spelling, or a known brand.
+- **"Bloom" itself:**
+  - Lithuania: no plain Bloom company found. Near ones: UAB "Bloom meadow" and Bloombrand Institute UAB (Vilnius).
+  - Same field abroad: small AI-automation outfits already use "Bloom" (an AI business platform for small firms; Bloom AIX in Singapore).
+  - Trademarks: BLOOM marks exist, including an EU-origin international mark in classes 35/41/42.
+  - So the second word must make the name distinctive. The final pick needs a full TMview check.
+- **Still to do on the round-2 loves:** Lithuania check by exact name, and the trademark check (TMview, classes 35/41/42).
+
+### On the board
+
+- **Bloom + work word (55):** Bloomdesk, Bloomwork, Bloomworks, Bloombooks, Bloomtask, Bloomclerk, Bloomhand, Bloomcrew, Bloomoffice, Bloomrun, Bloompost, Bloomdays, Bloomtable, Bloomledger, Bloomshop, Bloomassist, Bloombench, Bloomyard, Bloomteam, Bloomsync, Bloomform, Bloompay, Bloomcash, Bloombill, Bloomadmin, Bloompilot, Bloomhelp, Bloomaid, Bloomkeep, Bloomkeeper, Bloomnote, Bloompage, Bloompaper, Bloomink, Bloomquill, Bloomtally, Bloomcount, Bloomgate, Bloomdoor, Bloomhall, Bloomdock, Bloomfolk, Bloomhands, Bloomhelper, Bloomworker, Bloomtasks, Bloomtools, Bloomtrack, Bloomplan, Bloomsheet, Bloomfiles, Bloominbox, Bloomdesks, Bloomstation, Bloomsystems
+- **Work word + bloom (20):** Deskbloom, Officebloom, Cashbloom, Bookbloom, Teambloom, Shopbloom, Ledgerbloom, Tallybloom, Flowbloom, Homebloom, Townbloom, Localbloom, Citybloom, Mainbloom, Smallbloom, Adminbloom, Inboxbloom, Billbloom, Paybloom, Tradebloom
+- **Bloom phrases (14):** Latebloom, Allbloom, Quietbloom, Evenbloom, Bloomwards, Bloomsome, Bloomful, Allabloom, Bloomtoday, Bloomready, Bloomahead, Kindbloom, Freshbloom, Softbloom
+- **Bloom place-name (15):** Bloomford, Bloomhill, Bloombrook, Bloomvale, Bloomridge, Bloomwood, Bloomgrove, Bloomstead, Bloomton, Bloomby, Bloomholm, Bloomcourt, Bloomlane, Bloomrow, Bloomhaven
+- **Bloom brandable (1):** Bloomcore
+- **Garden word + desk/work (58):** Petaldesk, Petalwork, Leafdesk, Leafwork, Fernwork, Rootdesk, Floradesk, Florawork, Blossomdesk, Blossomwork, Sprigwork, Poppydesk, Poppywork, Daisydesk, Daisywork, Tulipdesk, Tulipwork, Lilacdesk, Lilacwork, Lilydesk, Ivydesk, Ivywork, Willowdesk, Hazeldesk, Hazelwork, Rowandesk, Rowanwork, Lindendesk, Lindenwork, Maplework, Birchdesk, Birchwork, Aspendesk, Aspenwork, Juniperdesk, Juniperwork, Meadowdesk, Orchidwork, Laureldesk, Laurelwork, Hollywork, Acorndesk, Acornwork, Primrosedesk, Primrosework, Marigoldwork, Bluebelldesk, Bluebellwork, Snowdropdesk, Snowdropwork, Peonydesk, Peonywork, Dahliadesk, Dahliawork, Growdesk, Flourishdesk, Ripendesk, Sowdesk
+
+### Dropped in round 2
+
+- **.ai taken (74):** Bloomops, Bloomhouse, Bloomline, Bloomkit, Bloomhq, Bloomstack, Bloombase, Bloomhub, Bloomflow, Bloomlab, Bloomwise, Bloomwell, Bloomstudio, Bloomagent, Workbloom, Paperbloom, Taskbloom, Inkbloom, Fullbloom, Inbloom, Rebloom, Firstbloom, Earlybloom, Newbloom, Daybloom, Bloomtime, Ferndesk, Rootwork, Seedwork, Gardendesk, Bloomboard, Bloompath, Bloomway, Bloomcraft, Bloomspace, Bloomloop, Bloomlink, Bloomcare, Bloompoint, Bloombox, Bloomtrade, Bloomengine, Bloomly, Bloomify, Bloomio, Bloomie, Bloomr, Bloomo, Bloomer, Bloomsy, Bloomfield, Bloomstreet, Mailbloom, Salesbloom, Leadbloom, Bizbloom, Abloom, Bloomnow, Bloomon, Bloomup, Bloomeasy, Easybloom, Brightbloom, Goodbloom, Truebloom, Springbloom, Sunbloom, Wildbloom, Greenbloom, Lilywork, Mapledesk, Hollydesk, Thistlework, Sproutwork
+- **Failed the 4 tests (21):** Bloomsmith ('th' is hard for Lithuanian speakers); Northbloom ('th' is hard for Lithuanian speakers); Bloomaccounts (over 12 letters: too long to type); Bloomhelpdesk (over 12 letters: too long to type); Bloomautomate (over 12 letters: too long to type); Bloomster (sounds odd); Bloomwerk (odd spelling); Bloomworx (odd spelling); Growthbloom ('th' is hard for Lithuanian speakers); Willowwork (doubled 'w' at the join); Heatherdesk ('th' is hard for Lithuanian speakers); Heatherwork ('th' is hard for Lithuanian speakers); Meadowwork (doubled 'w' at the join); Orchiddesk (doubled 'd' at the join); Thistledesk ('th' is hard for Lithuanian speakers); Marigolddesk (doubled 'd' at the join); Buddesk (doubled 'd' at the join); Thrivedesk ('th' is hard for Lithuanian speakers); Thrivework ('th' is hard for Lithuanian speakers); Seeddesk (doubled 'd' at the join); Tenddesk (doubled 'd' at the join)
+- **Known brand (6):** Bloombury (too close to Bloomsbury); Cloverdesk (Clover (POS)); Cloverwork (Clover (POS)); Sproutdesk (Sprout Social); Harvestdesk (Harvest (time tracking)); Gardenwork (registered GARDENWORKS mark (round 1))
