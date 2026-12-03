@@ -11,9 +11,10 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 - **Round 5 done (2026-12-03):** 952 checked, 142 rated. Maybe: Silfur, Osvald. The rest no.
 - **Round 6 done (2026-12-03):** 865 checked, 132 rated. Maybe: Emeral, Kristl, Obsid, Olivin. The rest no.
 - **Round 7 done (2026-12-03):** 879 checked, 160 rated. Maybe: Sidon, Herona, Ametist, Lengv (lengv.ai), Mistrel. The rest no.
-- **Round 8 published (2026-12-03), the last round of new names:** 511 names checked, 160 on the board, all free on both .ai and .lt. It has versions of every kept name and liked reference, plus new words in the same shape. A "Claude's picks" chip shows the 12 strongest.
-- **Waiting for the owner's round-8 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in `ratings8`; earlier rounds in `ratings7` … `ratings`).
-- **Next (owner's plan): round 9, the final.** The 27 kept names plus the round-8 loves and maybes. They get the full checks (Lithuania by name, TMview, a web brand screen), then the pick goes here and into CLAUDE.md "Name".
+- **Round 8 done (2026-12-03):** 511 checked, 159 of 160 rated (Patikim left unrated). Maybe: Osvalt, Cristl, Opalas, Tolygi (tolygi.ai), Opsid. The rest no.
+- **Round 9 published (2026-12-03), the final:** 38 names: the 27 kept, the 5 round-8 maybes, the owner's own Emerai, and 5 more built like it. All re-checked the same day: free on .ai and .lt, plus a company and brand screen (Lithuania included). Each card has a "Make this the one" button.
+- **Waiting for the owner's pick** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (pick in `notes/final9`, marks in `ratings9`, notes in `notes/general9`).
+- **Then:** record the pick here and in CLAUDE.md "Name". Before buying: TMview search (classes 35, 41, 42) and the registrar price. Don't buy without the owner.
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -339,3 +340,66 @@ _None survived: every one we tried is taken on .ai._
 - **Lithuanian .ai, like Lengv (11):** Laisv, Paprast, Tvirt, Aukst, Tolygi, Pastovi, Patikim, Efektyvi, Dosni, Zvali, Sekming
 - **Cut short, like Kristl (8):** Chisl, Treadl, Tinsl, Steepl, Cirrel, Loomel, Pivel, Gimbel
 - **Old names, like Osvald (10):** Osgar, Osbern, Osred, Osward, Oslac, Ordric, Edmer, Ansvald, Arnvid, Ivald
+
+## Round 8 ratings (owner, 2026-12-03)
+
+- **Maybe:** Osvalt, Cristl, Opalas, Tolygi (tolygi.ai = *tolygiai*, 'evenly'), Opsid. 154 no; Patikim left unrated. No notes.
+- **In chat:** "Check Emerai. Suggest a few more similar to Emerai. Then give the final list for the 9th round."
+
+## Emerai and names like it (2026-12-03)
+
+- **Emerai:** emerai.ai and emerai.lt free, emerai.com taken; emer.ai (the hack form) taken. Web screen: no company or brand called Emerai or Emer AI.
+- **Checked, free on .ai and .lt:** Esmerai, Safyrai, Agatai, Berilai, Topazai, Granatai, Ametistai, Smaragdai, Olivinai, Azurai, Olivai, Silfai, Kristai, Sidai, Ambrai, Jaspai.
+- **Checked, not free:** Opalai, Lyrai, Aurai, Lunai, Onyxai (.ai taken); Koralai, Perlai, Rubinai, Gintarai, Kristalai (.lt taken).
+- **Left out after the screen:** Azurai (heard as Microsoft's Azure AI), Olivai (Oliv AI, a US AI sales company), Ambrai (Ambr AI, a London AI training startup), Topazai (Topaz Labs, AI photo tools), Granatai (also Lithuanian for grenades), Sidai (SID AI), the long ones (Ametistai, Smaragdai, Olivinai).
+- **On the board:** Emerai, Esmerai, Berilai, Agatai, Safyrai (near SafyrusAI), Silfai (sounds like SylphAI).
+- **Bonus:** two kept names read as Lithuanian with .ai: ametist.ai = *ametistai* (amethysts), olivin.ai = *olivinai* (olivines). Both free.
+
+## Round 9, the final (2026-12-03)
+
+- **Domains re-checked 3 December:** all 38 free on .ai (WHOIS + DNS) and .lt (DOMREG). Free on .com as well: Esmerai, Berilai, Silfai, Tolygi.
+- **Company and brand screen:** a web search for each name (Lithuanian UAB, MB and IĮ included). The registries block automated searches, so this is a screen, not a legal search.
+- **Real risks (coral on the board):** Lengv (a Vilnius firm applied for the trademark 'AI lengvai'; IĮ 'Lengvai' holds a mark), Mistrel (Mistral AI), Sidon (Sidonas ir ko UAB, Telšiai, sidonas.lt), Opalas (UAB Opalas, Kaunas), Bloomdesk (an existing corporate real-estate platform), Obsid (Obsidian), Safyrai and Silfai (small AI tools with near names).
+- **Claude's picks:** Emerai, Berilai, Herona, Silfur, Kristl. Emerai, Berilai (emerald is a beryl; .com free too) and Herona (a bird for the gull mark; Hero of Alexandria's automata) have the cleanest screens and the best stories.
+- **Board:** grouped as Like Emerai (6), Single words you kept (11), Maybes from round 8 (5), Two-word names you kept (16).
+
+| Name | Since | .ai | .lt | .com | Idea | Check |
+|---|---|---|---|---|---|---|
+| **Emerai** | Your idea, round 9 | free | free | taken | Emerald + ai. Three soft syllables; the -ai ending also reads as a Lithuanian plural. | No company or brand found with this name. Nearest: Emirai SRL, a small Romanian firm. emer.ai itself is registered. |
+| **Esmerai** | New, like Emerai | free | free | free | Esmeralda + ai. Free as .com too. | Nothing found with this name. |
+| **Berilai** | New, like Emerai | free | free | free | Lithuanian 'berilai', beryls. Emerald is a beryl, so it sits next to Emerai and Emeral. Free as .com, and beril.ai is free too. | Nothing found with this name. Nearest: BERIL, a US lab research project. |
+| **Agatai** | New, like Emerai | free | free | taken | Lithuanian 'agatai', agates. | Nothing found with this name. Nearest: AGAi, an Austrian farm-data startup. |
+| **Safyrai** | New, like Emerai | free | free | taken | Lithuanian 'safyrai', sapphires. safyr.ai itself is registered. | ⚠ Near SafyrusAI and Safyrus, two small AI tools. |
+| **Silfai** | New, like Emerai | free | free | free | Silfur + ai. Free as .com too. | ⚠ Sounds like SylphAI, a small AI company. |
+| **Silfur** | Maybe in round 5 | free | free | taken | Icelandic for silver. | No company or brand found with this name, in Lithuania or abroad. |
+| **Osvald** | Maybe in round 5 | free | free | taken | An old Nordic name, 'god-ruler'. | No company or brand found with this name. |
+| **Emeral** | Maybe in round 6 | free | free | taken | Emerald, cut short. | No company named Emeral; plenty of Emerald ones, none in our field. |
+| **Kristl** | Maybe in round 6 | free | free | taken | Crystal, cut short. | Nothing found with this name. Nearest: Kristel & Co, a branding agency. |
+| **Obsid** | Maybe in round 6 | free | free | taken | Obsidian, cut short. | ⚠ Close to Obsidian, the well-known note-taking app. |
+| **Olivin** | Maybe in round 6 | free | free | taken | Olivine, the green gem. olivin.ai also reads 'olivinai', olivines. | Nothing found with this name. Nearest: Olivine, a B2B marketing agency. |
+| **Sidon** | Maybe in round 7 | free | free | taken | The ancient Phoenician port famous for glass-making. | ⚠ Sidonas ir ko UAB (Telšiai, about 90 staff, sidonas.lt) uses the Lithuanian form of the name. |
+| **Herona** | Maybe in round 7 | free | free | taken | Heron, softened. A bird, so the gull mark could become a heron; also an echo of Hero of Alexandria, who built early automata. | No company or brand found with this name, in Lithuania or abroad. |
+| **Ametist** | Maybe in round 7 | free | free | taken | Amethyst, the Nordic spelling. ametist.ai also reads 'ametistai', amethysts. | Nearest: UAB Ametistus (Lithuania) and Ametist Int OÜ (Estonia), neither in our field. |
+| **Lengv** | Maybe in round 7 | free | free | taken | lengv.ai reads 'lengvai', easily. | ⚠ A Vilnius firm has applied to register the trademark 'AI lengvai', and IĮ 'Lengvai' holds a mark. Risky. |
+| **Mistrel** | Maybe in round 7 | free | free | taken | The mistral wind, nudged. | ⚠ One letter from Mistral AI, a large AI company. A real trademark risk in this field. |
+| **Osvalt** | Maybe in round 8 | free | free | taken | Osvald with a harder t. | Nothing found with this name. |
+| **Cristl** | Maybe in round 8 | free | free | taken | Kristl with a C: crystal, cut short. | Nothing found with this name. Nearest: Crstl, a small software product. |
+| **Opalas** | Maybe in round 8 | free | free | taken | Lithuanian for opal. | ⚠ UAB Opalas is a Kaunas company, and an older OPALAS trademark existed (now ended). |
+| **Tolygi** | Maybe in round 8 | free | free | free | tolygi.ai reads 'tolygiai', evenly. Free as .com too. | No company or brand found; only everyday uses of the word. |
+| **Opsid** | Maybe in round 8 | free | free | taken | Obsid with a crisper p. | Nothing found with this name. Nearest: Ossid, a US packaging firm. |
+| **Bloomwork** | Love in rounds 1 and 2 | free | free | taken | Work that blooms. | No Bloomwork found, but 'Bloom' names are crowded in software (Bloom, Bloom Growth). |
+| **Bloomdesk** | Love in round 1 | free | free | taken | A desk where things grow. | ⚠ Bloomdesk is already a company: a platform for corporate real-estate teams (on Crunchbase). |
+| **Dayform** | Love in round 4 | free | free | taken | Gives the day its shape. | No company or brand found with this name. |
+| **Bloomform** | Maybe in round 2 | free | free | taken | Bloom + form. | Nothing found with this name. |
+| **Bloomful** | Maybe in round 2 | free | free | taken | Full of bloom. | Nothing found with this name. |
+| **Leafwork** | Maybe in round 2 | free | free | taken | Work done leaf by leaf. | Nothing found with this name. |
+| **Amberdesk** | Maybe in round 4 | free | free | taken | Warm amber + desk. | Nothing found with this name. |
+| **Amberform** | Maybe in round 4 | free | free | taken | Amber, Lithuania's stone, + form. | Nearest: Amber Form Maker, a small Windows app. |
+| **Evendesk** | Maybe in round 4 | free | free | taken | An even, calm desk. | Nothing found with this name. |
+| **Evenwork** | Maybe in round 4 | free | free | taken | Work kept even. | Nothing found with this name. |
+| **Lumenwork** | Maybe in round 4 | free | free | taken | Work in the light. | Nothing found with this name. Nearest: Lumiform, a Berlin workflow app. |
+| **Moonform** | Maybe in round 4 | free | free | taken | Moon + form. | Nothing found with this name. |
+| **Oakwork** | Maybe in round 4 | free | free | taken | Solid as oak. | Nearest: Oakworks Inc., a US maker of spa equipment (another field). |
+| **Silverform** | Maybe in round 4 | free | free | taken | Silver + form. | Nothing found with this name. |
+| **Sundesk** | Maybe in round 4 | free | free | taken | Sun + desk. | Nothing found with this name. |
+| **Sunform** | Maybe in round 4 | free | free | taken | Sun + form. | Nothing found with this name. |
