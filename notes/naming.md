@@ -4,9 +4,11 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 
 ## Status
 - **Round 1 done (2026-12-03):** 155 names checked, 25 rated. Loved: Bloomdesk, Bloomwork.
-- **Round 2 published (2026-12-03):** 264 names checked, 163 on the board, all free on .ai and .lt.
-- **Waiting for the owner's round-2 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (private to the owner; marks save in the board's database, collection `ratings2`; round 1 marks are in `ratings`).
-- Next: full checks on the round-2 loves (Lithuania by name, TMview), then the final pick goes here and into CLAUDE.md "Name".
+- **Round 2 done (2026-12-03):** 264 names checked, 163 rated. Love: Bloomwork. Maybe: Bloomdesk, Bloomform, Bloomful, Leafwork.
+- **Kept for the final (owner: "lock the ones I liked"):** Bloomwork, Bloomdesk, Bloomform, Bloomful, Leafwork.
+- **Round 3 published (2026-12-03):** 842 new names checked, 144 on the board, all free on .ai; .lt is free on all except 19 real Lithuanian words. Lithuanian words, Lithuanian-sounding names, coined words and tailored surname-style names; no birds, blooms or two-word compounds.
+- **Waiting for the owner's round-3 ratings** on the same board: https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR (marks in collection `ratings3`; round 2 in `ratings2`, round 1 in `ratings`).
+- **Next (owner's plan):** a final round with only the kept names plus the round-3 loves. Those get the full checks (Lithuania by name, TMview), then the pick goes here and into CLAUDE.md "Name".
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -163,3 +165,42 @@ _None survived: every one we tried is taken on .ai._
 - **.ai taken (74):** Bloomops, Bloomhouse, Bloomline, Bloomkit, Bloomhq, Bloomstack, Bloombase, Bloomhub, Bloomflow, Bloomlab, Bloomwise, Bloomwell, Bloomstudio, Bloomagent, Workbloom, Paperbloom, Taskbloom, Inkbloom, Fullbloom, Inbloom, Rebloom, Firstbloom, Earlybloom, Newbloom, Daybloom, Bloomtime, Ferndesk, Rootwork, Seedwork, Gardendesk, Bloomboard, Bloompath, Bloomway, Bloomcraft, Bloomspace, Bloomloop, Bloomlink, Bloomcare, Bloompoint, Bloombox, Bloomtrade, Bloomengine, Bloomly, Bloomify, Bloomio, Bloomie, Bloomr, Bloomo, Bloomer, Bloomsy, Bloomfield, Bloomstreet, Mailbloom, Salesbloom, Leadbloom, Bizbloom, Abloom, Bloomnow, Bloomon, Bloomup, Bloomeasy, Easybloom, Brightbloom, Goodbloom, Truebloom, Springbloom, Sunbloom, Wildbloom, Greenbloom, Lilywork, Mapledesk, Hollydesk, Thistlework, Sproutwork
 - **Failed the 4 tests (21):** Bloomsmith ('th' is hard for Lithuanian speakers); Northbloom ('th' is hard for Lithuanian speakers); Bloomaccounts (over 12 letters: too long to type); Bloomhelpdesk (over 12 letters: too long to type); Bloomautomate (over 12 letters: too long to type); Bloomster (sounds odd); Bloomwerk (odd spelling); Bloomworx (odd spelling); Growthbloom ('th' is hard for Lithuanian speakers); Willowwork (doubled 'w' at the join); Heatherdesk ('th' is hard for Lithuanian speakers); Heatherwork ('th' is hard for Lithuanian speakers); Meadowwork (doubled 'w' at the join); Orchiddesk (doubled 'd' at the join); Thistledesk ('th' is hard for Lithuanian speakers); Marigolddesk (doubled 'd' at the join); Buddesk (doubled 'd' at the join); Thrivedesk ('th' is hard for Lithuanian speakers); Thrivework ('th' is hard for Lithuanian speakers); Seeddesk (doubled 'd' at the join); Tenddesk (doubled 'd' at the join)
 - **Known brand (6):** Bloombury (too close to Bloomsbury); Cloverdesk (Clover (POS)); Cloverwork (Clover (POS)); Sproutdesk (Sprout Social); Harvestdesk (Harvest (time tracking)); Gardenwork (registered GARDENWORKS mark (round 1))
+
+## Round 2 ratings (owner, 2026-12-03)
+
+- **Love:** Bloomwork.
+- **Maybe:** Bloomdesk, Bloomform, Bloomful, Leafwork.
+- **No:** 157 others. One name left unrated (Bloomholm). No notes.
+- In chat: lock the ones I liked; give 80-120 **completely new** names, "top tier, premium sounding and looking", not just bird or bloom names or two-word ones; round 3 to rate them, then a final round from everything liked.
+
+## Round 3 (2026-12-03)
+
+- **842 new names checked, 144 on the board**, all free on .ai, and all but 19 Lithuanian words free on .lt too. The kept five sit in a strip at the top and are not rated again.
+- Owner added mid-round: **at least 30 Lithuanian or Lithuanian-sounding names.**
+- Five groups:
+  - **Lithuanian words:** real words or names that need no diacritics (Dovana 'gift', Valanda 'hour', Giedra 'clear sky', Vaidila, the old Baltic bard). Each card gives the meaning.
+  - **Lithuanian-sounding:** coined from Lithuanian roots (Giedrina from 'giedra', clear sky; Darnila from 'darna', harmony).
+  - **Soft & flowing:** three-syllable coined words, e.g. Taliora.
+  - **Tailored:** surname or place-name feel, e.g. Elmaris, Halbrook.
+  - **Short & crisp:** two-syllable coined words.
+- **Real Lithuanian words are nearly all taken on .lt:** only 3 of 41 were free on both (Talkina, Galima, Sklandi). The board still shows 19 good ones with .lt struck through, so the owner can decide. Coined Lithuanian-sounding names mostly came through free on both.
+- Real Lithuanian words are also more likely to clash with a Lithuanian company name. Check that on any that are loved.
+- Some names carry a hint of the idea (Ordela from 'order', Kalmont from 'calm', Klarmont from 'clear', Aidella from 'aid', Stedora from 'steady'). A few have Lithuanian roots, e.g. Varnel ('varnas', raven) and Kavelle ('kava', coffee).
+- **Checks:** .ai NS records via dns.google first, which took out most names in one pass. Then the round-1 method on the rest: WHOIS plus DNS for .ai, the DOMREG registry for .lt.
+- **Screened before showing:** bad meanings in Lithuanian or English, sound-alikes of known brands, 'th', and hard spellings.
+- **What round 3 taught us:** short coined words (4-5 letters) and rare real words are almost all taken on .ai: only 1 of 63 rare words was free. Three-syllable coinages and invented surnames are mostly free.
+
+### On the board
+
+- **Lithuanian words (22):** Talkina, Galima, Sklandi, Dovana, Valanda, Giedra, Rimtis, Viltis, Sumani, Darni, Patogi, Tobula, Ramina, Inkaras, Meistras, Avilys, Sodyba, Dobilas, Dainava, Rambynas, Vaidila, Neringa
+- **Lithuanian-sounding (30):** Darnila, Medvila, Giedrina, Rasmina, Gintale, Vasarena, Talkena, Talkis, Vilnava, Vilmena, Laimava, Laimija, Rimena, Gintena, Aidava, Darnis, Vaidis, Skaidris, Sumanis, Gudrina, Darbena, Padena, Medaina, Aviline, Upena, Smiltena, Rytena, Dovaris, Medvaris, Rimvida
+- **Soft & flowing (41):** Taliora, Selvana, Morvena, Ilvana, Valnova, Elsora, Esmora, Davora, Ravona, Torvela, Selvira, Talmora, Teliva, Lumarel, Amarel, Arvelle, Ovelle, Ordela, Amelora, Kalvena, Olmara, Ondessa, Solvessa, Belvina, Daliora, Lorvena, Norvella, Solmara, Tamvella, Selvine, Kavelle, Arvello, Ordano, Klarena, Aidella, Tendola, Stedora, Viella, Lokella, Halvora, Olvana
+- **Tailored (35):** Elmaris, Ravenel, Hollen, Vaelin, Merriden, Tamlin, Halbrook, Klarmont, Kalmont, Larwood, Aldwick, Tansley, Tilney, Averill, Aveling, Ashlin, Elsmore, Penley, Sorley, Redley, Lansley, Selwen, Ellwin, Aldwen, Kelwyn, Delwyn, Ordwin, Aidwen, Davenel, Brandel, Arvell, Nevell, Tellan, Varnel, Velmore
+- **Short & crisp (16):** Duvra, Ortra, Vanra, Delso, Holvo, Danvo, Fenko, Orvel, Helmen, Pendro, Valdro, Vanel, Telven, Dalven, Selvan, Elstra
+
+### Dropped in round 3
+
+- **.ai taken:** 457 names. Among them: Lumora, Velto, Kalmo, Klarvo, Aidas, Kalvis, Marlowe, Ellery, Hollis, Larkin, Vellum, Lintel, Octavo, Verso, Trellis.
+- **.lt taken (.ai free):** Navera, Gintaro, Laimo, Kalmina, Belmora, Velstra, Padeda, Gudri, Drauge, Ugnis, Klevas, Lazdynas, Gandras, Upelis, Smiltis, Gintaras, Darbas, Sparnas, Raktas, Akimirka, Tikrai, Vakaras, Kelias, Minija, Dubysa, Saulena, Vaivora, Dainora, Darnija, Ramena, Gintava, Laimis, Skaidra, Valandis, Saulis, Vaidora, Linava
+- **Meaning or sound:** Kalessa (sounds like LT 'kalės' (rude)); Kalmara (LT 'kalmaras' = squid); Kalvara (close to Kalvarija (Calvary)); Malvo (a notorious name); Malvora ('mal-' = bad); Dulva (sounds dull); Ledvara (LT 'ledas' = ice, odd); Darnora ('darn'); Melvora (LT 'mel-' = lie); Melvana (LT 'mel-' = lie); Melden (LT 'mel-' = lie); Horelle ('whore' in English); Horessa ('whore' in English); Horvana ('whore' in English); Horava ('whore' in English); Ilmore ('ill more'); Ilmont ('ill'); Aplomb (silent b, hard to spell); Ormona ('hormone'); Yarrel (Y reads 'ee' in Lithuanian); Tamsworth ('th'); Tarrant (sounds like 'tyrant'); Lindqvist (q, hard to spell); Folvo (too close to Volvo); Vilvo (too close to Volvo); Lenvo (too close to Lenovo); Lanvo (too close to Lenovo); Hanvo (clunky); Ilko (weak); Ilvra (hard to say); Kalstra (clunky); Ilstra (hard to say); Opessa (sounds like Odessa); Davmont (clunky); Arlmont (clunky); Ellmont (clunky); Selmont (too many -mont); Darnova ('darn'); Fennimore (too long); Deliora (same as Daliora); Teviora (hard to say); Olvine (a mineral (olivine)); Arline (a common first name); Lorelle (a common first name); Elmsley (hard to spell); Pellow (sounds like 'pillow'); Kensel (sounds like 'kennel'); Tennel (sounds like 'tunnel'); Lamden (weak); Ilsel (weak); Elsen (weak); Talsen (weak); Ilvan (weak); Kelra (weak); Denra (weak); Benvo (weak); Sanvo (close to Sanyo); Solk (harsh); Ilsen (weak); Ilvis (weak); Selvis (Elvis); Dalvis (weak); Pirmyn ('y' reads differently in English); Lengvai (hard cluster 'ngv'); Augimas (awkward in English); Auksas (awkward in English); Dangus ('dang'); Uosis (hard to say in English); Alksnis (hard to say in English); Gluosnis (hard to say in English); Vyturys (hard to say in English); Rytas (Rytas, the Vilnius basketball club); Tvarka ('tv' hard in English); Laikas (reads 'like-ass' in English); Tvarkis ('tv' hard in English); Lengvina (hard cluster 'ngv'); Dovila (reads as a misspelt Dovilė); Gabrila (reads as a misspelt Gabriel); Taurina (taurine, the energy-drink ingredient); Banguva (clumsy); Akmena (Akmenė is a town); Ramdila (clumsy); Gintara (reads as a misspelt Gintarė); Lengva ('ngv' hard in English)
+- **Free but cut as weaker:** Ilvara, Talvana, Tavelle, Ilvessa, Kelvana, Ilvo, Tamsel, Solmer, Linley, Talden, Orlis, Kaldis, Klarel, Pellam, Belvara, Fenvara, Halvena, Kalvessa, Nalvora, Ralvana, Selmara, Ulvara, Valmora, Velvana, Ilsora, Ormara, Tamvara, Varessa, Elvessa, Fenmora, Halmora, Ilvora, Olvessa, Ravessa, Selvena, Telvara, Elmara, Ilsara, Ormessa, Tolmara, Valessa, Davessa, Navessa, Revessa, Talessa, Kalvine, Tessine, Ombelle, Solvelle, Ilvelle, Dovelle, Halvelle, Tavello, Talvari, Selvari, Kalmessa, Kalmova, Temvela, Klarova, Aidessa, Lumvara, Amvara, Ilvenna, Orsella, Tavessa, Velmessa, Olvara, Arvessa, Halvessa, Kelvessa, Marvena, Ilven, Ormel, Fenvel, Davren, Elsden, Garvel, Halwen, Lowden, Marrel, Radwen, Tamwell, Telden, Torwen, Velwin, Dalwen, Pelling, Ashden, Belwin, Davlin, Halvin, Harrel, Lindrel, Lorwin, Marwen, Mornell, Nelden, Penrell, Rendley, Torley, Vardel, Wellan, Westrel, Ammerel, Bellam, Dallam, Garrel, Hallen, Kellam, Morrin, Pennel, Tallam, Verrel, Klarden, Ledwen, Aidmore, Ordwell, Halmont, Velmont
