@@ -528,7 +528,28 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **Spares (Hostinger-confirmed free on all three, not shown):** Emoryl, Esoryl, Ediryl, Obiryn, Edaryn, Asoryl, Osavyl.
 - **Next:** the owner rates the board; record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
 
-## Round 13 ratings (owner)
+## Round 13 ratings (owner, 2026-12-04)
+- **Maybe (2):** Ambryl, Crisyl. **No (118):** everything else. No final pick.
+- **The owner's words:** "Suggestions got worse." "Why 90% ends with yl or yn..? It seems you're stuck on one single type or genre. Recalibrate. Focus."
+- **Lesson:** the -yl/-yn recipe was free on .com only because it is odd. Without a readable word underneath, the owner says no. Don't repeat one ending across a board.
+
+## Round 14 (2026-12-04): the owner's references
+- **Brief:** "Recalibrate. Focus." References: Figr, Figma, Flickr, Lyft, Digg, Klarna, Synq, Vybe, Thinkr, Solvr, Flowr, Veya, Numa, Folio, Simpli, Wonder, Wondr, then Plaid, Clover, Prism, Loom, Pivot. "Check my references for domains as well." "Suggest 120 new names based on my taste and these references."
+- **References at Hostinger (2026-12-04):** .com taken on all 22, .ai taken on all 22. .lt free only for Figr, Figma, Lyft, Digg, Synq, Thinkr, Solvr, Flowr, Veya, Folio, Wondr, Pivot.
+- **What the references say:** a real word known at once (Plaid, Clover, Prism, Loom, Pivot, Folio, Wonder), or that word with one small twist (Lyft, Vybe, Synq, Figr, Thinkr, Solvr, Flowr, Simpli, Wondr). Only 4 of 22 are made-up sounds (Klarna, Veya, Numa, Figma).
+- **The hard finding:** about 21,000 twists of real words checked (English, plus about 300 from Swedish, Italian, Spanish, Finnish, Lithuanian and Latvian: klar, lesto, lumo, darna, taika…). Clean twists of everyday words are all taken on .com (Clovr, Prysm, Pyvot, Snapr, Steadr, Zippi, Veyla, Humbl…). About 3,400 were free on all three, but nearly all were twists of words like "cannot", "illegal" or place names. A second pass on about 1,100 nice words (nature, craft, cloth, light) gave 40 all-free names, all -r style except 4. **The all-three rule is what pushes boards toward made-up sounds.**
+- **Board (120 names: 40 free on all three, 80 free on .ai + .lt with .com taken):** https://claude.ai/artifact/3mEkY2uwWHtWFCCCMzUhqW (owner-only; collection `ratings14`, plus `notes/final14` and `notes/general14`). Chip "All 3 free" filters the 40.
+- **All 120 confirmed at Hostinger (2026-12-04).** Swapped because Hostinger found them taken: Swanr, Vialr, Fathomr (.com), Snapr, Primr, Anvyl, Krane, Tokn (.ai). Bustli stayed (.com taken). Dropped for clashes: Notionr and Notyon (Notion), Zoomr (Zoom), Gleanr (Glean), Storq (a maternity brand, storq.com), Fiddli ("fiddly").
+- **Web screen:** no exact match for Birchr, Linenr, Acornr, Heronr, Meadowr, Ribbonr, Locketr, Byrch, Tulyp, Lylac, Gleamr, Scootr, Gentli, Dazzli. Flags on the cards: Ydea (a few small firms: a PR firm, a design studio, an incubator), Twyrl (near TWRL tea), Twinkli (near Twinkly lights), Whysk and Polysh (tiny Product Hunt products), Driftr (a Devpost test app), Topazr (near Topaz Labs), Heronr (RU slang хер at the start, mild), Dystaff (dys-), Hustli (hustle = con), Jasmyne/Tyller/Vyolet/Dahlya (read as first names), Fygure (close to Figma/Figr).
+- **Top picks (15):** Birchr, Linenr, Acornr, Meadowr, Ribbonr, Locketr, Scootr, Gleamr, Ydea, Byrch, Twyrl, Tulyp, Lylac, Gentli, Dazzli.
+- **Thinkr style · all three free (36):** Birchr, Linenr, Acornr, Meadowr, Ribbonr, Locketr, Aspenr, Heronr, Denimr, Satinr, Lilacr, Larchr, Egretr, Berylr, Topazr, Skeinr, Anvilr, Frondr, Wharfr, Ibexr, Cranr, Balladr, Spiralr, Laurelr, Garnetr, Puffinr, Vellumr, Zirconr, Bobbinr, Linnetr, Tartanr, Chaletr, Mittenr, Siskinr, Broochr, Cornetr.
+- **Thinkr style · .com taken (16):** Scootr, Gleamr, Gripr, Smilr, Knitr, Wishr, Driftr, Twirlr, Glintr, Thrivr, Breezr, Swirlr, Whirlr, Torchr, Chimr, Grinr.
+- **Lyft style · y for i (41):** Ydea, Byrch, Twyrl, Tulyp, Lylac, Whysk, Lynen, Denym, Spryg, Ybex, Yvory, Polysh, Chysel, Tycket, Puffyn, Summyt, Dahlya, Vyolet, Lynnet, Oryole, Ermyne, Spynel, Brydle, Fyddle, Zyther, Mytten, Tyller, Jasmyne, Perydot, Crymson, Granyte, Glymmer, Shymmer, Thymble, Twynkle, Thycket, Buntyng, Dystaff, Delyght, Knyght, Fygure.
+- **Simpli style · -i ending (20):** Gentli, Dazzli, Hustli, Pebbli, Candli, Toggli, Paddli, Kettli, Twinkli, Juggli, Tackli, Shuttli, Thimbli, Castli, Marbli, Brambli, Littli, Needli, Bustli, Thistli.
+- **Synq and Digg style (7):** Brooq, Flasq, Drumm, Knitt, Mittn, Trowl, Attiq.
+- **Next:** the owner rates the board, and decides whether .com must stay free (see the hard finding). Record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
+
+## Round 14 ratings (owner)
 - Not rated yet.
 
 ## Locked picks (2026-12-04)
@@ -541,6 +562,8 @@ Every love or maybe that is still in play, kept for the final comparison. Nothin
 | Ambrete | ambrette, the musk seed of perfumery | 11 maybe | free | free | free |
 | Ameryl | amber + beryl | 12 maybe | free | free | free |
 | Agatyn | agate | 12 maybe | free | free | free |
+| Ambryl | amber + beryl | 13 maybe | free | free | free |
+| Crisyl | crystal | 13 maybe | free | free | free |
 | Emberyl | ember + beryl | 10 maybe | taken | free | free |
 | Emerai | emerald + ai (owner's idea) | 9 maybe | taken | free | free |
 | Emeral | emerald, cut short | 6 and 9 maybe | taken | free | free |
