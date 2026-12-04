@@ -17,6 +17,8 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 - **Round 11 (2026-12-04), short and misspelled, .com required:** 210 names on Name Board · Round 11 (https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193), ranked in 3 tiers (top 28, good 65, variations and long shots 117). All free on .com, .ai and .lt at Hostinger. Rated: 3 maybe (Alcayd, Ambrete, Klocq), 205 no, 2 unrated. Owner: "Better. Still no." Liked many, but they were "too long or too complex". See "## Round 11 ratings" and "## Taste analysis (after 11 rounds)".
 - **Locked picks (2026-12-04):** see "## Locked picks" below. No final pick yet.
 - **Next: round 12, short names, in a new session.** Prompt: `notes/NAMING-ROUND-12-PROMPT.md`.
+- **TOP LOCK, for now (2026-12-04): Tolygi.ai, read as *tolygiai* ('evenly, smoothly').** The owner's words: "Tolygiai kolkas top lock". tolygi.ai, tolygi.lt, tolygi.com, tolygiai.ai, tolygiai.lt and tolygiai.com were all free on 2026-12-04 (Identity Digital RDAP, DOMREG, Verisign RDAP). No company named Tolygi or Tolygiai found (web search only). Nothing bought. See "## Lithuanian -ai words" below.
+- **Round 15 ratings (2026-12-04):** 119 rated, all no; 1 unrated.
 - **FINAL FIVE:** **Emerai, Emeral, Ametist, Obsid, Amberdesk.** All free on .ai and .lt (re-checked 2026-12-03); all taken on .com. See "## The final five" below.
 - **The final pick is on hold:** the owner reopened naming on 2026-12-04. `notes/FINAL-PICK-PROMPT.md` is parked; use it only once there is a winner.
 
@@ -564,7 +566,20 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - Names: Raleda, Vekima, Lisoda, Ledasa, Noloda, Rileda, Rolaka, Lokesa, Lesoka, Vetosa, Vakesa, Tileka, Loteda, Rekela, Kireda, Vekama, Rilaka, Kevima, Vasoka, Risoda, Vetida, Votida, Vateda, Leseda, Vokisa, Vakeda, Niteda, Vosoda, Tovaka, Bilesa, Rileso, Tasemo, Vekomo, Tivoso, Rilako, Raleso, Sevemo, Vokeno, Nisomo, Vekamo, Noleso, Kesomo, Dasemo, Naloko, Ralako, Lotiso, Lokeso, Lidoso, Lekiso, Ladeso, Nitoso, Nikeso, Vekeno, Tamoso, Lidako, Ranele, Nolire, Silave, Tarile, Lidene, Vimole, Tevare, Kemole, Vorile, Tavile, Tanive, Nirele, Namole, Ranive, Nalave, Menive, Tamive, Vosale, Tileve, Nesave, Vemile, Vosere, Tarele, Somive, Tovole, Tomave, Tevore, Rekane, Nitare, Kemire, Tasole, Lekave, Mitave, Narili, Nelisi, Ralimi, Kesoli, Rolasi, Vemosi, Rilemi, Veleki, Sitoli, Kovili, Tiseri, Teniri, Nelasi, Vamisi, Sivemi, Riloti, Ralodi, Vameti, Rinodi, Ravedi, Lonodi, Vosili, Laseni, Votili, Rilesi, Lideni, Tivosi, Telodi, Savodi, Rotili, Riledi, Nesiri.
 
 ## Round 15 ratings (owner)
-- Not rated yet.
+- All 119 rated names no; 1 unrated. No notes.
+
+## Lithuanian -ai words (2026-12-04)
+The owner asked for names like Lengv.ai, Greit.ai and Tolygi.ai: a Lithuanian word ending in -ai, split so the domain reads as the whole word. 75 words checked on 2026-12-04 (.ai by Identity Digital RDAP, .lt by DOMREG, .com by Verisign RDAP).
+
+- **Locked as the top pick for now: Tolygi.ai** (tolygiai, 'evenly'). All six domains free: tolygi and tolygiai on .ai, .lt and .com.
+- **Free on .ai, name.lt, full word .lt and name.com:** Tiksli (tiksliai, 'precisely'), Tolygi, Pelning (pelningai, 'profitably'). Also Nauding, Nuosekli, Veiksm (clunky).
+- **Free on .ai, .lt and .com; full word .lt taken:** Taikli (taikliai, 'accurately'), Laisv (laisvai, 'freely'), Deimant (deimantai, 'diamonds'), Paprast, Tiksl, Teising, Stebukl, Sprendim, Tvarking.
+- **Free on .ai and .lt; .com taken:** Lengv, Mikli, Guvi, Tobul, Tvirt, Inkar, Sparn, Gintar, Taupi, Kantri, Patikim, Tyli, Proting, Maloni, Laiming, Gausi, Dosni, Tinkam, Stabili.
+- **Free on .ai; name.lt taken:** Sumani, Gudri, Darni, Patogi, Skaidri, Smagi, Jauki, Stipri, Skubi, Budri, Lygi, Moderni.
+- **Taken on .ai:** Greit, Rami, Saugi, Puiki, Daili, Vikri, Sraut, Aitvar, Kauk, Kristal, Smaragd, Safyr, Rubin, Agat, Granat, Rakt, Ritm, Rimt, Miel, Gyv, Tilt, Vart, Plan, Darb, Kompas, Tiesi.
+- **Lengv.ai (asked first):** lengv.ai and lengv.lt free, lengv.com taken; lengvai.ai free, lengvai.lt and lengvai.com taken (no site). No company named Lengvai or Lengv; near: MB Projektai lengvai, UAB Baldai lengvai, UAB Kraustykis lengvai, UAB Lengvas būdas, MB Lengvas balansas.
+- **Company screen (web search only, not Registrų centras):** Tolygi: none found. Tiksli: UAB Tiksli Investicija (Vilnius, investment). Taikli: UAB Taiklu, MB Taiklūs sprendimai. Laisv: none found.
+- **Still to do before buying Tolygi:** TMview and the Lithuanian State Patent Bureau (search.vpb.lt; it blocks automated lookups), an exact-name check at Registrų centras, social handles.
 
 ## Locked picks (2026-12-04)
 Every love or maybe that is still in play, kept for the final comparison. Nothing is bought.
