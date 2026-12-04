@@ -513,6 +513,24 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **In chat:** "Those was best so far. But still none." Round 13 brief: 120 new names, all three domains free; "uplift, facelift all suggestions"; better, shorter, cleaner, clearer, more catchy, sounding better, easier to read and remember; "simple quick short names".
 - **What it shows:** the two maybes are a gem you know at once + a soft ending, starting with a vowel (Am-, Ag-). Every -cq name (Locqet, Frocq, Hamocq) and every hard -yt ending (Opalyt, Perlyt, Jadeyt, Alcayt) got a no, and so did obscure roots (Ctesib, Plione, Tsavor, Olyban) and names that read as another word (Agayt "gay", Dyamon "demon", Enamil "email"). Alcayd (round 11 maybe) beat its own variant Alcayt.
 
+## Round 13 (2026-12-04): short, clean, all three free
+- **Brief from the owner** (after rating round 12): "Those was best so far. But still none." "Analyze my picks and history." "Uplift, facelift all suggestions": better, shorter, cleaner, clearer, more catchy, sounding better, easier to read and remember. "120 new picks with all domains free." "Simple quick short names."
+- **Analysis (what the picks say):** the yeses start with a vowel (Ameryl, Agatyn, Emeral, Emberyl, Ametist, Obsid, Olivin, Alcayd, Ambrete), come from a gem known at once (amber, beryl, agate, emerald, amethyst, obsidian, olivine), and end soft (-yl, -yn, -al, -id, -in). The nos: gimmick letters (-cq, k for c, -yt), rare roots (jacinth, Pleione, olibanum), hidden words (Agayt, Dyamon, Enamil), hard starts (Ts-, Ct-, Pl-). The owner rated only all-free names in round 12, so round 13 shows only names free on all three. The -yl/-yn ending is also what keeps .com free.
+- **Board (120 names, all free on .com, .ai and .lt):** https://claude.ai/artifact/FHbJ1CUTohH1SQt8YR9Zfm (owner-only; ratings in its database, collection `ratings13`, plus `notes/final13` and `notes/general13`).
+- **How:** about 18,000 new names generated from gem, star and soft-sound patterns (5–6 letters, no q, no k for c, no -yt, no doubled letters, at most one y; hidden-word filter for EN, LT, RU, PL). DNS: about 5,900 free on all three. The best 129 (120 + 9 spares) confirmed at Hostinger on 2026-12-04; Agatin and Amiryn had .com taken (replaced). 15 names have five letters.
+- **Web screen (about 30 names):** no exact matches. Near names, flagged on the cards: Opryl/Operyl (Opyl, an Australian AI health company), Silvyl (SILVYN cable-hose mark), Ebonel (Ebanel skincare), Ambryl ('Amberyl' resin line), Cedryl (CEDRIL mark, China), Emryla/Embyla (Emyla spirits). Meaning flags: Obidyl (RU обида "offence"), Ametyl ("methyl"), Cursyl ("curse"), Osiryn (Osiris, god of the dead), Asuryn (asura, a demon; mild), Velvyl ("vinyl").
+- **Top picks (15):** Ambryl, Agaryl, Agaryn, Aberyl, Embyl, Emryla, Olivyl, Ivryl, Iveryl, Elaryl, Edenyl, Cedryl, Silfyn, Krisyl, Velvyl.
+- **Closest to Ameryl and Agatyn (28):** Ambryl, Agaryl, Agaryn, Aberyl, Embyl, Emryla, Olivyl, Ivryl, Iveryl, Agatyl, Embyla, Emryna, Amryla, Ambyna, Ivoril, Evoryl, Operyl, Opryl, Onyral, Obidyl, Obsyla, Ebonel, Asuryn, Ametyl, Rubryl, Iolyn, Iolyna, Alabyn.
+- **Sky, light and nature (14):** Elaryl, Edenyl, Cedryl, Vegyl, Rigyl, Stelyl, Elanyl, Aviryl, Oniryl, Prisyl, Sparyl, Aspryl, Iridyl, Lumryl.
+- **Gems with a consonant start (14):** Silfyn, Krisyl, Velvyl, Silvyl, Crisyl, Gemryn, Gemryl, Citryl, Jaspyl, Jaspyn, Garnyl, Perlyl, Granyl, Cursyl.
+- **Pure sound, five letters (9):** Omryl, Osvyl, Esmyl, Edryl, Etryl, Ilvyl, Imryl, Ombyl, Olvyl.
+- **Pure sound, six letters (55):** Aliryl, Aloryl, Arinyl, Asaryl, Eberyn, Ebiryl, Edoryl, Eliryl, Eloryl, Emiryl, Emoryn, Eneryl, Esaryl, Evonyl, Obiryl, Odilyn, Olaryl, Oliryn, Omeryl, Omoryl, Onaryl, Oranyl, Oronyl, Osaryl, Oseryn, Osiryn, Elvyla, Olvyla, Esmyla, Osvyla, Abryla, Ebryla, Elmyla, Irvyla, Imryna, Ombyna, Ervyla, Adryla, Edryla, Ageryn, Adaryl, Arenyl, Avanyl, Elenyl, Amolyn, Omaryn, Oravyl, Olenyl, Esenyl, Obaryl, Aderyl, Amenyl, Ormyna, Ilbyna, Amiryl.
+- **Spares (Hostinger-confirmed free on all three, not shown):** Emoryl, Esoryl, Ediryl, Obiryn, Edaryn, Asoryl, Osavyl.
+- **Next:** the owner rates the board; record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
+
+## Round 13 ratings (owner)
+- Not rated yet.
+
 ## Locked picks (2026-12-04)
 Every love or maybe that is still in play, kept for the final comparison. Nothing is bought.
 
