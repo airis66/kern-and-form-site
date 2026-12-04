@@ -489,6 +489,26 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **Maybe (3):** Alcayd (6 letters), Ambrete (7), Klocq (5). **No:** 205. Unrated: Filygree, Prystyn. No "Make this the one" pick, no notes.
 - **In chat:** "Better. Still no. None I liked that I would lock." "The names are better. There were a lot I liked even though I picked no, but they are too long or too complex." Next round: **short names**.
 
+## Round 12 (2026-12-04): short misspelled words, 4–6 letters
+- **Brief:** short misspelled words, 4–6 letters (5 ideal), one change from a word known at a glance, at most one unusual letter, premium tech sound; .com, .ai and .lt all free. Target raised from 150 to 210 during the round ("210 names"); fewer if the rest would be filler.
+- **Board (125 names):** https://claude.ai/artifact/PhDof5T5PBhsTPVteV9xDh (owner-only; ratings saved in its database, collection `ratings12`, plus `notes/final12` and `notes/general12`).
+- **Why 125, not 210:** about 12,200 new names checked on .com by DNS; 946 came back free, and very few of those were clean one-change misspellings. Only 21 good ones are free on all three at Hostinger. The rest of the board is "Short and great, but .com taken" (.ai and .lt free). More would have been filler.
+- **Registrar check:** every board name confirmed at Hostinger on 2026-12-04. DNS was wrong on .com for Admant, Bezan, Twilyt, Nebyla, Alkid, Kalsit (moved to .com-taken). Dropped: Floryn, Runiq, Ankor, Anvyl (.ai taken). Already shown, removed: Obsyd, Emeryl, Ambyr, Carnel, Topaze, Iolit, Stilus. Beril dropped (.lt taken); Mandol, Etyde dropped (Nordic words).
+- **Web screen (A1 + B1, 27 names) and bad meanings (EN, LT, RU, PL):**
+  - Clean: Ameryl, Alcayt, Jacynt, Perlyt, Ambret, Alnayr, Jakard, Velvit (a VELVIT US mark was cancelled in 2017), Emrald (no "Emrald", but "Emerald" is crowded).
+  - Flags kept in the top tiers: Locqet (near LOQED, Locketch smart locks), Opalyt (RU опала "disgrace", PL opał "fuel"), Ametyn (one letter from ametryn, a weedkiller), Dyamon (near Dynamon, Daymon), Admant (near ADmantX ad-tech), Noctur (near Noctua), Ocarin (Ocarina Corp., Japan), Taloz (near Thaloz, Cisco Talos), Crysol (live US mark CRYSOL, Wanhua Chemical resins).
+  - Moved down to B2: Albiro (Albiro AG, Swiss workwear), Siroc (RU сырок), Epocq (Epoq, German AI personalisation), Citryn (pending US mark CITRYN; PL cytryna), Altayr (near Altair software), Ametys (Ametys, French open-source CMS), Safyre (Safyre Labs; pending SAFYRE mark), Domayn (near Domyn, AI), Myzar (RU мизер "a pittance", PL mizerny "meagre").
+  - Read-through flags lower down: Lazuly ("lazy"), Satyn ("Satan"), Halcyn (Halcion pill), Twilyt (Twilight films), Nebyla (Czech "she was not"), Bezan (PL mizzen sail), Lombar ("lumbar"), Spinyl ("spinal"), Nadyr ("lowest point"), and real Polish or Spanish words (Rubid, Erudyt, Tokata, Cimera, Alcaid, Lyceo, Vivac).
+- **A1, closest to the bar, all three free (8):** Ameryl, Locqet, Opalyt, Alcayt, Jacynt, Ametyn, Perlyt, Dyamon.
+- **A2, worth a look, all three free (7):** Frocq, Hamocq, Jadeyt, Agatyn, Tsavor, Agayt, Tyvoli.
+- **A3, long shots, all three free (6):** Plione, Enamil, Lacqer, Peryde, Olyban, Ctesib.
+- **B1, best of the .com-taken (10):** Admant, Emrald, Ambret, Noctur, Ocarin, Alnayr, Jakard, Taloz, Velvit, Crysol.
+- **B2, .com taken (94):** Citryn, Ametys, Safyre, Kalsit, Lazuly, Rubid, Emrold, Emerol, Sitrin, Turmal, Hyacin, Mastiq, Embar, Nakre, Granyt, Jadeit, Spinyl, Dyadem, Euclas, Peride, Adaman, Alexan, Ambryt, Rubyd, Tyara, Ambur, Embor, Altayr, Albiro, Siroc, Myzar, Twilyt, Nebyla, Alkid, Suhayl, Merac, Nadyr, Denab, Hespyr, Sirocq, Apoge, Perige, Calist, Pleyon, Avyor, Auryga, Spyca, Alfard, Almak, Megres, Vespor, Alcaid, Bolyde, Helyum, Epocq, Domayn, Bezan, Amulit, Laquer, Damasq, Satyn, Orery, Antioq, Uranya, Arcayd, Lympid, Liryc, Tokata, Oktav, Vivac, Gavot, Clavyr, Fresq, Septre, Lantar, Abacq, Eniak, Turyng, Paciol, Lombar, Socqet, Hamoq, Padoq, Cimera, Gryfin, Orkid, Lyceo, Seryf, Verdur, Sublym, Ermyn, Ordayn, Halcyn, Erudyt.
+- **Next:** the owner rates the board; record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
+
+## Round 12 ratings (owner)
+- Not rated yet.
+
 ## Locked picks (2026-12-04)
 Every love or maybe that is still in play, kept for the final comparison. Nothing is bought.
 

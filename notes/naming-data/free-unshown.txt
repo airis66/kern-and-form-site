@@ -1,49 +1,116 @@
 yraq	iraq#1531
 acamr	acamar
-agayt	agate
+aeols	aeolus|vowel-drop|myth
 akamr	acamar
 akumn	acumen*
+alcve	alcove|vowel-drop|obj
+algye	algieba|trim+i>y|star
+alhna	alhena|vowel-drop|star
+alnyl	alnilam|trim+i>y|star
+alnyt	alnitak|trim+i>y|star
+apryc	apricot|trim+i>y|colour_perfume
+asciy	ascii|i>y|w20k
+ascyi	ascii|i>y|w20k
 azevr	azure*
 azewr	azure
 beawr	beaver*
+bowye	bowie|i>y|w20k
 brayw	brave*
+buicq	buick|end ck>cq|w20k
+bujle	bugle|swap g>j|music
 caezi	caesium
+cakhe	cache|swap c>k|tech_feel
+calci	calcium|trim|w20k
+ceper	keeper|dedouble+swap k>c|role_coin
+cesyu	cesium|trim+i>y|sci
+ceziu	cesium|trim+s>z|sci
 chyfn	chiffon
 cicln	cyclone
+ciwet	civet|swap v>w|colour_perfume
 clucq	clock*
+clutk	clutch|ch>k|w20k
+clutq	clutch|end ch>q|w20k
 copze	copse
+crezc	crescendo|trim+s>z|music
 cumyn	cumin
+cuzto	custodian|trim+s>z|role_coin
+cymof	cymophane|trim+ph>f|more_gem
 cytrn	citron*
 damsn	damson
+dezpi	despina|trim+s>z|moon
 donjn	donjon
+drakm	drachma|trim+ch>k|role_coin
+dryat	dryad|swap d>t|myth
+dulqi	dulcimer|trim+c>q|music
 dyfda	diphda
 dyffs	diffs#8951
 dyyng	dying#6550
 echuh	echo*
+emizs	emissary|trim+s>z|role_coin
 endyf	endif#7869
 envuy	envoy
 enwuy	envoy*
 enyff	enif
+epydo	epidote|trim+i>y|more_gem
+eskud	escudo|trim+c>k|role_coin
+etode	etude|swap u>o|music
 evurr	ever*
+ezcud	escudo|trim+s>z|role_coin
+ezsen	essence|trim+s>z|misc
+eztua	estuary|trim+s>z|nature
+fierc	fierce|drop-e|w20k
+filyg	filigree|trim+i>y|obj
+fjurd	fjord|swap o>u|nature
 foksx	fox*
+fomyt	fomit|i>y|w20k
+foszi	fossil|trim+s>z|nature
+fozsi	fossil|trim+s>z|nature
 fyddl	fiddle*
+fylig	filigree|trim+i>y|obj
 fylur	filer*
 fyphe	fife*
+gakru	gacrux|trim+c>k|star
+galbn	galbanum
+gatwi	gatwick|trim|w20k
 geyzr	geyser*
+glaqi	glacier|trim+c>q|nature
+glybc	glibc|i>y|w20k
 gnava	nvidia
+gnomn	gnomon|vowel-drop|star
+graqe	grace|swap c>q|misc
+grozs	grossular|trim+s>z|more_gem
+gryef	grief|i>y|w20k
+guylt	guilt|i>y|w20k
+guyne	guinea|trim+i>y|role_coin
+hanov	hanover|trim|w20k
+hezpe	hesper|trim+s>z|star
+hezti	hestia|trim+s>z|myth
 hoarr	hoar
+hyndi	hindi|i>y|w20k
 icikl	icicle*
+ikicl	icicle|trim+c>k|nature
 imayg	image#374
+iolte	iolite|vowel-drop|gem
+iolyn	iolite
+iqicl	icicle|trim+c>q|nature
 irydy	iridium
 iwury	ivory*
+jadyt	jadeite
 jearr	gear*
 jeysr	geyser*
+jlade	glade|swap g>j|nature
+jlaze	glaze|swap g>j|craft
+jleam	gleam|swap g>j|nature
+jliet	juliet|vowel-drop|myth
+jluon	gluon|swap g>j|sci
+khalc	chalcedony|trim+c>k|gem
 khery	cherry*
 kheur	cheer*
 khifn	chiffon
 khisl	chisel*
 kiffn	chiffon*
 kifrr	cipher
+kircu	circuit|trim+c>k|sci
 kitrn	citron*
 klokq	clock
 kockl	cockle*
@@ -53,49 +120,121 @@ krude	crude#9803
 kumyn	cumin*
 kycln	cyclone
 kylls	kills#8360
+lacqu	lacquer|trim|obj
 laqwr	lacquer
 leaph	leaf
+leipz	leipzig|trim|w20k
+lgano	lugano|vowel-drop|places
 luksx	lux*
+luqen	lucent|trim+c>q|misc
+lympi	limpid|trim+i>y|misc
 lyyng	lying#7049
+lzuli	lazuli|vowel-drop|gem
+maezt	maestro|trim+s>z|premium
+meadw	meadow|vowel-drop|nature
 mencr	menkar
 miltn	milton#7766
 mnemn	mnemonic
+mnuet	minuet|vowel-drop|music
 msgyd	msgid#7397
+mudva	mudvayne|trim|w20k
+naead	naiad|swap i>e|myth
+navyg	navigator|trim+i>y|role_coin
 nekcr	nekkar
+nreus	nereus|vowel-drop|myth
+nroli	neroli|vowel-drop|colour_perfume
 nuttn	nutten#5075
 ockur	occur#3082
+osmyu	osmium|trim+i>y|gem
 oterr	otter*
+pasyp	pasiphae|trim+i>y|moon
+peryg	perigee|trim+i>y|star
+peryw	periwinkle|trim+i>y|colour_perfume
+peuny	peony|swap o>u|nature
 pezoh	peso*
 pheof	feof#9091
 phluw	flow*
 phold	fold#6350
 phutn	photon*
+piedm	piedmont|trim|w20k
 purtr	porter*
+pynec	pinecone|trim+i>y|nature
+pyrpe	pyrope|vowel-drop|more_gem
+qadmi	cadmium|trim+c>q|sci
+qalde	caldera|trim+c>q|nature
+qasca	cascade|trim+c>q|nature
+qelad	celadon|trim+c>q|colour_perfume
+qelae	celaeno|trim+c>q|star
+qesiu	cesium|trim+c>q|sci
+qirce	circe|swap c>q|myth
+qircu	circuit|trim+c>q|sci
+qonsu	consul|trim+c>q|role_coin
+qorfu	corfu|swap c>q|places
 qynse	quince
 qynze	quince
+razte	raster|trim+s>z|tech_feel
 ridje	ridge
 riwur	river*
+rusze	russet|trim+s>z|colour_perfume
+ruzse	russet|trim+s>z|colour_perfume
+safeg	safeguard|trim|w20k
+saxop	saxophone|trim|w20k
+scotq	scotch|end ch>q|w20k
+scymi	scimitar|trim+i>y|obj
+seaso	seasonal|trim|w20k
+smocq	smock
+smugm	smugmug|trim|w20k
+snatk	snatch|ch>k|w20k
+snatq	snatch|end ch>q|w20k
+spezs	spessartine|trim+s>z|more_gem
+spuol	spool|swap o>u|obj
+sqarl	scarlet|trim+c>q|gem
+stitk	stitch|ch>k|w20k
+stitq	stitch|end ch>q|w20k
+sudbu	sudbury|trim|w20k
+sugyl	sugilite|trim+i>y|more_gem
 sulyd	solid*
+svalb	svalbard|trim|w20k
+switk	switch|swap ch>k|tech_feel
+switq	switch|trim+c>q|tech_feel
 tittn	titten#5615
+tledo	toledo|vowel-drop|places
+tubhe	dubhe|swap d>t|star
 tvead	tweed*
+twaed	tweed|swap e>a|obj
 twyki	twiki#4616
 tyjer	tiger*
 ukull	ukulele*
 uncyl	uncial*
 unikw	unique
 unykw	unique
+urery	orrery|dedouble+swap o>u|star
+utice	utica|swap a>e|places
+vetyv	vetiver|trim+i>y|colour_perfume
 vheal	wheel*
 viwyd	vivid*
 vywid	vivid*
 wepht	weft
 wiluw	willow*
+wretk	wretch|ch>k|w20k
+wretq	wretch|end ch>q|w20k
 wygor	vigor*
+ycaru	icarus|trim+i>y|myth
 ydill	idyll*
 ydyll	idyll
+yfdef	ifdef|i>y|w20k
+ygnit	ignite|trim+i>y|vowel
+ylanj	ylang|swap g>j|colour_perfume
+ymper	imperial|trim+i>y|premium
+ympul	impulse|trim+i>y|vowel
+yncur	incur|i>y|w20k
 yndyg	indigo
 ynlet	inlet
 ynner	inner#4018
 ynsyg	insight
+yntag	intaglio|trim+i>y|craft
+ynteg	integral|trim+i>y|sci
+yntui	intuit|trim+i>y|misc
 yraqi	iraqi#4759
 yridy	iridium
 yrydi	iridium
@@ -103,6 +242,8 @@ yvury	ivory*
 yzarr	izar
 zavwy	savvy*
 zawvy	savvy*
+zcapo	scapolite|trim+s>z|more_gem
+zcimi	scimitar|trim+s>z|obj
 zcoap	scope*
 zircn	zircon
 zoull	soul*
@@ -112,72 +253,178 @@ zpize	spice*
 zpyce	spice*
 zqire	squire*
 ztacq	stack*
+zterl	sterling|trim+s>z|role_coin
+ztewa	steward|trim+s>z|role_coin
+zwitc	switch|trim+s>z|tech_feel
+abdomi	abdominal|trim|w20k
+aberde	aberdeen|trim|w20k
+abzint	absinthe|trim+s>z|colour_perfume
+acakia	acacia|swap c>k|nature
+acapul	acapulco|trim|w20k
+acaqia	acacia|swap c>q|nature
+aciles	achilles|dedouble+swap ch>c|myth
+acruks	acrux|swap x>ks|star
 actyng	acting#3875
 acwyla	aquila
+adagiu	adagio|swap o>u|music
+adjunc	adjunct|trim|w20k
+adrazt	adrastea|trim+s>z|moon
 adwayr	adware#9782
 adypex	adipex#7430
+aeulus	aeolus|swap o>u|myth
+agayte	agate
 agreas	agrees#7677
+aguile	aguilera|trim|w20k
 akernr	achernar
+akhern	achernar|trim+c>k|star
+akieve	achieve|ch>k|w20k
 akrabb	acrab
+albyre	albireo|trim+i>y|star
 alciba	alchiba
+alcowe	alcove|swap v>w|obj
+alcyun	alcyon|swap o>u|star
 aldebr	aldebaran
+aldehy	aldehyde|trim|colour_perfume
+alegru	allegro|dedouble+swap o>u|music
+alejro	allegro|dedouble+swap g>j|music
 alfirc	alfirk
 alfyrc	alfirk
 alfyrk	alfirk
+algieb	algieba|trim|star
+algnib	algenib|vowel-drop|star
+algyeb	algieba|trim+i>y|star
+alhene	alhena|swap a>e|star
 alkorr	alcor*
 allevr	allure*
 allewr	allure
 almakk	almach
+alnilm	alnilam|vowel-drop|star
+alnitk	alnitak|vowel-drop|star
+alnlam	alnilam|vowel-drop|star
+alntak	alnitak|vowel-drop|star
+alnyla	alnilam|trim+i>y|star
+alnyta	alnitak|trim+i>y|star
 alsyrr	alzirr
+alzhei	alzheimer|trim|w20k
 alzyrr	alzirr
+amazyt	amazonite
+ambyen	ambien|i>y|w20k
 ancaah	ankaa
 andayl	andale#7814
+andhem	anthem|swap t>d|music
+anemya	anemia|i>y|w20k
+anenke	ananke|swap a>e|moon
+antarz	antares
+antiom	antium|swap u>o|places
 antyqe	antique
+aoburn	auburn|swap u>o|colour_perfume
+aoriga	auriga|swap u>o|star
 apeksx	apex*
+apnicq	apnic|end c>cq|w20k
 apoloh	apollo*
+aqoila	aquila|swap u>o|star
 aqylae	aquila
 argunn	argon*
+arksiv	arxiv|x>ks|w20k
 arnebb	arneb
+arqadi	arcadia|trim+c>q|myth
+artyfa	artifact|trim+i>y|misc
+aryadn	ariadne|trim+i>y|myth
+ascudo	escudo|swap e>a|role_coin
 astevt	astute*
 astutt	astute*
 attaks	attacks#3616
+atyvan	ativan|i>y|w20k
 avyorr	avior
 bakyng	baking#9117
+baldwi	baldwin|trim|w20k
 banjel	hand11
+baracq	barrack
 barrir	barrier#6992
 basyll	basil*
+baztio	bastion|trim+s>z|obj
+beanye	beanie|i>y|w20k
 beawur	beaver*
 becaym	became#2144
 beecun	beacon*
 begunn	begun#6813
 begyns	begins#3313
 bejins	begins#3313
+belatr	bellatrix|trim|star
+beluws	bellows|dedouble+swap o>u|craft
+benygn	benign|i>y|w20k
+bernye	bernie|i>y|w20k
+bezand	bezant|swap t>d|role_coin
 bilerr	biller*
+bilfry	belfry|swap e>i|obj
+bilows	bellows|dedouble+swap e>i|craft
+bisexu	bisexual|trim|w20k
+bisqoe	bisque|swap u>o|craft
 bisunn	bison*
 blairr	blair#6356
+blowou	blowout|trim|w20k
 bluebl	bluebell*
 bluphf	bluff
+bologn	bologna|trim|w20k
 borayg	borage
 borayj	borage*
+bornyt	bornite|trim+i>y|more_gem
 boronn	boron
+bosnya	bosnia|i>y|w20k
+botswa	botswana|trim|w20k
 boukur	booker*
+boulev	boulevard|trim|w20k
+boyfri	boyfriend|trim|w20k
 bozunn	bosun*
+bradfo	bradford|trim|w20k
 braynn	brain*
+breadt	breadth|trim|w20k
+brocde	brocade|vowel-drop|obj
+broqad	brocade|trim+c>q|obj
 bryndl	brindle*
 bryngs	brings#4046
 bryttl	brittle*
+bufver	buffer|swap f>v|tech_feel
 bufyng	bufing#9253
+bugzil	bugzilla|trim|w20k
 bukerr	booker*
+buliun	bullion|dedouble+swap o>u|role_coin
+bureas	boreas|swap o>u|myth
+burund	burundi|trim|w20k
+buryal	burial|i>y|w20k
+burzar	bursar|swap s>z|role_coin
+buvfer	buffer|swap f>v|tech_feel
 buyyng	buying#1526
+byblus	byblos|swap o>u|places
 byllur	biller*
 byshup	bishop*
+bytmap	bitmap|i>y|w20k
+cadenq	cadence|trim+c>q|music
+cadmim	cadmium|vowel-drop|sci
+cadmiu	cadmium|trim|sci
+cadmyu	cadmium|trim+i>y|sci
+caldwe	caldwell|trim|w20k
 calsyt	calcite*
+calyks	calyx
 camern	cameron#7170
 cantoh	canto
+canyne	canine|i>y|w20k
 capytl	capital*
 caracl	caracal
 carakl	caracal*
 cariln	carillon*
+cascde	cascade|vowel-drop|nature
+casdle	castle|swap t>d|obj
+casocq	cassock
+caszio	cassiopeia|trim+s>z|star
+caszis	cassis|swap s>z|colour_perfume
+cazcad	cascade|trim+s>z|nature
+cazhme	cashmere|trim+s>z|obj
+cazsan	cassandra|trim+s>z|myth
+cazsio	cassiopeia|trim+s>z|star
+cdence	cadence|vowel-drop|music
+cedarw	cedarwood|trim|colour_perfume
+celadn	celadon|vowel-drop|colour_perfume
 celluh	cello*
 celtyc	celtic#7002
 ceryum	cerium
@@ -197,140 +444,364 @@ chyntz	chintz
 ciferr	cipher*
 cinabr	cinnabar*
 ciphah	cipher*
+cirkui	circuit|trim+c>k|sci
 ciroqo	sirocco
+citrne	citrine|vowel-drop|gem
+claeno	celaeno|vowel-drop|star
+claszi	classic|trim+s>z|premium
+clazsi	classic|trim+s>z|premium
+clesic	classic|dedouble+swap a>e|premium
 clewur	clever*
 cliphf	cliff
 clocqe	clock
 clocqq	clock
+cloizo	cloisonne|trim+s>z|obj
+cloizt	cloister|trim+s>z|obj
 clowur	clover*
+cloyso	cloisonne|trim+i>y|obj
+cloyst	cloister|trim+i>y|obj
+cluzte	cluster|trim+s>z|tech_feel
 clyphf	cliff*
+cmelot	camelot|vowel-drop|myth
+cmulus	cumulus|vowel-drop|nature
+cnopus	canopus|vowel-drop|star
 cnyght	knight*
+cogwyl	cogwheel
 cokoah	cocoa*
 colofn	colophon*
+confte	conftest|trim|w20k
 conyfr	conifer*
 cophfi	coffee*
 coracl	coracle
 corakl	coracle*
+cornwa	cornwall|trim|w20k
 cornyc	cornice*
 cornyk	cornice
 cornyz	cornice
 corsag	corsage
+courye	courier|trim+i>y|role_coin
+cranbe	cranberry|trim|w20k
 cratah	crater*
+cratir	crater|swap e>i|nature
+cresqe	crescendo|trim+c>q|music
+crezce	crescendo|trim+s>z|music
+croiks	croix|x>ks|w20k
+croydo	croydon|trim|w20k
+crucyb	crucible|trim+i>y|obj
+crukib	crucible|trim+c>k|obj
+cruqib	crucible|trim+c>q|obj
 crymsn	crimson*
+crymso	crimson|trim+i>y|gem
 csenon	xenon*
+cucumb	cucumber|trim|w20k
+cumfie	cumfiesta|trim|w20k
 cumynn	cumin*
 cunzyt	kunzite
+cuprte	cuprite|vowel-drop|more_gem
+cupryt	cuprite|trim+i>y|more_gem
 cursah	cursa
 cuterr	cutter*
+cuztod	custodian|trim+s>z|role_coin
 cwasar	quasar*
+cyclne	cyclone|vowel-drop|nature
+cyjnus	cygnus|swap g>j|star
 cynabr	cinnabar
 cynamn	cinnamon
 cynnab	cinnabar
+cyrcui	circuit|trim+i>y|sci
 cyroqo	sirocco
 cyrruz	cirrus*
+cytade	citadel|trim+i>y|obj
+dagjer	dagger|swap g>j|obj
+dajger	dagger|swap g>j|obj
 damayg	damage#2245
+damazc	damascene|trim+s>z|craft
+damesk	damask|swap a>e|obj
+davenp	davenport|trim|w20k
+debrys	debris|i>y|w20k
+decatu	decatur|trim|w20k
+demuks	demux|x>ks|w20k
 denebb	hand5
+depeke	depeche|ch>k|w20k
+deskje	deskjet|trim|w20k
+despna	despina|vowel-drop|moon
+despyn	despina|trim+i>y|moon
+dezpin	despina|trim+s>z|moon
+dhetis	thetis|swap t>d|myth
+diazep	diazepam|trim|w20k
+diecas	diecast|trim|w20k
 difdah	diphda
+dimbre	timbre|swap t>d|music
 dinyng	dining#2427
+diopzi	diopside|trim+s>z|more_gem
+disagr	disagree|trim|w20k
+disreg	disregard|trim|w20k
 divyng	diving#5349
+djibou	djibouti|trim|w20k
 dosayg	dosage#9109
 doubln	doubloon*
+downwa	downward|trim|w20k
 dubheh	dubhe
+dulcym	dulcimer|trim+i>y|music
+dulkim	dulcimer|trim+c>k|music
+dulqim	dulcimer|trim+c>q|music
 duryng	during#353
+dyalup	dialup|i>y|w20k
+dymage	dimage|i>y|w20k
 dynarr	dinar*
 dynghi	dinghy*
 dynghy	dinghy
+dyopsi	diopside|trim+i>y|more_gem
+dyopta	dioptase|trim+i>y|more_gem
 dyphda	diphda
 dyvide	divide#8226
 eatyng	eating#3460
 ecuadr	ecuador#6714
+edinbu	edinburgh|trim|w20k
+ekscel	excel|x>ks|w20k
+eksile	exile|x>ks|w20k
 ekwyty	equity*
+elepse	ellipse|dedouble+swap i>e|sci
+emisza	emissary|trim+s>z|role_coin
+emizsa	emissary|trim+s>z|role_coin
 emperr	emperor#9183
 emynem	eminem#5309
+enanke	ananke|swap a>e|moon
+encoun	encounter|trim|w20k
+endpoi	endpoint|trim|w20k
 endyng	ending#1875
+enfiel	enfield|trim|w20k
+engadg	engadget|trim|w20k
 engayg	engage#6151
+englew	englewood|trim|w20k
+enijma	enigma|swap g>j|misc
+enqela	enceladus|trim+c>q|moon
 enqiry	enquiry#7078
 envuie	envoy*
 enwoie	envoy*
+epdote	epidote|vowel-drop|more_gem
+epidte	epidote|vowel-drop|more_gem
+epitme	epitome|vowel-drop|premium
 epsiln	epsilon
+epstei	epstein|trim|w20k
 epsyln	epsilon*
+eptome	epitome|vowel-drop|premium
+epydot	epidote|trim+i>y|more_gem
+epymet	epimetheus|trim+i>y|moon
+epzilo	epsilon|trim+s>z|sci
 eqinux	equinox*
 eqitie	equity*
+equino	equinox|trim|star
 erasah	eraser*
 erbyum	erbium
 erminn	ermine*
 erraih	errai
 errayh	errai
+esenke	essence|dedouble+swap c>k|misc
+esenqe	essence|dedouble+swap c>q|misc
+etiolo	etiology|trim|w20k
+euburn	auburn|swap a>e|colour_perfume
+eurupa	europa|swap o>u|myth
 exysts	exists#3840
+ezcudo	escudo|swap s>z|role_coin
+ezsenc	essence|trim+s>z|misc
+eztuar	estuary|trim+s>z|nature
 facyng	facing#4910
+faence	faience|vowel-drop|craft
+faienc	faience|trim|craft
+faienk	faience|trim+c>k|craft
+faienq	faience|trim+c>q|craft
+falkla	falkland|trim|w20k
+farewe	farewell|trim|w20k
+fatigu	fatigue|trim|w20k
+fayenc	faience|trim+i>y|craft
 fecdah	phecda
+fedeks	fedex|x>ks|w20k
 femayl	female#1231
+feryte	ferrite|dedouble+swap i>y|sci
+fetisc	fetisch|trim|w20k
+fetisk	fetisch|ch>k|w20k
+fetisq	fetisch|end ch>q|w20k
 fictin	fiction#1722
 figevr	figure*
 figewr	figure
 fijewr	figure*
 filurr	filer*
+filygr	filigree|trim+i>y|obj
 filyng	filing#4411
+firepl	fireplace|trim|w20k
+firite	ferrite|dedouble+swap e>i|sci
 fleatt	fleet*
+foreac	foreach|trim|w20k
+foreaq	foreach|end ch>q|w20k
+forefr	forefront|trim|w20k
+forehe	forehead|trim|w20k
+forewo	foreword|trim|w20k
 foxfyr	foxfire*
+fozsil	fossil|swap s>z|nature
 freyte	freight#6930
 frygat	frigate*
+fukhsi	fuchsia|trim+c>k|colour_perfume
+fydeli	fidelity|trim+i>y|misc
 fygewr	figure*
+fyligr	filigree|trim+i>y|obj
+fyrmam	firmament|trim+i>y|star
+fysiol	physiol|ph>f|w20k
 fyteer	fighter#8102
+gacrox	gacrux|swap u>o|star
+gaelyc	gaelic|i>y|w20k
+galahd	galahad|vowel-drop|myth
+galhad	galahad|vowel-drop|myth
+gambya	gambia|i>y|w20k
 ganake	ganache
 ganayk	ganache*
+garnye	garnierite|trim+i>y|more_gem
+gatwic	gatwick|trim|w20k
+gatwiq	gatwick|end ck>q|w20k
+gecrux	gacrux|swap a>e|star
+geforc	geforce|trim|w20k
+gezebo	gazebo|swap a>e|obj
+gildyn	gilding|trim+i>y|craft
+gincgo	ginkgo|swap k>c|nature
+ginkgu	ginkgo|swap o>u|nature
 givyng	giving#1871
+giyser	geyser|swap e>i|nature
+glacye	glacier|trim+i>y|nature
+glahad	galahad|vowel-drop|myth
+glakie	glacier|trim+c>k|nature
+glaqie	glacier|trim+c>q|nature
+glatea	galatea|vowel-drop|moon
 gleemm	gleam*
+gnomun	gnomon|swap o>u|star
+goinea	guinea|swap u>o|role_coin
 gosamr	gossamer*
+greyho	greyhound|trim|w20k
 groatt	groat
+groszu	grossular|trim+s>z|more_gem
 grotoh	grotto*
+grozsu	grossular|trim+s>z|more_gem
+guenea	guinea|swap i>e|role_coin
+guynea	guinea|swap i>y|role_coin
 gyenah	gienah
+gyldin	gilding|trim+i>y|craft
 gyngur	ginger*
 gynjer	ginger*
+gyrosc	gyroscope|trim|sci
 hadarr	hadar
+hadocq	haddock
+halfwa	halfway|trim|w20k
+haloge	halogen|trim|w20k
+hampto	hampton|trim|w20k
+handba	handbag|trim|w20k
+handhe	handheld|trim|w20k
+handjo	handjob|trim|w20k
+haomea	haumea|swap u>o|moon
+hartfo	hartford|trim|w20k
+hasocq	hassock
+havocq	havoc|end c>cq|w20k
 hawenn	haven*
+hecdor	hector|swap t>d|myth
+helyod	heliodor|trim+i>y|more_gem
+herefo	hereford|trim|w20k
+hereyn	herein|i>y|w20k
+heryta	heritage|trim+i>y|premium
+hesdia	hestia|swap t>d|myth
+heumea	haumea|swap a>e|moon
+hezper	hesper|swap s>z|star
+hijacq	hijack
+hilfig	hilfiger|trim|w20k
+hilocq	hillock
+himlia	himalia|vowel-drop|moon
 hiqori	hickory*
 hiqory	hickory
 honeie	honey
 honerr	honor*
 honurr	honor*
+howlte	howlite|vowel-drop|more_gem
+howlyt	howlite|trim+i>y|more_gem
+humocq	hummock
 hunjer	hunger#9509
+hyjiea	hygiea|swap g>j|moon
 hykory	hickory*
+hymali	himalia|trim+i>y|moon
 hyqory	hickory*
+iapets	iapetus|vowel-drop|moon
+iapetu	iapetus|trim|moon
 ibeksx	ibex*
+icerus	icarus|swap a>e|myth
+icicla	icicle|swap e>a|nature
+icicli	icicle|swap e>i|nature
 icikle	icicle
+idhaca	ithaca|swap t>d|places
+ignete	ignite|swap i>e|vowel
+ijnite	ignite|swap g>j|vowel
+ikicle	icicle|swap c>k|nature
+ilipse	ellipse|dedouble+swap e>i|sci
+inaugu	inaugural|trim|w20k
 indekz	index*
 indyum	indium
 initil	initial#1955
+inpati	inpatient|trim|w20k
+intagl	intaglio|trim|craft
+inuyas	inuyasha|trim|w20k
+iolide	iolite|swap t>d|gem
+ioliti	iolite|swap e>i|gem
 iolitt	iolite*
 iolytt	iolite
+ipsecq	ipsec|end c>cq|w20k
+ipswic	ipswich|trim|w20k
+ipswik	ipswich|ch>k|w20k
+ipswiq	ipswich|end ch>q|w20k
+iqicle	icicle|swap c>q|nature
+iridiu	iridium|trim|gem
+iridyu	iridium|trim+i>y|gem
+irydiu	iridium|trim+i>y|gem
+iryver	iriver|i>y|w20k
 isikle	icicle*
+isotpe	isotope|vowel-drop|sci
+istanb	istanbul|trim|w20k
+isulde	isolde|swap o>u|myth
 isycle	icicle*
 iworie	ivory*
 izicle	icicle*
-jadeyt	jadeite
+jacrux	gacrux|swap g>j|star
 jagurr	jaguar*
+jakint	jacinth|trim+c>k|more_gem
+jaqara	jacaranda|trim+c>q|nature
+jaqint	jacinth|trim+c>q|more_gem
+jelsof	jelsoft|trim|w20k
 jewysh	jewish#3299
 jeyser	geyser
 jeyzer	geyser*
 jilded	gilded
 jincgo	ginkgo
+jniper	juniper|vowel-drop|nature
+jnomon	gnomon|swap g>j|star
+joysti	joystick|trim|w20k
+jrifin	griffin|dedouble+swap g>j|myth
 judjes	judges#5710
+juinea	guinea|swap g>j|role_coin
 junypr	juniper*
 jymlet	gimlet*
 jyncgo	ginkgo
 kadenk	cadence
-kalsit	calcite
+kadmiu	cadmium|trim+c>k|sci
+kalmba	kalimba|vowel-drop|music
 kalsyt	calcite
 kameoh	cameo*
 kamois	chamois
 karacl	caracal*
 kariln	carillon
 keapur	keeper*
+kedarw	cedarwood|trim+c>k|colour_perfume
+kelaen	celaeno|trim+c>k|star
 kezium	cesium*
+khalce	chalcedony|trim+c>k|gem
 khalyc	chalice
 khancl	chancel*
 khansn	chanson*
+khapel	chapel|swap c>k|obj
+kharoi	charoite|trim+c>k|more_gem
 khaser	chaser
 khasur	chaser*
 khecka	checker*
@@ -347,6 +818,7 @@ khizel	chisel*
 khyffn	chiffon
 khyntz	chintz*
 khysel	chisel*
+kicago	chicago|ch>k|w20k
 kiclon	cyclone
 kidnei	kidney#7533
 kijyji	kijiji#6794
@@ -355,23 +827,29 @@ kinamn	cinnamon
 kinays	kinase#9061
 kiphrr	cipher
 kiphur	cipher*
+kircui	circuit|trim+c>k|sci
 kirruz	cirrus*
 kitadl	citadel*
 kliphf	cliff*
 klocqe	clock
 klocqq	clock
+kloiso	cloisonne|trim+c>k|obj
+kloist	cloister|trim+c>k|obj
 klokqe	clock
 klokqq	clock
 kocoah	cocoa*
 kokabb	kochab
 konifr	conifer*
+kordob	cordoba|trim+c>k|places
 kornyc	cornice
 korsag	corsage*
 kriptn	krypton*
+krucib	crucible|trim+c>k|obj
 ksenun	xenon*
 kuminn	cumin*
 kunzyt	kunzite
 kursah	cursa
+kutlin	kotlin|swap o>u|tech_feel
 kwaill	quail*
 kwinse	quince*
 kwynse	quince
@@ -382,96 +860,214 @@ kyffon	chiffon*
 kyjiji	kijiji#6794
 kylled	killed#3252
 kyphrr	cipher
-lacqer	lacquer
 ladenn	laden#8846
 lagonn	lagoon*
 laqwer	lacquer*
 largoh	largo
+larisz	larissa|trim+s>z|moon
+larizs	larissa|trim+s>z|moon
 larymr	larimar*
+lasbos	lesbos|swap e>a|places
 lasurr	laser*
+latici	lattice|dedouble+swap e>i|obj
+latike	lattice|dedouble+swap c>k|obj
+latiqe	lattice|dedouble+swap c>q|obj
 lattyc	lattice*
 lattyk	lattice
+latvya	latvia|i>y|w20k
 latyse	lattice
 latyze	lattice
+lawsui	lawsuit|trim|w20k
+lazurt	lazurite
+lcerne	lucerne|vowel-drop|places
+leakag	leakage|trim|w20k
+leices	leicester|trim|w20k
+leipzi	leipzig|trim|w20k
+lejacy	legacy|swap g>j|premium
+lejate	legate|swap g>j|role_coin
+lejato	legato|swap g>j|music
 lentoh	lento
+lepdon	lepton|swap t>d|sci
+lepydo	lepidolite|trim+i>y|more_gem
 leterr	letter*
 lewerr	lever*
 lexikn	lexicon
 lexycn	lexicon
+liaiso	liaison|trim|w20k
+likhen	lichen|swap c>k|nature
+lilacq	lilac|end c>cq|w20k
 limyts	limits#3408
+lisbos	lesbos|swap e>i|places
+lisbun	lisbon|swap o>u|places
 locayl	locale#7617
+lodezt	lodestar|trim+s>z|star
 logjed	logged#2480
 logjya	loggia*
+lojgia	loggia|swap g>j|obj
 loqett	locket*
 losyng	losing#5152
 lovaje	lovage
 lovayg	lovage
 lovayj	lovage*
+lrimar	larimar|vowel-drop|more_gem
+lucrne	lucerne|vowel-drop|places
+luganu	lugano|swap o>u|places
+luqern	lucerne|trim+c>q|places
+lusdre	lustre|swap t>d|gem
 luteti	lutetium
 lutety	lutetium
+lycaum	lyceum|swap e>a|obj
 lynenn	linen*
 macruh	macro*
+macwor	macworld|trim|w20k
+madryg	madrigal|trim+i>y|music
 makroh	macro*
 makurr	maker*
 makyng	making#628
 mamboh	mambo
 manayg	manage#2196
+mansfi	mansfield|trim|w20k
+mapque	mapquest|trim|w20k
 marceb	markeb
+marmba	marimba|vowel-drop|music
+marymb	marimba|trim+i>y|music
+masonr	masonry|trim|w20k
 matyng	mating#9827
+maylto	mailto|i>y|w20k
 meaduv	meadow*
 meaduw	meadow
+meatow	meadow|swap d>t|nature
 meedoe	meadow*
 meedov	meadow*
 meeduw	meadow*
+megriz	megrez|swap e>i|star
+mejrez	megrez|swap g>j|star
 meracc	merak
+merfak	mirfak|swap i>e|star
+merupe	merope|swap o>u|star
+miadow	meadow|swap e>i|nature
+migrez	megrez|swap e>i|star
+milwau	milwaukee|trim|w20k
+minuat	minuet|swap e>a|music
+minued	minuet|swap t>d|music
 mirayg	mirage
 mirayj	mirage*
+mirege	mirage|swap a>e|nature
 mirfac	mirfak
+mirfek	mirfak|swap a>e|star
+mirzem	mirzam|swap a>e|star
 misarr	mizar
+misuze	misuse|s>z|w20k
 miteie	mighty*
+moistu	moisture|trim|w20k
+moreov	moreover|trim|w20k
+motule	module|swap d>t|tech_feel
 moturr	motor*
+mrimba	marimba|vowel-drop|music
+mudvay	mudvayne|trim|w20k
 mufryd	muphrid
+mydget	midget|i>y|w20k
 myghti	mighty*
 myncar	minkar
 myndur	minder*
 myrayg	mirage*
+myrdle	myrtle|swap t>d|nature
 myrrer	mirror*
 myrrur	mirror*
+myrtla	myrtle|swap e>a|nature
+myrtli	myrtle|swap e>i|nature
 myteie	mighty*
 nadyrr	nadir*
+nairob	nairobi|trim|w20k
+necdar	nectar|swap t>d|nature
+neglec	neglect|trim|w20k
 nekcar	nekkar
+newpor	newport|trim|w20k
+newsga	newsgator|trim|w20k
 nigerr	niger#9478
+niobiu	niobium|trim|sci
+niobyu	niobium|trim+i>y|sci
+novyce	novice|i>y|w20k
 nudgah	nudger*
 nudgur	nudger
 nudjur	nudger*
 nudyst	nudist#8075
+nuisan	nuisance|trim|w20k
 nuncih	nunki
 nunkih	nunki
 nunkyh	nunki
+nyobiu	niobium|trim+i>y|sci
+oacmos	oakmoss|dedouble+swap k>c|colour_perfume
+oakmos	oakmoss|dedouble|colour_perfume
+oakmus	oakmoss|dedouble+swap o>u|colour_perfume
+obitua	obituary|trim|w20k
+obsedi	obsidian
+obsidt	obsidian
+obstac	obstacle|trim|w20k
+obzidi	obsidian|trim+s>z|gem
+ocdant	octant|swap t>d|star
 oceenn	ocean*
 ockurs	occurs#4255
+ocrina	ocarina|vowel-drop|music
+octand	octant|swap t>d|star
+octawe	octave|swap v>w|music
 octayv	octave
+oekmos	oakmoss|dedouble+swap a>e|colour_perfume
 oktayv	octave*
 omicrn	omicron
 omikrn	omicron*
 omycrn	omicron*
+onwart	onward|swap d>t|vowel
+opsidi	obsidian
+opticq	optic|end c>cq|w20k
+oqeanu	oceanus|trim+c>q|myth
+origmi	origami|vowel-drop|misc
 orioll	oriole*
+oroloj	orologio
+orygam	origami|trim+i>y|misc
 osprie	osprey*
 otturr	otter*
+outbre	outbreak|trim|w20k
+outerw	outerwear|trim|w20k
 ovatyn	ovation*
+ovatyo	ovation|trim+i>y|vowel
+overha	overhaul|trim|w20k
+overvi	overview|trim|w20k
+pacyol	pacioli
+padocq	paddock
 palayc	palace#4619
 panayk	panache*
+pantye	pantie|i>y|w20k
+paragr	paragraph|trim|w20k
 parayd	parade#6820
+parqut	parquet|vowel-drop|craft
+patkho	patchouli|trim+c>k|colour_perfume
+pavyli	pavilion|trim+i>y|obj
 payurr	payer*
 peaing	peeing#6306
 peakoq	peacock*
+peaqoc	peacock|trim+c>q|star
+pedezt	pedestal|trim+s>z|obj
 peecok	peacock*
 peecoq	peacock*
+pentiu	pentium|trim|w20k
+peorya	peoria|i>y|w20k
 peperr	pepper*
+perege	perigee|dedouble+swap i>e|star
+pergla	pergola|vowel-drop|obj
 peridd	peridot
+peridt	peridot|vowel-drop|gem
+perije	perigee|dedouble+swap g>j|star
+periwy	periwinkle|trim+i>y|colour_perfume
 perydd	peridot
-peryde	peridot
+perydo	peridot|trim+i>y|gem
+perywi	periwinkle|trim+i>y|colour_perfume
+perzep	persephone|trim+s>z|myth
+perzeu	perseus|trim+s>z|star
 petyte	petite#9033
+petytg	petitgrain|trim+i>y|colour_perfume
+pewtar	pewter|swap e>a|gem
+pewtir	pewter|swap e>i|gem
 phactr	factor*
 phaile	faille*
 phennl	fennel*
@@ -484,59 +1080,158 @@ phrust	frost*
 phudje	fudge*
 phugue	fugue
 pianuh	piano*
+piasza	piazza|swap z>s|obj
 piazah	piazza*
+piazsa	piazza|swap z>s|obj
+picqol	piccolo|trim+c>q|music
 pieses	pieces#2957
 piksye	pixie
+pilgri	pilgrim|trim|w20k
 pilutt	pilot*
+pineqo	pinecone|trim+c>q|nature
 pinjur	pinger*
 piryte	pyrite*
+pisdon	piston|swap t>d|sci
+pitcai	pitcairn|trim|w20k
+piwter	pewter|swap e>i|gem
+plaqid	placid|swap c>q|misc
 plasyd	placid*
+plecid	placid|swap a>e|misc
 plujin	plugin#5347
+plymou	plymouth|trim|w20k
+polezt	polestar|trim+s>z|star
+porkel	porcelain|trim+c>k|craft
+porqel	porcelain|trim+c>q|craft
+porske	porsche|ch>k|w20k
+poryma	porrima|dedouble+swap i>y|star
+posiks	posix|x>ks|w20k
 posyng	posing#8170
+potiun	potion|swap o>u|misc
+prayri	prairie|trim+i>y|nature
+prefek	prefect|trim+c>k|role_coin
+prehni	prehnite|trim|more_gem
+prehny	prehnite|trim+i>y|more_gem
+prelde	prelude|vowel-drop|music
+pridot	peridot|vowel-drop|gem
+pririe	prairie|vowel-drop|nature
+prozpe	prospero|trim+s>z|myth
 prufyt	profit*
+pryest	priest|i>y|w20k
 puphin	puffin*
 pupyls	pupils#4772
+purtia	portia|swap o>u|myth
 pycsie	pixie
 pycsye	pixie
+pydhon	python|swap t>d|tech_feel
+pyerce	pierce|i>y|w20k
+pyeter	pietersite|trim+i>y|more_gem
+pygmen	pigment|trim+i>y|obj
 pyksye	pixie
 pyngur	pinger*
 pynjer	pinger*
+pyrete	pyrite|swap i>e|gem
+pyriti	pyrite|swap e>i|gem
 pyritt	pyrite*
+pyrupe	pyrope|swap o>u|more_gem
+qadenc	cadence|trim+c>q|music
+qadmiu	cadmium|trim+c>q|sci
+qalipe	caliper|trim+c>q|obj
+qamelo	camelot|trim+c>q|myth
+qanopu	canopus|trim+c>q|star
+qardam	cardamom|trim+c>q|colour_perfume
 qartoh	quarto*
 qasarr	quasar*
+qedarw	cedarwood|trim+c>q|colour_perfume
+qelado	celadon|trim+c>q|colour_perfume
+qelaen	celaeno|trim+c>q|star
+qerise	cerise|swap c>q|colour_perfume
+qerule	cerulean|trim+c>q|gem
+qesium	cesium|swap c>q|sci
+qircui	circuit|trim+c>q|sci
+qitrin	citrine|trim+c>q|gem
+qoaoar	quaoar|swap u>o|moon
+qoiver	quiver|swap u>o|obj
 qokkah	quokka*
+qordob	cordoba|trim+c>q|places
+qorund	corundum|trim+c>q|more_gem
+qourie	courier|trim+c>q|role_coin
+quaoer	quaoar|swap a>e|moon
+quauar	quaoar|swap o>u|moon
+queoar	quaoar|swap a>e|moon
+quprit	cuprite|trim+c>q|more_gem
+qustod	custodian|trim+c>q|role_coin
+racyal	racial|i>y|w20k
 radycs	radix
 radyxe	radix
+rainfa	rainfall|trim|w20k
+rajast	rajasthan|trim|w20k
 ranjes	ranges#6380
 rapyds	rapids#7864
+rapyer	rapier|swap i>y|obj
 rasial	racial#7502
+rastir	raster|swap e>i|tech_feel
 rawenn	raven*
+redesi	redesign|trim|w20k
+redhea	redhead|trim|w20k
 regorr	regor
+repecq	repec|end c>cq|w20k
+reprse	reprise|vowel-drop|music
+reprys	reprise|trim+i>y|music
+resemb	resemble|trim|w20k
+resygn	resign|i>y|w20k
 reunin	reunion#6707
+rgulus	regulus|vowel-drop|star
+rhodoc	rhodochrosite|trim|more_gem
+rhodok	rhodochrosite|trim+c>k|more_gem
+rhodoq	rhodochrosite|trim+c>q|more_gem
+rhodyu	rhodium|trim+i>y|gem
+rhotes	rhodes|swap d>t|places
+ridtle	riddle|swap d>t|misc
 ridyng	riding#4458
 rijell	rigel*
+ripenc	ripencc|trim|w20k
 risyng	rising#4735
+ritdle	riddle|swap d>t|misc
+ritkie	ritchie|ch>k|w20k
 riwerr	river*
 riyall	riyal
+roadma	roadmap|trim|w20k
 rubicn	rubicon
 rucbah	ruchbah
+rudter	rudder|swap d>t|obj
+rukhba	ruchbah|trim+c>k|star
 rulurr	ruler*
 rulyng	ruling#7090
+rumsfe	rumsfeld|trim|w20k
+runawa	runaway|trim|w20k
 rupeah	rupee*
 rusett	russet*
+ruszet	russet|swap s>z|colour_perfume
+rutder	rudder|swap d>t|obj
+rutyle	rutile|swap i>y|more_gem
+ruzset	russet|swap s>z|colour_perfume
 ryverr	river*
 ryyall	riyal*
 sabick	sabik
 sabikk	sabik
 sabykk	sabik
+sadalm	sadalmelik|trim|star
+salzbu	salzburg|trim|w20k
 satkel	satchel
 satynn	satin*
 saurak	zaurak
+sauvig	sauvignon|trim|w20k
 savayg	savage#9677
 savwie	savvy*
 sawvie	savvy*
 sayyng	saying#2161
+scerab	scarab|swap a>e|gem
+scimyt	scimitar|trim+i>y|obj
+scotya	scotia|i>y|w20k
 screah	scree*
+scymit	scimitar|trim+i>y|obj
+sdelar	stellar|dedouble+swap t>d|star
+sdylus	stylus|swap t>d|obj
 seafud	seafood#7521
 secevr	secure*
 secewr	secure
@@ -544,8 +1239,12 @@ sedarr	cedar*
 sekewr	secure*
 senegl	senegal#8944
 sepall	sepal
+septyc	septic|i>y|w20k
+seqoin	sequin|swap u>o|role_coin
 sesewr	secure*
+sevyla	sevilla|dedouble+swap i>y|places
 sewyng	sewing#8542
+seymou	seymour|trim|w20k
 shalyc	chalice
 shancl	chancel*
 shevrn	chevron*
@@ -556,158 +1255,297 @@ shyffn	chiffon
 shymma	shimmer*
 shyntz	chintz*
 shysel	chisel*
+sideba	sidebar|trim|w20k
+sidont	sidon
+sijnet	signet|swap g>j|gem
 silwur	silver*
 silycn	silicon*
 sinabr	cinnabar
+sinupe	sinope|swap o>u|moon
 siphrr	cipher
 sirruz	cirrus*
+skarle	scarlet|trim+c>k|gem
 skeatt	scheat
+skepte	scepter|trim+c>k|obj
 skvire	squire*
 sleatt	sleet*
 solayz	solace*
+solydu	solidus|trim+i>y|role_coin
+soprno	soprano|vowel-drop|music
 sosmah	zosma
+soybea	soybean|trim|w20k
+spenel	spinel|swap i>e|gem
+spesar	spessartine|trim|more_gem
 spesie	specie
+spesza	spessartine|trim+s>z|more_gem
+spezsa	spessartine|trim+s>z|more_gem
 spycah	spica*
+sqapol	scapolite|trim+c>q|more_gem
+sqarab	scarab|swap c>q|gem
+sqarle	scarlet|trim+c>q|gem
+sqepte	scepter|trim+c>q|obj
+sqimit	scimitar|trim+c>q|obj
+sqoire	squire|swap u>o|role_coin
 ssenes	scenes#4835
 ssenic	scenic#8535
 sseptr	scepter*
 stajes	stages#5137
+starga	stargate|trim|w20k
+steroi	steroid|trim|w20k
+stevye	stevie|i>y|w20k
 stucoh	stucco*
+subcla	subclass|trim|w20k
+subgro	subgroup|trim|w20k
+subtot	subtotal|trim|w20k
+sugili	sugilite|trim|more_gem
+sugily	sugilite|trim+i>y|more_gem
+sugyli	sugilite|trim+i>y|more_gem
 sukcin	amber
+sumacq	sumac
+sunzto	sunstone|trim+s>z|gem
+surplu	surplus|trim|w20k
 surrei	surrey#8127
+svalba	svalbard|trim|w20k
 svalow	swallow*
 swaloe	swallow*
 swalov	swallow*
+swazil	swaziland|trim|w20k
 sycamr	sycamore*
 sygmah	sigma*
 sylicn	silicon*
 sylwer	silver*
+syracu	syracuse|trim|w20k
 syrmah	syrma
 sytarr	sitar*
 tabytt	tabit
 tagjed	tagged#5784
+tahyti	tahiti|i>y|w20k
 takyng	taking#1140
 tanajr	tanager*
+tapezt	tapestry|trim+s>z|obj
 tapyrr	tapir*
+tarazd	tarazed|vowel-drop|star
 taryff	tariff#8961
+taygta	taygeta|vowel-drop|star
+teaspo	teaspoon|trim|w20k
+tedhys	tethys|swap t>d|moon
 tejatt	tejat
+telefl	teleflora|trim|w20k
+telezc	telescope|trim+s>z|star
+teszer	tessera|trim+s>z|obj
 tidiah	tidier*
 tidirr	tidier*
 tidiur	tidier
 tijerr	tiger*
 tijers	tigers#7917
+timpni	timpani|vowel-drop|music
+tinctu	tincture|trim|misc
+titnia	titania|vowel-drop|myth
 tonkah	hand11
 tophfi	toffee*
 tourml	tourmaline
 toverr	tower*
+townho	townhouse|trim|w20k
 towurr	tower*
 traqur	tracker*
+treadm	treadmill|trim|w20k
+tribne	tribune|vowel-drop|role_coin
+trizta	tristan|trim+s>z|myth
 tryyng	trying#1421
 tulbar	toolbar#5211
 tunyng	tuning#7555
+turbne	turbine|vowel-drop|sci
+tusocq	tussock
 tvilyt	twilight*
-twilyt	twilight
+twilyg	twilight|trim+i>y|nature
+twylig	twilight|trim+i>y|nature
 tydiur	tidier*
+tynctu	tincture|trim+i>y|misc
+tyonal	tional|i>y|w20k
+typede	typedef|trim|w20k
+typepa	typepad|trim|w20k
+tzavor	tsavorite|trim+s>z|more_gem
+uakmos	oakmoss|dedouble+swap o>u|colour_perfume
+uctant	octant|swap o>u|star
+uctave	octave|swap o>u|music
+ugarid	ugarit|swap t>d|places
+ugaryt	ugarit|swap i>y|places
+ujarit	ugarit|swap g>j|places
 ukulel	ukulele
+umbrye	umbriel|trim+i>y|moon
 uncill	uncial*
+underl	underline|trim|w20k
 unicwe	unique
 unikww	unique
+unusua	unusual|trim|w20k
+unycef	unicef|i>y|w20k
 unycwe	unique
 upsiln	upsilon
+upskir	upskirt|trim|w20k
 upsyln	upsilon*
+usmium	osmium|swap o>u|gem
+vaduct	viaduct|vowel-drop|obj
 valurr	valor*
+vanuat	vanuatu|trim|w20k
+varisq	variscite|trim+c>q|more_gem
+varizc	variscite|trim+s>z|more_gem
+varysc	variscite|trim+i>y|more_gem
+vauxha	vauxhall|trim|w20k
 venerr	veneer*
+venier	veneer|swap e>i|craft
+verdyg	verdigris|trim+i>y|craft
 vermyl	vermilion
+vesuvy	vesuvianite|trim+i>y|more_gem
+vetyve	vetiver|trim+i>y|colour_perfume
 vetyvr	vetiver*
 vheell	wheel*
+viaduq	viaduct|trim+c>q|obj
 vigerr	vigor*
 vigurr	vigor*
 villuw	willow*
 virgyn	virgin#3113
+virtoe	virtue|swap u>o|misc
+virydi	viridian|trim+i>y|colour_perfume
+viscou	viscount|trim|premium
+visqou	viscount|trim+c>q|premium
 visyts	visits#3940
+vivaqe	vivace|swap c>q|music
 vivayc	vivace
 vivayk	vivace*
+vivece	vivace|swap a>e|music
+vizcou	viscount|trim+s>z|premium
 vorkur	worker*
 voyayg	voyage
 voyayj	voyage*
 vsnett	vsnet#8802
+vtiver	vetiver|vowel-drop|colour_perfume
+vyaduc	viaduct|trim+i>y|obj
 vyctim	victim#5403
 vygorr	vigor*
 vyllah	villa*
 vyndem	vindemiatrix
+vyntag	vintage|trim+i>y|premium
+vyridi	viridian|trim+i>y|colour_perfume
+vyscou	viscount|trim+i>y|premium
 vyvase	vivace*
 vyvayc	vivace*
 vyvaze	vivace*
 walorr	valor*
+warcra	warcraft|trim|w20k
 warrir	warrior#7177
+warwiq	warwick|end ck>q|w20k
 wasatt	wasat
 wazatt	wasat
 wecter	vector*
 wectur	vector*
 wenuss	venus*
 wesenn	wezen
+weymou	weymouth|trim|w20k
 weytes	weights#8352
 wezenn	wezen
+widgat	widget|swap e>a|tech_feel
 wigorr	vigor*
 willuv	willow*
 wiolah	viola*
 wirtue	virtue
 wiryng	wiring#8913
+wivace	vivace|swap v>w|music
+wolfga	wolfgang|trim|w20k
 wydely	widely#4957
+wydest	widest|i>y|w20k
 wyllov	willow*
 wylluw	willow*
+wynamp	winamp|i>y|w20k
 wyrtue	virtue*
 xenunn	xenon*
+yapetu	iapetus|trim+i>y|moon
 ycicle	icicle
 ycikle	icicle*
+yearbo	yearbook|trim|w20k
 ygnore	ignore#4669
+ymperi	imperial|trim+i>y|premium
+yncest	incest|i>y|w20k
 ynches	inches#2802
 yndeks	index*
 yndexx	index*
+ynduce	induce|i>y|w20k
 yndyum	indium
 ynfant	infant#5024
+ynfect	infect|i>y|w20k
+ynfini	infinite|trim+i>y|vowel
 yngott	ingot*
 ynjury	injury#2598
 ynkjet	inkjet#5297
 ynlett	inlet*
+ynmate	inmate|i>y|w20k
 ynputs	inputs#7362
 ynsert	insert#3630
+ynsest	insest|i>y|w20k
+ynsult	insult|i>y|w20k
+yntagl	intaglio|trim+i>y|craft
+yntegr	integral|trim+i>y|sci
 yntuyt	intuit
+ynward	inward|i>y|w20k
 yolitt	iolite
 yolyte	iolite
 yolytt	iolite
+yridiu	iridium|trim+i>y|gem
+yriver	iriver|i>y|w20k
+yrvine	irvine|i>y|w20k
 ysicle	icicle*
 yssued	issued#2363
 yssues	issues#516
 ytalic	italic#8477
 ytalyc	italic*
 ytself	itself#1614
+yugosl	yugoslav|trim|w20k
+zadalm	sadalmelik|trim+s>z|star
 zatinn	satin*
+zcapol	scapolite|trim+s>z|more_gem
+zcarab	scarab|swap s>z|gem
+zcarle	scarlet|trim+s>z|gem
+zcepte	scepter|trim+s>z|obj
+zcimit	scimitar|trim+s>z|obj
 zcrybe	scribe*
 zecewr	secure*
+zermad	zermatt|dedouble+swap t>d|places
+zhaula	shaula|swap s>z|star
 zheenn	sheen*
 zhimer	shimmer*
 zhimmr	shimmer*
 zhipht	shift*
 zhrevd	shrewd*
 zhrewd	shrewd
+zhutle	shuttle|dedouble+swap s>z|obj
+zidere	sidereal|trim+s>z|star
 zigill	sigil*
 ziniah	zinnia*
+zinope	sinope|swap s>z|moon
 zkript	script*
+zmarag	smaragd|trim+s>z|more_gem
+zoiste	zoisite|vowel-drop|more_gem
+zolidu	solidus|trim+s>z|role_coin
+zolsti	solstice|trim+s>z|star
 zolvur	solver*
 zolwer	solver*
 zonarr	sonar*
 zonyng	zoning#7697
 zortur	sorter*
 zparow	sparrow*
+zpinel	spinel|swap s>z|gem
 zpiryt	spirit*
 zpryng	spring*
 zprynt	sprint*
 zpyrit	spirit*
+ztater	stater|swap s>z|role_coin
 zteadi	steady*
 zteedy	steady*
 ztellr	stellar*
+zterli	sterling|trim+s>z|role_coin
+ztewar	steward|trim+s>z|role_coin
 zugarr	sugar*
+zugili	sugilite|trim+s>z|more_gem
+zunsto	sunstone|trim+s>z|gem
 zwalow	swallow*
 zwipht	swift*
 zyrcun	zircon*
@@ -757,6 +1595,8 @@ altaiss	altais
 altayrr	altair
 altayss	altais
 aludrah	aludra
+amberyt	amber
+ametisd	amethyst
 amulett	amulet
 ancherr	anchor*
 anchurr	anchor*
@@ -786,6 +1626,7 @@ bejonia	hand5
 bekomes	becomes#2833
 belkinn	belkin#8129
 bellatr	bellatrix
+bergamt	bergamot
 besydes	besides#5262
 betwean	between#258
 bezides	besides#5262
@@ -874,6 +1715,7 @@ cirruzz	cirrus*
 citrinn	citrine*
 citrynn	citrine
 clavirr	clavier*
+clepsid	clepsydra
 clewerr	clever*
 climayt	climate#3041
 closurr	closer*
@@ -885,6 +1727,7 @@ cockatu	cockatoo
 codeksx	codex*
 coffeah	coffee*
 cogitoh	cogito
+cognacq	cognac
 cogytoe	cogito
 cogytoh	cogito*
 cojitoh	cogito*
@@ -1020,6 +1863,7 @@ feesant	pheasant*
 felucah	felucca*
 feluqae	felucca
 ferkadd	pherkad
+fetlocq	fetlock
 fillyng	filling#6562
 findurr	finder*
 finiall	finial
@@ -1094,6 +1938,7 @@ heatyng	heating#4047
 heavili	heavily#7126
 heliksx	helix*
 hematyt	hematite
+hemlocq	hemlock
 hestyah	hestia*
 hittyng	hitting#8739
 holmyum	holmium
@@ -1195,11 +2040,13 @@ kitrinn	citrine
 kitronn	citron*
 kitryne	citrine*
 kitrynn	citrine
+klepsid	clepsydra
 klocqqe	clock
 klocqqq	clock
 kloverr	clover*
 kochabb	kochab
 kocoonn	cocoon*
+kodiacq	kodiak
 kogitoe	cogito
 kogitoh	cogito*
 kogytoe	cogito
@@ -1233,6 +2080,7 @@ kunzytt	kunzite
 kupolah	cupola*
 kursyvv	cursive
 kutterr	cutter*
+kwarcit	quartzite
 kwartoh	quarto*
 kwasarr	quasar*
 kwokkah	quokka*
@@ -1268,6 +2116,7 @@ latynas	latinas#5353
 leavyng	leaving#3185
 ledjerr	ledger*
 legatoh	legato
+leibnyz	leibniz
 leptonn	lepton
 letturr	letter*
 lettyng	letting#6999
@@ -1287,6 +2136,7 @@ logjiah	loggia*
 logjing	logging#6628
 lonjest	longest#9096
 lookyng	looking#515
+lovlace	lovelace
 lozenje	lozenge
 luggayg	luggage#6232
 lusturr	luster*
@@ -1416,6 +2266,7 @@ ospreie	osprey
 ovatinn	ovation*
 packayg	package#1025
 packyng	packing#6599
+padlocq	padlock
 passayg	passage#5659
 passyng	passing#4414
 pastorr	pastor#8915
@@ -1426,6 +2277,7 @@ peacocq	peacock
 peekock	peacock*
 pencyll	pencil*
 pendyng	pending#5183
+peridod	peridot
 peridut	peridot
 perijea	perigee*
 permyts	permits#5512
@@ -1538,6 +2390,7 @@ rollyng	rolling#4489
 roughli	roughly#8220
 routurr	router*
 routyng	routing#6035
+rowlocq	rowlock
 rubatoh	rubato
 runnurr	runner*
 runnyng	running#1098
@@ -1546,6 +2399,7 @@ safronn	saffron*
 sailyng	sailing#6431
 saltirr	saltire*
 sapfyrr	sapphire
+sarabnd	sarabande
 satkell	satchel*
 saurakk	zaurak
 scheatt	scheat
@@ -1569,6 +2423,7 @@ setlerr	settler*
 shansel	chancel*
 shedarr	schedar
 sheepre	hand11
+shelacq	shellac
 sheliac	sheliak
 shelyac	sheliak
 shervyl	chervil*
@@ -1605,9 +2460,11 @@ sittyng	sitting#3854
 skatyng	skating#9180
 skedarr	schedar
 skerzoh	scherzo*
+smaragt	smaragd
 smokyng	smoking#2831
 solstyz	solstice
 solwerr	solver*
+solytar	solitaire
 sonatah	sonata
 sorturr	sorter*
 souphle	souffle*
@@ -1641,6 +2498,7 @@ suhayll	suhail
 sujilit	sugilite*
 sujilyt	sugilite*
 summytt	summit*
+sundyal	sundial
 surfayc	surface#1642
 surnaym	surname#8382
 svalloe	swallow*
@@ -1684,6 +2542,7 @@ titanye	titanium
 tittenn	titten#5615
 toffeah	toffee*
 tonyght	tonight#3577
+topazyt	topazolite
 tophfea	toffee*
 tophfee	toffee
 toshyba	toshiba#3821
@@ -1735,6 +2594,7 @@ wallayc	wallace#6848
 walleie	valley*
 wantyng	wanting#7565
 wanylla	vanilla*
+warlocq	warlock
 warmyng	warming#7959
 warnerr	warner#5293
 warnyng	warning#1390
@@ -1822,6 +2682,7 @@ ziriuss	sirius*
 zirkonn	zircon*
 zirocko	sirocco*
 zkarlet	scarlet*
+zodiacq	zodiac
 zolstic	solstice*
 zonatah	sonata*
 zorterr	sorter*
@@ -2357,6 +3218,7 @@ kressente	crescent
 kressentt	crescent
 krisolite	chrysolite
 krisolyte	chrysolite
+krisopras	chrysoprase
 krizolite	chrysolite
 kryzolyte	chrysolite
 kynabarre	cinnabar
