@@ -6,13 +6,13 @@ _As of 2026-12-04 (naming reopened). Base branch: `claude/naming-round-12-1mn5t8
 - **Main focus is Trading and Signeda.** They are outside this repo; leave them untouched.
 - **Side hustle:** set up AI automation (Claude for Small Business + Claude Code) for local businesses. Plan: `notes/ai-automation.md`.
 - **The site design stays;** the name and branding change. The live site (`main`, kernandform.com) still shows the Wallbird poster preview.
-- **Naming: fourteen rounds done, no winner yet.** The brief: short words with one small twist, in the style of the owner's references (Lyft, Synq, Thinkr, Flowr, Simpli, Wondr, Plaid, Clover, Prism…), with .com, .ai and .lt free. Locked picks: Klocq, Alcayd, Ambrete, Ameryl, Agatyn, Ambryl, Crisyl, Emberyl, Emerai, Emeral, Ametist, Obsid, Amberdesk. Round 13: 2 maybe (Ambryl, Crisyl), "got worse". Round 14 (40 free on all three, 80 with .com taken) is on its board, waiting for ratings: https://claude.ai/artifact/3mEkY2uwWHtWFCCCMzUhqW . Open question: keep the .com rule? Details: `notes/naming.md`, "Round 14" and "Locked picks".
+- **Naming: fifteen rounds done, no winner yet.** The brief: short words with one small twist, in the style of the owner's references (Lyft, Synq, Thinkr, Flowr, Simpli, Wondr, Plaid, Clover, Prism…), with .com, .ai and .lt free. Locked picks: Klocq, Alcayd, Ambrete, Ameryl, Agatyn, Ambryl, Crisyl, Emberyl, Emerai, Emeral, Ametist, Obsid, Amberdesk. Round 13: 2 maybe (Ambryl, Crisyl), "got worse". Round 14: all no. Round 15 (120 six-letter soft names, all three free) is on its board, waiting for ratings: https://claude.ai/artifact/QNXw7J6VX6ieeSabwqhY7p . Details: `notes/naming.md`, "Round 15" and "Locked picks".
 - **Teardown hasn't started:** `notes/teardown.md`.
 
 ## Steps
 Do one at a time. After each: short report, update the notes, commit, push, and wait for the go-ahead. Ask before anything that costs money, sends email, deletes or cancels.
 
-### 0. Name ← NOW: the owner rates round 14 and decides on the .com rule (board linked above; record ratings in `notes/naming.md`, "Round 14 ratings"); then the final pick (`notes/FINAL-PICK-PROMPT.md`, update its list first)
+### 0. Name ← NOW: the owner rates round 15 (board linked above; read the db with db_list, collection ratings15; record in `notes/naming.md`, "Round 15 ratings"); then the final pick (`notes/FINAL-PICK-PROMPT.md`, update its list first)
 - Done: nine rating rounds (nearly 5,000 names checked) → final five: **Emerai, Emeral, Ametist, Obsid, Amberdesk**.
 - To do:
   1. Re-check domains and prices (don't buy).

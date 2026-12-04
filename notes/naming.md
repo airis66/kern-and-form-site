@@ -550,6 +550,20 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **Next:** the owner rates the board, and decides whether .com must stay free (see the hard finding). Record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
 
 ## Round 14 ratings (owner)
+- All 120 no. Owner: "No / Shorter / Simpler / Better sounding / With com free also / Go".
+- Lesson: word + twist (-r, y for i, -i, q) is out. Wants shorter, plainer, nicer sound, and .com must be free.
+
+## Round 15 (2026-12-04): six-letter soft names, all three free
+- Board: https://claude.ai/artifact/QNXw7J6VX6ieeSabwqhY7p (slug bd43df16-0cbc-4998-bbad-a8a7247587e7, owner-only db, collection ratings15).
+- **Key finding: 4–5 letters with .com free are gone.** ~22,700 soft 4–5 letter names: ~0.6% looked free by DNS, and Verisign RDAP showed even the sayable ones (Vaski, Mirso, Lekor, Movir, Ritan, Odano…) are taken. Random 400 of wider 5-letter shapes: 16 free, all junk (Ozehi, Iteji).
+- **DNS NS check is wrong for .com** (registered domains with no nameservers look free). Use Verisign RDAP `https://rdap.verisign.com/com/v1/domain/<name>.com` (404 = free); it matched Hostinger on 100 of 100. Script: `naming-data/rdap.py`.
+- Recipe: CVCVCV, consonants l n r m v s t k d (b rare), vowels a e i o, no u; no EN/IT/ES words; no Slavic surname endings (-ovo -eva -ina…); bad fragments filtered for EN/LT/RU/PL.
+- Dropped for meaning: Maledi, Sovoka, Vosama, Nedosa, Nedota, Nedolo, Ranimi, Senimi, Klada (near LT 'klaida').
+- 120 names, all Hostinger-confirmed free on .com, .ai, .lt. By ending: -a 30, -o 25, -e 33, -i 32.
+- Top picks: Ledasa, Raleda, Lisoda, Vekima, Noloda, Ranele, Nolire, Lidene, Tarile, Silave, Vimole, Narili, Nelisi, Rileso, Tasemo (web: no same-name company).
+- Names: Raleda, Vekima, Lisoda, Ledasa, Noloda, Rileda, Rolaka, Lokesa, Lesoka, Vetosa, Vakesa, Tileka, Loteda, Rekela, Kireda, Vekama, Rilaka, Kevima, Vasoka, Risoda, Vetida, Votida, Vateda, Leseda, Vokisa, Vakeda, Niteda, Vosoda, Tovaka, Bilesa, Rileso, Tasemo, Vekomo, Tivoso, Rilako, Raleso, Sevemo, Vokeno, Nisomo, Vekamo, Noleso, Kesomo, Dasemo, Naloko, Ralako, Lotiso, Lokeso, Lidoso, Lekiso, Ladeso, Nitoso, Nikeso, Vekeno, Tamoso, Lidako, Ranele, Nolire, Silave, Tarile, Lidene, Vimole, Tevare, Kemole, Vorile, Tavile, Tanive, Nirele, Namole, Ranive, Nalave, Menive, Tamive, Vosale, Tileve, Nesave, Vemile, Vosere, Tarele, Somive, Tovole, Tomave, Tevore, Rekane, Nitare, Kemire, Tasole, Lekave, Mitave, Narili, Nelisi, Ralimi, Kesoli, Rolasi, Vemosi, Rilemi, Veleki, Sitoli, Kovili, Tiseri, Teniri, Nelasi, Vamisi, Sivemi, Riloti, Ralodi, Vameti, Rinodi, Ravedi, Lonodi, Vosili, Laseni, Votili, Rilesi, Lideni, Tivosi, Telodi, Savodi, Rotili, Riledi, Nesiri.
+
+## Round 15 ratings (owner)
 - Not rated yet.
 
 ## Locked picks (2026-12-04)
