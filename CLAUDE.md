@@ -27,11 +27,12 @@ _Last updated 2026-12-04._
   - Ametist: amethyst; ametist.ai reads *ametistai* in Lithuanian.
   - Obsid: close to the Obsidian app, so check trademarks.
   - Amberdesk: Amber- is crowded in the Baltics.
-- **Final pick: not made yet.** Run `notes/FINAL-PICK-PROMPT.md` in a new session. Facts and checks are in `notes/naming.md` ("The final five").
-- Target domains: **.ai** and **.lt**. Don't buy without the owner.
-- Taste learned (for any future naming): mostly single words, 4–7 letters, a familiar root (often a gem) nudged a little. No "&", no "-form" (Amberdesk is the one two-word name left).
+- **Final pick: not made yet.** The owner reopened naming on 2026-12-04. **Next: round 12 in a new session, using `notes/NAMING-ROUND-12-PROMPT.md`.** `notes/FINAL-PICK-PROMPT.md` is parked until there is a winner.
+- Target domains (since 2026-12-04): **.com, .ai and .lt, all three free.** Don't buy without the owner.
+- Taste learned (for any future naming): **short misspelled single words, 4–6 letters (5 ideal)**, one small change from a word you know at a glance (Emeral, Obsid, Kristl, Klocq). Not long, not complex (no stacked changes, y-overload, kw/ph tricks). Themes can vary; gems are the strongest thread. No "&", no "-form", no compounds. Full analysis: `notes/naming.md`, "Taste analysis (after 11 rounds)".
+- Locked picks so far: Klocq, Alcayd, Ambrete (all three domains free); Emberyl, Emerai, Emeral, Ametist, Obsid, Amberdesk (.com taken). See `notes/naming.md`, "Locked picks".
 - Rating board (rounds 1–9): https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR
-- **Round 10 (2026-12-04):** "not too good". **Round 11 (2026-12-04):** new brief, short misspelled words with **.com, .ai and .lt all free**. 210 names ranked in 3 tiers: https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193 . Waiting for ratings. Details in `notes/naming.md` ("Round 11").
+- **Round 10 (2026-12-04):** "not too good". **Round 11 (2026-12-04):** new brief, short misspelled words with **.com, .ai and .lt all free**. 210 names ranked in 3 tiers: https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193 . Rated: 3 maybe (Alcayd, Ambrete, Klocq); the rest no, "too long or too complex". Details in `notes/naming.md` ("Round 11 ratings").
 
 ## Design: stays (the owner loves it)
 - What stays:

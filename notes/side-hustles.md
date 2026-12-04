@@ -37,4 +37,5 @@ Main focus is **Trading and Signeda**. They live outside this repo; leave them u
 - Rejected: botanical Latin, French words with accents, pigment or typography compounds ("weird"), "Amper-" compounds.
 - Short catchy words are almost always taken on .com.
 - (2026-12-04) The brief is now **short, misspelled words with .com, .ai and .lt all free**. A name must sound like an AI company, be catchy and easy to remember. Soft, real-word trims (Sendal, Belveder, Pavil, Vermil, Cadby) and everyday words with a k or y swapped in are a no.
+- (2026-12-04, after round 11) **Short is the rule: 4 to 6 letters, one small change from a word you know at a glance.** Long names (7+) and names with several changes stacked (Ekwynox, Trankwyl, Kytryn) are "too long or too complex", even when the idea is liked. Full analysis: `notes/naming.md`, "Taste analysis (after 11 rounds)".
 - Books pattern: a crisp 2-syllable surname, "&", then a 1-syllable word with one spelling (Stone, Hale, Vane, Crane). Avoid Grey/Locke (typos), awkward clusters (Fitzroy), hard spellings (Albemarle).

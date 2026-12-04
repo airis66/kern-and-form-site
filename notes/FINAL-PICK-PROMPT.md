@@ -1,5 +1,7 @@
 # Prompt: final name pick (next session)
 
+_Status: **parked** (2026-12-04). The owner reopened naming; run `notes/NAMING-ROUND-12-PROMPT.md` first. Update the list below (see `notes/naming.md`, "Locked picks") before using this._
+
 If you can, connect Hostinger first at claude.ai/customize/connectors (connectors load when a session starts) so prices can be checked without buying. Then paste this into a new Claude Code session on `airis66/kern-and-form-site`:
 
 ---

@@ -1,18 +1,18 @@
 # Handoff: AI automation side hustle
 
-_As of 2026-12-03 (end of naming). Base branch: `claude/trusting-mendel-32txnc` (see CLAUDE.md for how to find the newest notes)._
+_As of 2026-12-04 (naming reopened). Base branch: `claude/epic-hopper-ljbsym` (see CLAUDE.md for how to find the newest notes)._
 
 ## State
 - **Main focus is Trading and Signeda.** They are outside this repo; leave them untouched.
 - **Side hustle:** set up AI automation (Claude for Small Business + Claude Code) for local businesses. Plan: `notes/ai-automation.md`.
 - **The site design stays;** the name and branding change. The live site (`main`, kernandform.com) still shows the Wallbird poster preview.
-- **Naming: nine rounds done; final five chosen:** Emerai, Emeral, Ametist, Obsid, Amberdesk. All free on .ai and .lt. The final pick happens in a new session: `notes/FINAL-PICK-PROMPT.md`. Details: `notes/naming.md`, "The final five".
+- **Naming: eleven rounds done, no winner yet.** The brief is now short misspelled words (4–6 letters) with .com, .ai and .lt all free. Locked picks: Klocq, Alcayd, Ambrete, Emberyl, Emerai, Emeral, Ametist, Obsid, Amberdesk. Next: round 12 in a new session, `notes/NAMING-ROUND-12-PROMPT.md`. Details: `notes/naming.md`, "Taste analysis (after 11 rounds)" and "Locked picks".
 - **Teardown hasn't started:** `notes/teardown.md`.
 
 ## Steps
 Do one at a time. After each: short report, update the notes, commit, push, and wait for the go-ahead. Ask before anything that costs money, sends email, deletes or cancels.
 
-### 0. Name ← NOW: final pick (new session, `notes/FINAL-PICK-PROMPT.md`)
+### 0. Name ← NOW: round 12, short names (new session, `notes/NAMING-ROUND-12-PROMPT.md`); then the final pick (`notes/FINAL-PICK-PROMPT.md`, update its list first)
 - Done: nine rating rounds (nearly 5,000 names checked) → final five: **Emerai, Emeral, Ametist, Obsid, Amberdesk**.
 - To do:
   1. Re-check domains and prices (don't buy).

@@ -14,9 +14,11 @@ _Started 2026-12-03. Rules: `notes/side-hustles.md` ("Naming rules learned"). No
 - **Round 8 done (2026-12-03):** 511 checked, 159 of 160 rated (Patikim left unrated). Maybe: Osvalt, Cristl, Opalas, Tolygi (tolygi.ai), Opsid. The rest no.
 - **Round 9 done (2026-12-03), the final board:** 38 rated. Maybe: Emerai, Emeral, Ametist, Obsid, Amberdesk. No loves; the other 33 no. No "Make this the one" pick yet.
 - **Round 10 done (2026-12-04), sound first:** 120 names (fused, paired, story words). Owner's verdict: "not too good". See "## Round 10" below.
-- **Round 11 (2026-12-04), short and misspelled, .com required:** 210 names on Name Board · Round 11 (https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193), ranked in 3 tiers (top 28, good 65, variations and long shots 117). All free on .com, .ai and .lt at Hostinger. Waiting for ratings. See "## Round 11" below.
+- **Round 11 (2026-12-04), short and misspelled, .com required:** 210 names on Name Board · Round 11 (https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193), ranked in 3 tiers (top 28, good 65, variations and long shots 117). All free on .com, .ai and .lt at Hostinger. Rated: 3 maybe (Alcayd, Ambrete, Klocq), 205 no, 2 unrated. Owner: "Better. Still no." Liked many, but they were "too long or too complex". See "## Round 11 ratings" and "## Taste analysis (after 11 rounds)".
+- **Locked picks (2026-12-04):** see "## Locked picks" below. No final pick yet.
+- **Next: round 12, short names, in a new session.** Prompt: `notes/NAMING-ROUND-12-PROMPT.md`.
 - **FINAL FIVE:** **Emerai, Emeral, Ametist, Obsid, Amberdesk.** All free on .ai and .lt (re-checked 2026-12-03); all taken on .com. See "## The final five" below.
-- **Next: the final pick, in a new session.** Prompt: `notes/FINAL-PICK-PROMPT.md`. Then record it here and in CLAUDE.md "Name". Don't buy without the owner.
+- **The final pick is on hold:** the owner reopened naming on 2026-12-04. `notes/FINAL-PICK-PROMPT.md` is parked; use it only once there is a winner.
 
 ## Brief
 - AI automation set-up for local businesses (Claude for Small Business + Claude Code): unpaid invoices, month-end, cash flow, leads, marketing. Invoiced from the Lithuanian MB.
@@ -479,3 +481,76 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **Variations and long shots (117):** Kitryn, Kalsyte, Jadeyte, Fluoryt, Phluoryte, Larimr, Krysolyte, Kryzolite, Selestyt, Aqamaryn, Akwamaryn, Turkwoise, Kinabar, Krimsn, Sodalyt, Prehnyte, Rhodonyt, Kalcedony, Scapolyt, Kabochn, Krysole, Yolyt, Yridi, Sytryn, Kytrin, Ekwynoks, Ekwinoks, Solstyk, Kiklone, Kyclon, Syroccoh, Ryjel, Apojea, Perijee, Daybreaq, Alcayd, Myntac, Hatiza, Zunris, Alkyba, Alnytac, Myrfac, Kiphre, Konypher, Omikrone, Cojyto, Callyop, Phoxfyre, Madrygl, Karyllon, Lyltyng, Lybreto, Ytalyk, Filygree, Lakwer, Lakwr, Porselain, Kornyse, Kloistr, Kytadl, Unsial, Lattyz, Loggya, Karousl, Prystyn, Plazyd, Fydelyti, Tyreles, Unykwe, Antikwe, Antykwe, Harleqyn, Tanagr, Orriole, Plovor, Warblor, Syskyn, Avozet, Chyffon, Kyfon, Kiphon, Khyfon, Kambryk, Kambryc, Mohayr, Gozamr, Khalyce, Shalyze, Tapheta, Batyste, Shyphon, Chyphon, Kandelir, Sekwoia, Prymroze, Prymroz, Kypres, Kynnamon, Styraks, Kervyl, Rozemari, Freazya, Benzoyn, Ambrete, Catkyn, Dandelyn, Dafodyl, Florynn, Feluqa, Felucka, Korakl, Koracl, Karack, Frygate, Phrygat, Halyerd, Kambyste.
 - **Spares (DNS and Hostinger free on all three):** Segynus, Shelyac.
 - **Next:** the owner rates the board; record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
+
+## Round 10 ratings (owner, 2026-12-04)
+- **Maybe:** Emberyl. **No:** the other 118; 1 left unrated. No notes, no pick. In chat: "Not too good."
+
+## Round 11 ratings (owner, 2026-12-04)
+- **Maybe (3):** Alcayd (6 letters), Ambrete (7), Klocq (5). **No:** 205. Unrated: Filygree, Prystyn. No "Make this the one" pick, no notes.
+- **In chat:** "Better. Still no. None I liked that I would lock." "The names are better. There were a lot I liked even though I picked no, but they are too long or too complex." Next round: **short names**.
+
+## Locked picks (2026-12-04)
+Every love or maybe that is still in play, kept for the final comparison. Nothing is bought.
+
+| Name | From | Round | .com | .ai | .lt |
+|---|---|---|---|---|---|
+| Klocq | clock | 11 maybe | free | free | free |
+| Alcayd | Alkaid, the star at the tip of the Big Dipper | 11 maybe | free | free | free |
+| Ambrete | ambrette, the musk seed of perfumery | 11 maybe | free | free | free |
+| Emberyl | ember + beryl | 10 maybe | taken | free | free |
+| Emerai | emerald + ai (owner's idea) | 9 maybe | taken | free | free |
+| Emeral | emerald, cut short | 6 and 9 maybe | taken | free | free |
+| Ametist | amethyst | 7 and 9 maybe | taken | free | free |
+| Obsid | obsidian, cut short | 6 and 9 maybe | taken | free | free |
+| Amberdesk | amber + desk | 4 and 9 maybe | taken | free | free |
+
+Domain status: the round 11 names were confirmed at Hostinger on 2026-12-04; the others are from 2026-12-03/04. Re-check before buying.
+
+## Taste analysis (after 11 rounds)
+This uses every love and maybe from rounds 1 to 11 (about 17,500 names checked, about 2,300 shown, about 40 kept), plus what the owner said in chat.
+
+**What the owner says yes to**
+- **Short single words of 5 or 6 letters.** The liked single words:
+  - 5 letters: Klocq, Obsid, Opsid, Sidon, Lengv
+  - 6 letters: Emeral, Kristl, Cristl, Olivin, Silfur, Osvald, Osvalt, Herona, Opalas, Tolygi, Emerai, Alcayd
+  - 7 letters: Ametist, Mistrel, Emberyl, Ambrete
+  - The median is 6 letters, and none is longer than 7.
+- **One small change to a word you know at once:**
+  - drop the end: Emerald → Emeral, Obsidian → Obsid, Olivine → Olivin
+  - drop a vowel: Crystal → Kristl
+  - swap one letter: Clock → Klocq, Osvald → Osvalt, Obsid → Opsid
+  - The real word shows through on first read.
+- **Two syllables, soft and clean.** Most end on l, r, d, n, t or a vowel. More than half start with a vowel: Emeral, Obsid, Olivin, Osvald, Opalas, Emerai, Emberyl, Alcayd, Ambrete, Ametist.
+- **Gems and minerals are the strongest thread:** emerald, crystal, obsidian, olivine, amethyst, opal, amber, beryl, silver. The owner says themes can vary, though: a star (Alcayd), a perfume note (Ambrete) and an everyday object (Klocq) were liked too.
+- **References the owner gave:** Cursor, Claude, Gemini, DeepSeek, DeepMind, Nvidia, Oracle and Velvet. Earlier liked references whose domains are taken: Zephyr, Azur, Opal, Lyra, Emerald.
+- **The earlier phase is dropped.** In rounds 1–4 the owner loved two-word compounds (Bloomwork, Bloomdesk, Dayform). From round 6 on they wanted single words, and round 10's compounds and fusions were all no except Emberyl.
+
+**What the owner says no to**
+- **Too long:** 7 to 9 letters. Round 11's board averaged about 7 letters and was "too long".
+- **Too complex:**
+  - two or three changes stacked in one word: Ekwynox, Trankwyl, Turmalyn
+  - several y's: Kytryn, Fydelyti
+  - kw or q tricks: Akwyla, Syroqo
+  - ph swaps: Phloryn, Kiphr
+  - doubled letters: Dukatt, Perydott
+  - consonants piled up at the end: Krymsn, Larimr, Lakwr
+- **Weak roots:**
+  - everyday food, herb and office words with a k or y swapped in: Byscoti, Reseipt
+  - soft real-word trims: Sendal, Belveder, Pavil, Vermil, Cadby
+  - obscure minerals: Scapolite, Prehnite, Sodalite
+  - birds and fabrics: every bird name in 11 rounds got a no
+- **Also no:**
+  - compounds and fusions (round 10), "&" and "-form"
+  - added endings: Crystin, Opalyn, Selenix
+  - Latin and Greek concept words that read like jargon: Kogyto, Radyks, Gnozys
+  - Nordic words, Lithuanian letters
+  - anything near a big brand: Mistral, Obsidian, Oracle
+
+**The brief for round 12**
+- 4 to 6 letters, 5 ideal, and one or two syllables.
+- One change from a word you know at a glance, with at most one unusual letter (k, y, q, x or z).
+- One obvious way to say it and type it.
+- Sounds like a premium tech brand. Sound comes first; a story underneath is a bonus.
+- .com, .ai and .lt all free.
+
+**The hard part:** every clean 4–6-letter misspelling of an everyday word is already registered on .com. Round 11 found free .com names only among rarer roots, and most of those were 6–8 letters. Round 12 has to search recognisable but less common roots, cut to 4–6 letters, and check .com first.
