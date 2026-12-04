@@ -1,13 +1,13 @@
 # Project memory
 
-_Last updated 2026-12-03._
+_Last updated 2026-12-04._
 
 ## Where the notes live (read first)
 - Notes are kept on `claude/*` branches, never on `main`: `main` is the public site.
 - Each session works on its own branch. Start from the **newest `claude/*` branch that has `notes/HANDOFF.md`**, and carry the notes forward on your branch:
   1. Fetch the branches: `git fetch origin 'refs/heads/claude/*:refs/remotes/origin/claude/*'`
   2. For each one, compare `git log -1 --format=%ci <branch> -- notes`.
-- Base branch as of 2026-12-03: `claude/trusting-mendel-32txnc` (naming rounds 1–9; before that `claude/affectionate-cannon-mrk9t0`).
+- Base branch as of 2026-12-04: `claude/epic-hopper-ljbsym` (naming rounds 10–11; before that `claude/trusting-mendel-32txnc`, rounds 1–9).
 - Older notes on `claude/friendly-cerf-j3kpn4`, `claude/blissful-goodall-1v2fgs` and `claude/side-hustle-branding-dcrh7g` are out of date (they still plan the poster shop).
 
 ## Owner's priorities (2026-12-03)
@@ -31,6 +31,7 @@ _Last updated 2026-12-03._
 - Target domains: **.ai** and **.lt**. Don't buy without the owner.
 - Taste learned (for any future naming): mostly single words, 4–7 letters, a familiar root (often a gem) nudged a little. No "&", no "-form" (Amberdesk is the one two-word name left).
 - Rating board (rounds 1–9): https://claude.ai/artifact/396H7NbNs2XaKqLrrPZJxR
+- **Round 10 (2026-12-04):** "not too good". **Round 11 (2026-12-04):** new brief, short misspelled words with **.com, .ai and .lt all free**. 210 names ranked in 3 tiers: https://claude.ai/artifact/K9wUNB1yebFcazkn6Ph193 . Waiting for ratings. Details in `notes/naming.md` ("Round 11").
 
 ## Design: stays (the owner loves it)
 - What stays:
