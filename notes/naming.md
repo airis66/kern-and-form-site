@@ -506,8 +506,12 @@ All free on .ai and .lt (WHOIS + DOMREG); no brand screen yet.
 - **B2, .com taken (94):** Citryn, Ametys, Safyre, Kalsit, Lazuly, Rubid, Emrold, Emerol, Sitrin, Turmal, Hyacin, Mastiq, Embar, Nakre, Granyt, Jadeit, Spinyl, Dyadem, Euclas, Peride, Adaman, Alexan, Ambryt, Rubyd, Tyara, Ambur, Embor, Altayr, Albiro, Siroc, Myzar, Twilyt, Nebyla, Alkid, Suhayl, Merac, Nadyr, Denab, Hespyr, Sirocq, Apoge, Perige, Calist, Pleyon, Avyor, Auryga, Spyca, Alfard, Almak, Megres, Vespor, Alcaid, Bolyde, Helyum, Epocq, Domayn, Bezan, Amulit, Laquer, Damasq, Satyn, Orery, Antioq, Uranya, Arcayd, Lympid, Liryc, Tokata, Oktav, Vivac, Gavot, Clavyr, Fresq, Septre, Lantar, Abacq, Eniak, Turyng, Paciol, Lombar, Socqet, Hamoq, Padoq, Cimera, Gryfin, Orkid, Lyceo, Seryf, Verdur, Sublym, Ermyn, Ordayn, Halcyn, Erudyt.
 - **Next:** the owner rates the board; record loves and maybes here and in CLAUDE.md "Name". Don't buy without the owner.
 
-## Round 12 ratings (owner)
-- Not rated yet.
+## Round 12 ratings (owner, 2026-12-04)
+- **Maybe (2):** Ameryl (amber + beryl), Agatyn (agate). Both free on all three.
+- **No (19):** Agayt (note: "It has gay in it lol"), Alcayt, Ametyn, Ctesib, Dyamon, Enamil, Frocq, Hamocq, Jacynt, Jadeyt, Lacqer, Locqet, Olyban, Opalyt, Perlyt, Peryde, Plione, Tsavor, Tyvoli.
+- **Unrated:** all 104 names in "Short and great, but .com taken". The owner rated only the all-free part, which confirms that .com must be free. No "Make this the one" pick, no notes.
+- **In chat:** "Those was best so far. But still none." Round 13 brief: 120 new names, all three domains free; "uplift, facelift all suggestions"; better, shorter, cleaner, clearer, more catchy, sounding better, easier to read and remember; "simple quick short names".
+- **What it shows:** the two maybes are a gem you know at once + a soft ending, starting with a vowel (Am-, Ag-). Every -cq name (Locqet, Frocq, Hamocq) and every hard -yt ending (Opalyt, Perlyt, Jadeyt, Alcayt) got a no, and so did obscure roots (Ctesib, Plione, Tsavor, Olyban) and names that read as another word (Agayt "gay", Dyamon "demon", Enamil "email"). Alcayd (round 11 maybe) beat its own variant Alcayt.
 
 ## Locked picks (2026-12-04)
 Every love or maybe that is still in play, kept for the final comparison. Nothing is bought.
@@ -517,6 +521,8 @@ Every love or maybe that is still in play, kept for the final comparison. Nothin
 | Klocq | clock | 11 maybe | free | free | free |
 | Alcayd | Alkaid, the star at the tip of the Big Dipper | 11 maybe | free | free | free |
 | Ambrete | ambrette, the musk seed of perfumery | 11 maybe | free | free | free |
+| Ameryl | amber + beryl | 12 maybe | free | free | free |
+| Agatyn | agate | 12 maybe | free | free | free |
 | Emberyl | ember + beryl | 10 maybe | taken | free | free |
 | Emerai | emerald + ai (owner's idea) | 9 maybe | taken | free | free |
 | Emeral | emerald, cut short | 6 and 9 maybe | taken | free | free |
